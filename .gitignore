@@ -1,0 +1,13 @@
+# raw downloads are not tracked
+data/raw/
+
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# notebooks checkpoints
+.ipynb_checkpoints/
