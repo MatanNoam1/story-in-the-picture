@@ -1,0 +1,36 @@
+[
+ {
+  "commons_title": "File:Sacrifice of Isaac at Dura-Europos.png",
+  "painting_title": "Sacrifice of Isaac (Dura-Europos synagogue)",
+  "painter": "unknown",
+  "year": "c. 245",
+  "period": "Late Antique",
+  "style": "Roman provincial Jewish",
+  "country": "Syria",
+  "painter_background": "jewish",
+  "background_basis": "Painted for the Dura-Europos synagogue",
+  "museum": "National Museum of Damascus",
+  "verses": "Genesis 22",
+  "moment": "Binding of Isaac, ram and altar",
+  "in_alper": false,
+  "fame": "known",
+  "notes": "Mural on the Torah shrine wall. Image is 432 x 672 px, below 800 px. Commons description says current location Damascus. Another file, Dura Europos Synagogue Sacrifice of Isaac.jpg, is a 297 px detail."
+ },
+ {
+  "commons_title": "File:016.The Testing of Abraham's Faith.jpg",
+  "painting_title": "The Testing of Abraham's Faith",
+  "painter": "Gustave Doré",
+  "year": "1866",
+  "period": "19th century illustration",
+  "style": "French Romantic engraving",
+  "country": "France",
+  "painter_background": "catholic",
+  "background_basis": "Born in Catholic Strasbourg, worked in Paris",
+  "museum": "unknown",
+  "verses": "Genesis 22:2-19",
+  "moment": "Abraham about to sacrifice Isaac",
+  "in_alper": false,
+  "fame": "known",
+  "notes": "Wood engraving from Doré's Bible."
+ }
+]

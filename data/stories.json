@@ -1,0 +1,79 @@
+{
+  "sarah-hagar": {
+    "name": "Sarah and Hagar: the expulsion of Hagar and Ishmael",
+    "iconclass": [
+      "71C128"
+    ],
+    "verses": {
+      "71C128": "Genesis 21:9-21",
+      "71C1282": "Genesis 21:14",
+      "71C1283": "Genesis 21:14",
+      "71C1284": "Genesis 21:14-16",
+      "71C12841": "Genesis 21:15-16",
+      "71C128411": "Genesis 21:17-19"
+    }
+  },
+  "bathsheba": {
+    "name": "David and Bathsheba",
+    "iconclass": [
+      "71H71"
+    ],
+    "verses": {
+      "71H71": "2 Samuel 11:2",
+      "71H712": "2 Samuel 11:2",
+      "71H713": "2 Samuel 11:4 (the letter is not in the text)",
+      "71H715": "2 Samuel 11:4"
+    }
+  },
+  "binding-of-isaac": {
+    "name": "The binding of Isaac",
+    "iconclass": [
+      "71C131"
+    ],
+    "verses": {
+      "71C131": "Genesis 22:1-19",
+      "71C1311": "Genesis 22:3-5",
+      "71C13111": "Genesis 22:5-8",
+      "71C1312": "Genesis 22:9",
+      "71C1313": "Genesis 22:10",
+      "71C13131": "Genesis 22:10-12",
+      "71C1314": "Genesis 22:13"
+    },
+    "exclude": {
+      "Q11765907": "The Holy Kinship: the story is only a small detail",
+      "Q46933966": "whole altarpiece with many scenes",
+      "Q27482084": "Crucifixion triptych: the story is only a small detail"
+    }
+  },
+  "david-goliath": {
+    "name": "David and Goliath",
+    "iconclass": [
+      "71H14"
+    ],
+    "verses": {
+      "71H14": "1 Samuel 17",
+      "71H144": "1 Samuel 17:48-49",
+      "71H1442": "1 Samuel 17:49",
+      "71H1443": "1 Samuel 17:51",
+      "71H145": "1 Samuel 17:51-54",
+      "71H1451": "1 Samuel 17:57"
+    },
+    "exclude": {
+      "Q3019055": "the image is a photo of the museum room, not of the painting",
+      "Q26926281": "Last Supper: the story is only a small detail"
+    }
+  },
+  "joseph-sold": {
+    "name": "Joseph sold by his brothers",
+    "iconclass": [
+      "71D12"
+    ],
+    "verses": {
+      "71D12": "Genesis 37:12-36",
+      "71D1241": "Genesis 37:23-24",
+      "71D1251": "Genesis 37:28",
+      "71D1252": "Genesis 37:28",
+      "71D128": "Genesis 37:31-33"
+    }
+  }
+}
