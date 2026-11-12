@@ -159,6 +159,7 @@ if __name__ == "__main__":
     stories = json.loads((ROOT / "data/stories.json").read_text(encoding="utf-8"))
     tagfile = ROOT / "data/painters.json"
     tags = json.loads(tagfile.read_text(encoding="utf-8")) if tagfile.exists() else {}
+    sefaria = json.loads((ROOT / "data/sefaria.json").read_text(encoding="utf-8"))  # Commons title -> Sefaria sheet
     for s in sys.argv[1:]:
         manual = ROOT / "data/candidates" / f"{s}.manual.json"
         first = json.loads(manual.read_text(encoding="utf-8")) if manual.exists() else []
@@ -167,8 +168,11 @@ if __name__ == "__main__":
             w["period"] = period(year_of(w.get("year"))) or w.get("period", "")  # same year bands as the automatic list
         taken = [w["painter"] for w in first if w.get("commons_title")]
         files = {w["commons_title"] for w in first}  # the same file under another spelling of the painter
-        works = first + [w for w in candidates(s, stories[s]) if not any(same_painter(w["painter"], t) for t in taken)
-                         and w["commons_title"] not in files]
+        # a work that is on a Sefaria sheet is kept even if the painter already has a hand-added work
+        works = first + [w for w in candidates(s, stories[s]) if w["commons_title"] not in files
+                         and (w["commons_title"] in sefaria or not any(same_painter(w["painter"], t) for t in taken))]
+        for w in works:
+            w["in_sefaria"] = w.get("in_sefaria") or sefaria.get(w["commons_title"], "")
         for w in works:
             tag = tags.get(w["painter"])
             if tag and w["painter_background"] == "unknown":

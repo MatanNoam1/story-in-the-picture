@@ -15,6 +15,45 @@
   "in_alper": false,
   "fame": "obscure",
   "notes": "Fresco. Date and Berlin location are from general knowledge, not the Commons page. License on the Commons PHOTO is CC BY-SA 4.0 (photographer Dosseman), the fresco itself is public domain: check the project license rule.",
+  "found_by": "manual",
+  "in_sefaria": ""
+ },
+ {
+  "commons_title": "File:Ferenczy, Károly - Joseph Sold into Slavery by his Brothers (1900).jpg",
+  "painting_title": "Joseph Sold into Slavery by his Brothers",
+  "painter": "Károly Ferenczy",
+  "year": "1900",
+  "period": "Modern",
+  "style": "Nagybanya school",
+  "country": "Hungary",
+  "painter_background": "unknown",
+  "background_basis": "Hungarian painter, confession not checked",
+  "museum": "unknown",
+  "verses": "Genesis 37:28",
+  "moment": "Joseph is sold",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/496683",
+  "fame": "known",
+  "notes": "",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Joseph and his brothers",
+  "painter": "Mir Ali",
+  "year": "16th century",
+  "period": "",
+  "style": "Persian miniature",
+  "country": "Persia",
+  "painter_background": "muslim",
+  "background_basis": "Persian Islamic manuscript",
+  "museum": "unknown",
+  "verses": "Genesis 37",
+  "moment": "the brothers with Jacob and Joseph",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/496683",
+  "fame": "known",
+  "notes": "not found on Commons",
   "found_by": "manual"
  },
  {
@@ -33,7 +72,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71D1241; Q3185885"
+  "notes": "type: painting; iconclass 71D1241; Q3185885",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Andrea del Sarto - Stories of Joseph - WGA00386.jpg",
@@ -51,7 +91,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71D12; Q3974456"
+  "notes": "type: painting; iconclass 71D12; Q3974456",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Diego Velázquez 065.jpg",
@@ -69,7 +110,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; iconclass 71D128; Q2273901"
+  "notes": "type: painting; iconclass 71D128; Q2273901",
+  "in_sefaria": "https://www.sefaria.org/sheets/496683"
  },
  {
   "commons_title": "File:Bilińska Joseph sold by his brothers.jpg",
@@ -87,7 +129,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D1252; Q23199658"
+  "notes": "type: painting; iconclass 71D1252; Q23199658",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bacchiacca - Joseph Sold by His Brethren.jpg",
@@ -105,7 +148,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71D1252; Q3771683"
+  "notes": "type: painting; iconclass 71D1252; Q3771683",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Lambert Jacobsz - Jozef door zijn broers aan de Medianieten verkocht (Genesis 37, 28) - RMCC s365 - Museum Catharijneconvent.jpg",
@@ -123,7 +167,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71D12; Q61931946"
+  "notes": "type: painting; iconclass 71D12; Q61931946",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Ford Madox Brown - The Coat of Many Colours - Google Art Project.jpg",
@@ -141,7 +186,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D128; Q28782601"
+  "notes": "type: painting; iconclass 71D128; Q28782601",
+  "in_sefaria": "https://www.sefaria.org/sheets/496683"
  },
  {
   "commons_title": "File:Anthonie Blocklandt - Jacob ontvangt de bebloede rok van Jozef.png",
@@ -159,7 +205,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D128; Q121548778"
+  "notes": "type: painting; iconclass 71D128; Q121548778",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Balthasar Beschey - Joseph sold by his brothers.jpg",
@@ -177,7 +224,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D1252; Q21614095"
+  "notes": "type: painting; iconclass 71D1252; Q21614095",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Michael Pacher - Josef wird in den Brunnen geworfen - 4816 - Österreichische Galerie Belvedere.jpg",
@@ -195,7 +243,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D1241; Q57392284"
+  "notes": "type: painting; iconclass 71D1241; Q57392284",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Claes Moeyaert - De bebloede rok van Jozef wordt door zijn broeders aan Jacob getoond (Genesis 37-32-35) - MS-SO-M-80 - Muzeum Sztuki w Łodzi.jpg",
@@ -213,7 +262,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D128; Q63542009"
+  "notes": "type: painting; iconclass 71D128; Q63542009",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David Vinckboons (Anonym) (1578-1629) - Südliche Landschaft mit Staffage (Verkauf Josephs durch seine Brüder) - 1231 - Führermuseum.jpg",
@@ -225,13 +275,14 @@
   "country": "Dutch Republic",
   "painter_background": "protestant",
   "background_basis": "tagged (low confidence): by place: Haarlem, Reformed Dutch Republic",
-  "museum": "Munich Central Collecting Point|Instituut Collectie Nederland|Stichting Nederlands Kunstbezit|Rijksdienst Beeldende Kunst|Cultural Heritage Agency of the Netherlands Art Collection|Dienst Verspreide Rijkscollecties|Führermuseum",
+  "museum": "Stichting Nederlands Kunstbezit|Rijksdienst Beeldende Kunst|Cultural Heritage Agency of the Netherlands Art Collection|Dienst Verspreide Rijkscollecties|Führermuseum|Instituut Collectie Nederland|Munich Central Collecting Point",
   "verses": "Genesis 37:28",
   "moment": "Joseph is pulled out of the pit",
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D1251; Q28060089"
+  "notes": "type: painting; iconclass 71D1251; Q28060089",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David Colyn - Joseph Thrown into a Pit - Walters 372434.jpg",
@@ -249,7 +300,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D1241; Q18748455"
+  "notes": "type: painting; iconclass 71D1241; Q18748455",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Giovanni Andrea de Ferrari - 'Joseph's Coat Brought to Jacob', oil on canvas, c. 1640, El Paso Museum of Art.jpg",
@@ -267,7 +319,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D128; Q41457801"
+  "notes": "type: painting; iconclass 71D128; Q41457801",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Circle of Rembrandt van Rijn - Jacob Shown Joseph’s Bloody Coat - GE-101 - Leiden Collection.jpg",
@@ -285,7 +338,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D128; Q22047693"
+  "notes": "type: painting; iconclass 71D128; Q22047693",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Raffaellino Bottalla - Joseph sold by his brothers - Google Art Project.jpg",
@@ -303,7 +357,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D1252; Q28797093"
+  "notes": "type: painting; iconclass 71D1252; Q28797093",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Govaert Flinck (1615−1660)- Joseph’s Blooded Cloak - Joosefin verinen viitta - Josefs blodiga mantel (29178826560).jpg",
@@ -321,7 +376,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D128; Q20792468"
+  "notes": "type: painting; iconclass 71D128; Q20792468",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Herman van Swanevelt - Landschap met Jozef bij zijn broers in het veld (Genesis 37-28) - 202 - Fitzwilliam Museum.jpg",
@@ -339,7 +395,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D12; Q50812863"
+  "notes": "type: painting; iconclass 71D12; Q50812863",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Jan Symonsz Pynas - Jacob's Sons Show Him Joseph's Blood-Stained Robe.jpg",
@@ -357,7 +414,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D128; Q21741425"
+  "notes": "type: painting; iconclass 71D128; Q21741425",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Victors Joseph's coat brought to Jacob.jpg",
@@ -375,7 +433,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D128; Q117228064"
+  "notes": "type: painting; iconclass 71D128; Q117228064",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:After Rembrandt - Jacob's Sons Show Him Joseph's Blood-Stained Robe.jpg",
@@ -393,7 +452,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D128; Q22086241"
+  "notes": "type: painting; iconclass 71D128; Q22086241",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Leonard Bramer - Joseph Cast into the Pit, circa 1635.jpg",
@@ -411,6 +471,7 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71D1241; Q122792148"
+  "notes": "type: painting; iconclass 71D1241; Q122792148",
+  "in_sefaria": ""
  }
 ]

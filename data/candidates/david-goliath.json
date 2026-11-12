@@ -15,6 +15,26 @@
   "in_alper": false,
   "fame": "known",
   "notes": "Wood engraving from Doré's Bible.",
+  "found_by": "manual",
+  "in_sefaria": ""
+ },
+ {
+  "commons_title": null,
+  "painting_title": "The Fall of Goliath",
+  "painter": "Moshe Shah Mizrahi",
+  "year": "early 20th century",
+  "period": "",
+  "style": "Jerusalem folk art",
+  "country": "Ottoman and Mandate Palestine",
+  "painter_background": "jewish",
+  "background_basis": "Jewish folk artist in Jerusalem, born in Tehran",
+  "museum": "unknown",
+  "verses": "1 Samuel 17:49-51",
+  "moment": "Goliath lies fallen between the two armies",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/499012",
+  "fame": "known",
+  "notes": "not found on Commons; may be public domain",
   "found_by": "manual"
  },
  {
@@ -33,7 +53,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; iconclass 71H145; Q3703387"
+  "notes": "type: painting; iconclass 71H145; Q3703387",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David with the Head of Goliath-Caravaggio (1610).jpg",
@@ -45,13 +66,14 @@
   "country": "",
   "painter_background": "unknown",
   "background_basis": "",
-  "museum": "Borghese Collection|Galleria Borghese",
+  "museum": "Galleria Borghese|Borghese Collection",
   "verses": "1 Samuel 17:51-54",
   "moment": "David with Goliath's head",
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; iconclass 71H145; Q2627056"
+  "notes": "type: painting; iconclass 71H145; Q2627056",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Johannes Zoffany - self-portrait as David.jpg",
@@ -69,7 +91,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H145; Q20404260"
+  "notes": "type: painting; iconclass 71H145; Q20404260",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Dante Gabriel Rossetti - The Seed of David (1856 ca) - 1.jpg",
@@ -77,7 +100,7 @@
   "painter": "Dante Gabriel Rossetti",
   "year": "1856",
   "period": "19th century",
-  "style": "Symbolism|Pre-Raphaelite Brotherhood",
+  "style": "Pre-Raphaelite Brotherhood|Symbolism",
   "country": "United Kingdom of Great Britain and Ireland|United Kingdom",
   "painter_background": "protestant",
   "background_basis": "Wikidata religion: Anglicanism",
@@ -87,7 +110,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H144; Q18542743"
+  "notes": "type: painting; iconclass 71H144; Q18542743",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David with the Head of Goliath - Nationalmuseum - 17325.tif",
@@ -105,7 +129,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q18574195"
+  "notes": "type: painting; iconclass 71H145; Q18574195",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Michelangelo, David and Goliath 01.jpg",
@@ -123,7 +148,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: fresco; iconclass 71H1443; Q3703646"
+  "notes": "type: fresco; iconclass 71H1443; Q3703646",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David and Goliath by Caravaggio.jpg",
@@ -141,7 +167,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; iconclass 71H145; Q2270955"
+  "notes": "type: painting; iconclass 71H145; Q2270955",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Rubens - RKDimages, 241912.jpg",
@@ -159,7 +186,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; several creators on Wikidata; iconclass 71H1443; Q112157680"
+  "notes": "type: painting; several creators on Wikidata; iconclass 71H1443; Q112157680",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Johann Peter Krafft - David mit dem Haupt Goliaths - 6658 - Österreichische Galerie Belvedere.jpg",
@@ -168,7 +196,7 @@
   "year": "",
   "period": "19th century",
   "style": "",
-  "country": "Landgraviate of Hesse-Kassel|Austrian Empire",
+  "country": "Austrian Empire|Landgraviate of Hesse-Kassel",
   "painter_background": "catholic",
   "background_basis": "tagged (medium confidence): by place: Hanau-born, worked in Catholic Vienna",
   "museum": "Belvedere",
@@ -177,7 +205,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; painter lived 1780-1856; iconclass 71H145; Q28006020"
+  "notes": "type: painting; painter lived 1780-1856; iconclass 71H145; Q28006020",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Antonio and Piero del Pollaiuolo, David, c1470, Gemäldegalerie, Berlin.jpg",
@@ -195,7 +224,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; several creators on Wikidata; iconclass 71H145; Q107436059"
+  "notes": "type: painting; several creators on Wikidata; iconclass 71H145; Q107436059",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Guercino (Giovanni Francesco Barbieri) - David with the Head of Goliath - Google Art Project.jpg",
@@ -213,7 +243,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; iconclass 71H145; Q23948629"
+  "notes": "type: painting; iconclass 71H145; Q23948629",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Pesellino, Story of David and Goliath & The Triumph of David 1440-50. London NG 2.jpg",
@@ -231,7 +262,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H14; Q26516196"
+  "notes": "type: painting; iconclass 71H14; Q26516196",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David con la cabeza de Goliat delante de Saúl, por Rembrandt.jpg",
@@ -249,7 +281,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H1451; Q21406179"
+  "notes": "type: painting; iconclass 71H1451; Q21406179",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David and Goliath by Daniele da Volterra (Louvre INV 566) recto 02.jpg",
@@ -267,7 +300,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H1443; Q18619798"
+  "notes": "type: painting; iconclass 71H1443; Q18619798",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David with the Head of Goliath by Antonio de Bellis, San Diego Museum of Art.JPG",
@@ -285,7 +319,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; several creators on Wikidata; iconclass 71H145; Q5241508"
+  "notes": "type: painting; several creators on Wikidata; iconclass 71H145; Q5241508",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Jan van Scorel - David and Goliath.jpg",
@@ -303,7 +338,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H1443; Q50322515"
+  "notes": "type: painting; iconclass 71H1443; Q50322515",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Orazio Gentileschi - Davide e Golia (National Gallery of Ireland).jpg",
@@ -321,7 +357,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H1443; Q29044255"
+  "notes": "type: painting; iconclass 71H1443; Q29044255",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Giorgione 064.jpg",
@@ -339,7 +376,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H145; Q26807007"
+  "notes": "type: painting; iconclass 71H145; Q26807007",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David with the Head of Goliath (by Guido Reni) - Uffizi Gallery, Florence.jpg",
@@ -357,7 +395,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H145; Q125760078"
+  "notes": "type: painting; iconclass 71H145; Q125760078",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bernhard Strigel - Rückkehr Davids mit dem Haupt des Goliath - WAF 1063 - Bavarian State Painting Collections.jpg",
@@ -375,7 +414,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H1451; Q29951311"
+  "notes": "type: painting; iconclass 71H1451; Q29951311",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David, Reni (Louvre INV 519) 02.jpg",
@@ -393,7 +433,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H145; Q18572299"
+  "notes": "type: painting; iconclass 71H145; Q18572299",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Simon Vouet - David with the Head of Goliath - Google Art Project.jpg",
@@ -411,7 +452,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H145; Q23894725"
+  "notes": "type: painting; iconclass 71H145; Q23894725",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Valentin de Boulogne - David with the Head of Goliath and Two Soldiers - WGA24236.jpg",
@@ -429,7 +471,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H145; Q21711467"
+  "notes": "type: painting; iconclass 71H145; Q21711467",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Aubin Vouet - David tenant la tête de Goliath 02.jpg",
@@ -447,7 +490,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H145; Q23894776"
+  "notes": "type: painting; iconclass 71H145; Q23894776",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Guido Cagnacci - David with the Head of Goliath - 2008.43 - J. Paul Getty Museum.jpg",
@@ -465,7 +509,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H145; Q20185518"
+  "notes": "type: painting; iconclass 71H145; Q20185518",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Guillaime Courtois - David and Goliath - Google Art Project.jpg",
@@ -483,7 +528,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H1443; Q28796167"
+  "notes": "type: painting; iconclass 71H1443; Q28796167",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Jacob Jordaens the elder - David and Goliath - Google Art Project.jpg",
@@ -501,7 +547,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H1442; Q21561211"
+  "notes": "type: painting; iconclass 71H1442; Q21561211",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Judith Leyster - David with the head of Goliath.JPG",
@@ -519,7 +566,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H145; Q18920179"
+  "notes": "type: painting; iconclass 71H145; Q18920179",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Peter Paul Rubens David Slaying Goliath.jpg",
@@ -537,7 +585,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H1443; Q111369355"
+  "notes": "type: painting; iconclass 71H1443; Q111369355",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Guido Reni David.jpg",
@@ -555,7 +604,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H145; Q22083364"
+  "notes": "type: painting; iconclass 71H145; Q22083364",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Orbetto - David with the Head of Goliath.jpg",
@@ -573,7 +623,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q46992430"
+  "notes": "type: painting; iconclass 71H145; Q46992430",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bernardo Strozzi - David with the Head of Goliath (Boijmans Van Beuningen).jpg",
@@ -591,7 +642,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q19928729"
+  "notes": "type: painting; iconclass 71H145; Q19928729",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Dolci David con la testa di Golia.jpg",
@@ -609,7 +661,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q20538587"
+  "notes": "type: painting; iconclass 71H145; Q20538587",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Domenico Fetti - Davide con la testa di Golia (Royal Collection).jpg",
@@ -627,7 +680,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q28030221"
+  "notes": "type: painting; iconclass 71H145; Q28030221",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Francesco Guarino - David with Goliath’s head - 212522 - National Museum in Warsaw.jpg",
@@ -645,7 +699,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q26256963"
+  "notes": "type: painting; iconclass 71H145; Q26256963",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David with the Head of Goliath (Forabosco).jpg",
@@ -663,7 +718,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q33166381"
+  "notes": "type: painting; iconclass 71H145; Q33166381",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Saul begroet David als overwinnaar van Goliath Rijksmuseum SK-A-1854.jpeg",
@@ -681,7 +737,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H1451; Q17324883"
+  "notes": "type: painting; iconclass 71H1451; Q17324883",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Gianlorenzo Bernini - David with the Head of Goliath - WGA01969.jpg",
@@ -699,7 +756,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q19904761"
+  "notes": "type: painting; iconclass 71H145; Q19904761",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Giovanni Francesco Romanelli - David - Google Art Project.jpg",
@@ -717,7 +775,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q28796132"
+  "notes": "type: painting; iconclass 71H145; Q28796132",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Oost the Elder, Jacob van - David with the Head of Goliath - 1648.jpg",
@@ -735,7 +794,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q27969084"
+  "notes": "type: painting; iconclass 71H145; Q27969084",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Tournier David.jpg",
@@ -753,7 +813,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q22083592"
+  "notes": "type: painting; iconclass 71H145; Q22083592",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bocanegra Triunfo de David.jpg",
@@ -771,7 +832,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H1451; Q27699259"
+  "notes": "type: painting; iconclass 71H1451; Q27699259",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David with Goliath's Head (Pier Leone Ghezzi) - Nationalmuseum - 19082.tif",
@@ -789,7 +851,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; painter lived 1674-1755; iconclass 71H145; Q18602291"
+  "notes": "type: painting; painter lived 1674-1755; iconclass 71H145; Q18602291",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Pieter Fransz de Grebber - David with the Head of Goliath - KMSsp220 - Statens Museum for Kunst.jpg",
@@ -807,7 +870,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q20354514"
+  "notes": "type: painting; iconclass 71H145; Q20354514",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David with the Head of Goliath by Pietro Dandini.jpg",
@@ -825,7 +889,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; painter lived 1646-1712; iconclass 71H145; Q55118523"
+  "notes": "type: painting; painter lived 1646-1712; iconclass 71H145; Q55118523",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Pietro Novelli - David with the Head of Goliath - 72.PA.16 - J. Paul Getty Museum.jpg",
@@ -843,6 +908,7 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H145; Q20180643"
+  "notes": "type: painting; iconclass 71H145; Q20180643",
+  "in_sefaria": ""
  }
 ]

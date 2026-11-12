@@ -15,7 +15,8 @@
   "in_alper": true,
   "fame": "famous",
   "notes": "Alper list. Museum as given in the task. Rembrandt also in the automatic list, check for duplicate.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Jan Massys - David and Bathsheba.JPG",
@@ -33,6 +34,7 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. The title given in the task ('Jan Massys David and Bathsheba.JPG') does not exist; the real file is 'Jan Massys - David and Bathsheba.JPG' (1024 px). Louvre inferred from a sibling Commons file (INV 1446), not from this page. Commons names the artist Jan Matsys.",
+  "in_sefaria": "https://www.sefaria.org/sheets/499012",
   "found_by": "manual"
  },
  {
@@ -51,7 +53,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Source is a Christie's lot, so probably a private collection at that time. Hayez also in the automatic list.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Cornelis Cornelisz van Haarlem - Het toilet van Bathseba.jpg",
@@ -69,7 +72,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Cornelis van Haarlem in the automatic list, check for duplicate. Rijksmuseum SK-A-3892 per another Commons file.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Salviati David Bathseba.JPG",
@@ -87,7 +91,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "Fresco. Alper list. Image is narrow (406 x 828 px, below the 800 px rule). Location as given in the task.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Hans Memling - Bathsheba - WGA14921.jpg",
@@ -105,7 +110,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Panel fragment, 569 x 1340 px (cut from a larger work, Commons also has a 'before cutting' version). Memling in the automatic list. Museum as given in the task.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bethsabée, by Jean-Léon Gérôme.jpg",
@@ -123,7 +129,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Source stated as Sotheby's. A different file, 'Jean-Léon Gérôme - Bethsabée collection privée.jpg', is a pencil drawing and was not used.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bethsabée au bain, par Jean-François de Troy.jpg",
@@ -141,7 +148,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "Alper list. Museum as given in the task.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bethsabée avec la lettre du roi David - Willem Drost - Louvre.jpg",
@@ -159,7 +167,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Drost in the automatic list, check for duplicate.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:1526 Cranach d.Ä. David und Bathseba anagoria.JPG",
@@ -177,7 +186,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Museum from other Commons file names (Gemäldegalerie Berlin). Cranach in the automatic list.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bethsabée, par Paul Cézanne, FWN 662.jpg",
@@ -195,7 +205,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Another Commons file labels the same work 'Bethsabée, ou la chaste Suzanne', so the subject (Bathsheba or Susanna) is ambiguous. Cezanne also in the automatic list.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Karl Bryullov (Bryullo) - Вирсавия - Google Art Project.jpg",
@@ -213,7 +224,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Commons date field 1832.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": null,
@@ -231,6 +243,26 @@
   "in_alper": true,
   "fame": "famous",
   "notes": "In copyright. One entry for several Alper works.",
+  "found_by": "manual",
+  "in_sefaria": ""
+ },
+ {
+  "commons_title": null,
+  "painting_title": "David observes Bathsheba, Book of Hours",
+  "painter": "unknown",
+  "year": "c. 1500",
+  "period": "Renaissance",
+  "style": "manuscript illumination",
+  "country": "France",
+  "painter_background": "catholic",
+  "background_basis": "Catholic prayer book",
+  "museum": "Morgan Library, New York",
+  "verses": "2 Samuel 11:2",
+  "moment": "David sees Bathsheba bathing",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/499012",
+  "fame": "known",
+  "notes": "the exact manuscript is not named on the sheet; not searched on Commons",
   "found_by": "manual"
  },
  {
@@ -249,7 +281,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q19863029"
+  "notes": "type: painting; iconclass 71H712; Q19863029",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Vallotton - Bethsabée au bain, 1917, RF 2008 42 , AM 4456.jpg",
@@ -267,7 +300,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q17495747"
+  "notes": "type: painting; iconclass 71H712; Q17495747",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bathsheba in her bath-Veronese-MBA Lyon A63-IMG 0319.jpg",
@@ -285,7 +319,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; iconclass 71H71; Q2900098"
+  "notes": "type: painting; iconclass 71H71; Q2900098",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David and Bathsheba by Artemisia Gentileschi.jpg",
@@ -303,7 +338,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; several creators on Wikidata; iconclass 71H712; Q29017592"
+  "notes": "type: painting; several creators on Wikidata; iconclass 71H712; Q29017592",
+  "in_sefaria": "https://www.sefaria.org/sheets/499012"
  },
  {
   "commons_title": "File:Heinrich Friedrich Füger - Bathsheba at the Bath - WGA08339.jpg",
@@ -321,7 +357,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q19863041"
+  "notes": "type: painting; iconclass 71H712; Q19863041",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Franz von Stuck - Batsheba, 1912.jpg",
@@ -339,7 +376,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H71; Q19863038"
+  "notes": "type: painting; iconclass 71H71; Q19863038",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Peter Paul Rubens 013.jpg",
@@ -357,7 +395,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; iconclass 71H713; Q19863025"
+  "notes": "type: painting; iconclass 71H713; Q19863025",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:William Blake - Bathsheba at the Bath.jpg",
@@ -369,13 +408,14 @@
   "country": "United Kingdom of Great Britain and Ireland|Kingdom of Great Britain|United Kingdom",
   "painter_background": "protestant",
   "background_basis": "tagged (high confidence): English Protestant dissenter with Swedenborgian ties",
-  "museum": "National Gallery|Tate",
+  "museum": "Tate|National Gallery",
   "verses": "2 Samuel 11:2",
   "moment": "Bathsheba attended by servant(s)",
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q23682914"
+  "notes": "type: painting; iconclass 71H712; Q23682914",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Franciabigio, betsabea al bagno.jpg",
@@ -393,7 +433,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H712; Q3639126"
+  "notes": "type: painting; iconclass 71H712; Q3639126",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Artemisia Gentileschi - Bathsheba at Her Bath (ca. 1640-1645).jpg",
@@ -411,7 +452,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H71; Q29015025"
+  "notes": "type: painting; iconclass 71H71; Q29015025",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Charles-André van Loo.jpg",
@@ -429,7 +471,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q19863043"
+  "notes": "type: painting; iconclass 71H712; Q19863043",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Giovan battista naldini, Bathsheba.jpg",
@@ -447,7 +490,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H712; Q19863032"
+  "notes": "type: painting; iconclass 71H712; Q19863032",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bathsheba at Her Bath MET DT210071.jpg",
@@ -465,7 +509,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H712; Q19911956"
+  "notes": "type: painting; iconclass 71H712; Q19911956",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Betsabeja v kopeli (18. st.).jpg",
@@ -483,7 +528,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q19863051"
+  "notes": "type: painting; iconclass 71H712; Q19863051",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bathsheba Receiving David's Letter by Jan Steen private collection.jpg",
@@ -501,7 +547,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H713; Q28950409"
+  "notes": "type: painting; iconclass 71H713; Q28950409",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bathsheba receives an invitation from David - Jan Swart van Groningen - Wallraf-Richartz-Museum & Fondation Corboud-7525 (without frame).jpg",
@@ -519,7 +566,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H71; Q116295013"
+  "notes": "type: painting; iconclass 71H71; Q116295013",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Pieter Lastmann Bathseba.jpg",
@@ -537,7 +585,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H71; Q19863028"
+  "notes": "type: painting; iconclass 71H71; Q19863028",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bathsheba Bathing - Paris Bordone - Wallraf-Richartz-Museum & Fondation Corboud-7529 (without frame).jpg",
@@ -555,7 +604,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H712; Q19863039"
+  "notes": "type: painting; iconclass 71H712; Q19863039",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:1725 Ricci Bathseba im Bade Gemäldegalerie Kat. 454 anagoria.jpg",
@@ -573,7 +623,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71H712; Q19863024"
+  "notes": "type: painting; iconclass 71H712; Q19863024",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Domenico Brusasorzi Betsabé en el baño 1552. Óleo sobre tabla. 91 x 98 cm. Galería de los Uffizi.jpg",
@@ -591,7 +642,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q19863035"
+  "notes": "type: painting; iconclass 71H712; Q19863035",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Cornelis Bisschop - Bathsheba (Norton Simon Museum).jpg",
@@ -609,7 +661,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H7131; Q19863053"
+  "notes": "type: painting; iconclass 71H7131; Q19863053",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Landschap met Bathseba Rijksmuseum SK-A-670.jpeg",
@@ -627,7 +680,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H71; Q17322014"
+  "notes": "type: painting; iconclass 71H71; Q17322014",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bathseba in the Bath Receiving the Letter from King David (Hendrick van Balen d.ä.) - Nationalmuseum - 18056.tif",
@@ -645,7 +699,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H713; Q106357444"
+  "notes": "type: painting; iconclass 71H713; Q106357444",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:H.G. (Oost-Indiën Pot) Pot - Allegorie op de vergankelijkheid - NK2589 - Frans Hals Museum.jpg",
@@ -657,13 +712,14 @@
   "country": "Dutch Republic",
   "painter_background": "protestant",
   "background_basis": "tagged (low confidence): by place: Haarlem and Amsterdam, Reformed Dutch Republic",
-  "museum": "Frans Hals Museum|Dienst Verspreide Rijkscollecties|Stichting Nederlands Kunstbezit|Rijksdienst Beeldende Kunst|Cultural Heritage Agency of the Netherlands Art Collection|Instituut Collectie Nederland",
+  "museum": "Frans Hals Museum|Cultural Heritage Agency of the Netherlands Art Collection|Dienst Verspreide Rijkscollecties|Stichting Nederlands Kunstbezit|Rijksdienst Beeldende Kunst|Instituut Collectie Nederland",
   "verses": "2 Samuel 11:4 (the letter is not in the text)",
   "moment": "Bathsheba receives a letter from David",
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H713; Q28061662"
+  "notes": "type: painting; iconclass 71H713; Q28061662",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Wolfgang Krodel d. Ä. 001.jpg",
@@ -681,7 +737,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q27982377"
+  "notes": "type: painting; iconclass 71H712; Q27982377",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Jacob Adriaensz. Backer - David and Bathsheba.jpg",
@@ -699,7 +756,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H715; Q32364773"
+  "notes": "type: painting; iconclass 71H715; Q32364773",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Südniederländischer Meister - Bathseba - 2617 - Staatliche Kunsthalle Karlsruhe.jpg",
@@ -717,7 +775,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H71; Q104524418"
+  "notes": "type: painting; iconclass 71H71; Q104524418",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Johann König - Das Bad der Bathseba (Ashmolean Museum).jpg",
@@ -735,7 +794,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q19863050"
+  "notes": "type: painting; iconclass 71H712; Q19863050",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Nicolaas Verkolje - Bathseba door David bespied tijdens haar toilet 1716.jpg",
@@ -753,7 +813,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q19863034"
+  "notes": "type: painting; iconclass 71H712; Q19863034",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Pietro Liberi Betsabé Museum of Fine Arts Republica Moldova.jpg",
@@ -771,7 +832,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; painter lived 1605-1687; iconclass 71H712; Q19863033"
+  "notes": "type: painting; painter lived 1605-1687; iconclass 71H712; Q19863033",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Govert Flinck (Sibilla, G. J.) (1615-1660) - Bathseba im Bade - 1337 - Führermuseum.jpg",
@@ -783,13 +845,14 @@
   "country": "Dutch Republic",
   "painter_background": "protestant",
   "background_basis": "Wikidata religion: Reformed Christianity",
-  "museum": "Führermuseum|Dienst Verspreide Rijkscollecties|Stichting Nederlands Kunstbezit|Rijksdienst Beeldende Kunst|Cultural Heritage Agency of the Netherlands Art Collection|Munich Central Collecting Point|Museum Catharijneconvent|Instituut Collectie Nederland",
+  "museum": "Führermuseum|Cultural Heritage Agency of the Netherlands Art Collection|Dienst Verspreide Rijkscollecties|Stichting Nederlands Kunstbezit|Rijksdienst Beeldende Kunst|Museum Catharijneconvent|Instituut Collectie Nederland|Munich Central Collecting Point",
   "verses": "2 Samuel 11:4 (the letter is not in the text)",
   "moment": "Bathsheba receives a letter from David",
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; several creators on Wikidata; iconclass 71H713; Q21787564"
+  "notes": "type: painting; several creators on Wikidata; iconclass 71H713; Q21787564",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David and Bathsheba Florence 17th century.jpg",
@@ -807,7 +870,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H712; Q19863031"
+  "notes": "type: painting; iconclass 71H712; Q19863031",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David and Bathsheba (SM sg709).png",
@@ -825,6 +889,7 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71H71; Q64800063"
+  "notes": "type: painting; iconclass 71H71; Q64800063",
+  "in_sefaria": ""
  }
 ]

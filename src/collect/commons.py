@@ -28,7 +28,7 @@ OK_LICENSE = re.compile(r"public domain|^pd|cc0|no restrictions", re.I)
 COLUMNS = [
     "id", "story", "painting_title", "painter", "year", "period", "style", "country",
     "painter_background", "background_basis", "museum", "verses", "moment", "fame",
-    "in_alper", "set", "found_by", "image_file", "commons_title", "source_url", "license",
+    "in_alper", "in_sefaria", "set", "found_by", "image_file", "commons_title", "source_url", "license",
     "commons_artist", "commons_date", "width", "height", "sha1", "flags", "notes",
 ]
 

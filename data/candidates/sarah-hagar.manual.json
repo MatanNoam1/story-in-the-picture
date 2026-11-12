@@ -82,7 +82,8 @@
   "moment": "Hagar returns to Sarah and Abraham",
   "in_alper": true,
   "fame": "known",
-  "notes": "Alper list. Museum from Commons credit (KHM Bilddatenbank). Cortona also in the automatic list, check for duplicate."
+  "notes": "Alper list. Museum from Commons credit (KHM Bilddatenbank). Cortona also in the automatic list, check for duplicate.",
+  "in_sefaria": "https://www.sefaria.org/sheets/498022"
  },
  {
   "commons_title": "File:Jan Victors (1619-after 1676) - The Dismissal of Hagar - NMW A 31 - National Museum Cardiff.jpg",
@@ -201,7 +202,8 @@
   "moment": "Abram tells Sarai to do as she sees fit with Hagar",
   "in_alper": true,
   "fame": "obscure",
-  "notes": "Alper list. Google Art Project file chosen (3624 px); the alternative file 'Tissot Abram's Counsel to Sarai.jpg' is only 445 px wide. Museum from the other file's Jewish Museum source."
+  "notes": "Alper list. Google Art Project file chosen (3624 px); the alternative file 'Tissot Abram's Counsel to Sarai.jpg' is only 445 px wide. Museum from the other file's Jewish Museum source.",
+  "in_sefaria": "https://www.sefaria.org/sheets/498022"
  },
  {
   "commons_title": "File:Hagar in the Wilderness MET DT2013.jpg",
@@ -286,7 +288,8 @@
   "moment": "unknown",
   "in_alper": true,
   "fame": "obscure",
-  "notes": "In copyright (died after 1955). No Commons search done. Title, year and museum not known to the collector."
+  "notes": "In copyright (died after 1955). No Commons search done. Title, year and museum not known to the collector.",
+  "in_sefaria": "https://www.sefaria.org/sheets/498022"
  },
  {
   "commons_title": null,
@@ -372,5 +375,95 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "In copyright (died after 1955). No Commons search done. Title, year and museum not known to the collector."
+ },
+ {
+  "commons_title": "File:גירוש הגר וישמעאל (יאן ויקטורס).jpg",
+  "painting_title": "The Expulsion of Hagar and Ishmael",
+  "painter": "Jan Victors",
+  "year": "1650",
+  "period": "",
+  "style": "Dutch Golden Age",
+  "country": "Dutch Republic",
+  "painter_background": "protestant",
+  "background_basis": "Amsterdam, strict Calvinist",
+  "museum": "Israel Museum, Jerusalem",
+  "verses": "Genesis 21:14",
+  "moment": "Abraham sends Hagar and Ishmael away, Sarah watches",
+  "in_alper": true,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "this is the 1650 Victors of the Alper list"
+ },
+ {
+  "commons_title": "File:Attributed to Willem Drost - Dismissal of Hagar Genesis 219-21, I, 195.jpg",
+  "painting_title": "Abraham dismisses Hagar",
+  "painter": "Willem Drost",
+  "year": "c. 1656",
+  "period": "",
+  "style": "Dutch Golden Age",
+  "country": "Dutch Republic",
+  "painter_background": "protestant",
+  "background_basis": "by place: Amsterdam, Rembrandt pupil",
+  "museum": "unknown",
+  "verses": "Genesis 21:14",
+  "moment": "Abraham sends Hagar and Ishmael away",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "obscure",
+  "notes": "drawing, attributed"
+ },
+ {
+  "commons_title": "File:Tissot Hagar and the Angel in the Desert.jpg",
+  "painting_title": "Hagar and the Angel in the Desert",
+  "painter": "James Tissot",
+  "year": "c. 1896-1902",
+  "period": "",
+  "style": "19th century illustration",
+  "country": "France",
+  "painter_background": "catholic",
+  "background_basis": "French painter, returned to Catholicism in 1885, Bible illustrations",
+  "museum": "The Jewish Museum, New York",
+  "verses": "Genesis 16:7-12",
+  "moment": "the angel finds the pregnant Hagar at the well",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "Genesis 16, the first flight of Hagar; small image"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Sarah presents Hagar to Abraham",
+  "painter": "Rembrandt van Rijn",
+  "year": "1643-44",
+  "period": "",
+  "style": "Dutch Golden Age, drawing",
+  "country": "Dutch Republic",
+  "painter_background": "protestant",
+  "background_basis": "Amsterdam, Reformed Dutch Republic",
+  "museum": "unknown",
+  "verses": "Genesis 16:3",
+  "moment": "Sarah gives Hagar to Abraham",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "drawing; not found on Commons"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Sarah complaining of Hagar to Abraham",
+  "painter": "Rembrandt van Rijn",
+  "year": "c. 1640",
+  "period": "",
+  "style": "Dutch Golden Age, drawing",
+  "country": "Dutch Republic",
+  "painter_background": "protestant",
+  "background_basis": "Amsterdam, Reformed Dutch Republic",
+  "museum": "unknown",
+  "verses": "Genesis 16:5",
+  "moment": "Sarah complains, Hagar is pregnant",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "drawing; not found on Commons"
  }
 ]

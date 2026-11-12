@@ -15,7 +15,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Commons dates 1632 / 1632-1639. Other Commons files of the same subject exist (Gothenburg, Gemaldegalerie).",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Louis-Jean-François Lagrenée - Sarah présente Agar à Abraham.jpg",
@@ -33,7 +34,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "Alper list. Museum not stated on the Commons page (Flickr source).",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Sara presentando a la sierva egipcia Agar a su marido Abraham (Real Academia Catalana de Bellas Artes de San Jorge).jpg",
@@ -51,7 +53,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "Alper list. Commons spells the artist 'Vicenç Rodés i Aries'.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Hagar-Leaves-the-House-of-Abraham.jpg",
@@ -69,7 +72,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Commons gives 1615-1617, source arthermitage.org. Rubens also appears in the automatic list, check for duplicate.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Pietro da Cortona 001.jpg",
@@ -87,6 +91,7 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Alper list. Museum from Commons credit (KHM Bilddatenbank). Cortona also in the automatic list, check for duplicate.",
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
   "found_by": "manual"
  },
  {
@@ -105,7 +110,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "Alper lists 1650; the Commons page has no painting year. Not confirmed which Victors is the 1650 one. Victors also in the automatic list.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Jan Victors 001.jpg",
@@ -123,7 +129,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "Second Victors expulsion, a separate Commons file with a different date (c. 1635) from the Cardiff picture; composition difference not checked visually. May duplicate the automatic list.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Rembrandt van Rijn, Abraham Casting Out Hagar and Ishmael, 1637, NGA 10033.jpg",
@@ -141,7 +148,8 @@
   "in_alper": true,
   "fame": "famous",
   "notes": "Etching. Alper list. Museum inferred from the file name (NGA 10033) and CC0 donation note.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Christian Wilhelm Ernst Dietrich - The Expulsion of Hagar - 89.56 - Detroit Institute of Arts.jpg",
@@ -159,7 +167,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "Alper list. Already in the Isaac automatic list under same painter.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:014.Abraham Sends Hagar and Ishmael Away.jpg",
@@ -177,7 +186,8 @@
   "in_alper": true,
   "fame": "known",
   "notes": "Wood engraving from Doré's Bible. Alper list.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Tissot Sarai Is Taken to Pharaoh's Palace.jpg",
@@ -195,7 +205,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "Alper list but Genesis 12, outside strict scope Gen 16/21. Museum from the Commons credit (thejewishmuseum.org).",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:James Jacques Joseph Tissot - Abram's Counsel to Sarai - Google Art Project.jpg",
@@ -213,6 +224,7 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "Alper list. Google Art Project file chosen (3624 px); the alternative file 'Tissot Abram's Counsel to Sarai.jpg' is only 445 px wide. Museum from the other file's Jewish Museum source.",
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
   "found_by": "manual"
  },
  {
@@ -231,7 +243,8 @@
   "in_alper": false,
   "fame": "known",
   "notes": "Museum from the file name (MET).",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Hagar in the Wilderness (1819) by François-Joseph Navez.jpg",
@@ -249,7 +262,8 @@
   "in_alper": false,
   "fame": "obscure",
   "notes": "Source Artvee, museum not stated.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:015.Hagar and Ishmael in the Wilderness.jpg",
@@ -267,7 +281,8 @@
   "in_alper": false,
   "fame": "known",
   "notes": "Wood engraving. Same artist as the Alper Doré entry, different scene.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": null,
@@ -285,7 +300,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "In copyright (died after 1955). No Commons search done. Title, year and museum not known to the collector. Abel Pann: four works listed as one entry.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": null,
@@ -303,6 +319,7 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "In copyright (died after 1955). No Commons search done. Title, year and museum not known to the collector.",
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
   "found_by": "manual"
  },
  {
@@ -321,7 +338,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "In copyright (died after 1955). No Commons search done. Title, year and museum not known to the collector.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": null,
@@ -339,7 +357,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "In copyright (died after 1955). No Commons search done. Title, year and museum not known to the collector.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": null,
@@ -357,7 +376,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "In copyright (died after 1955). No Commons search done. Title, year and museum not known to the collector.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": null,
@@ -375,7 +395,8 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "In copyright (died after 1955). No Commons search done. Title, year and museum not known to the collector.",
-  "found_by": "manual"
+  "found_by": "manual",
+  "in_sefaria": ""
  },
  {
   "commons_title": null,
@@ -393,6 +414,102 @@
   "in_alper": true,
   "fame": "obscure",
   "notes": "In copyright (died after 1955). No Commons search done. Title, year and museum not known to the collector.",
+  "found_by": "manual",
+  "in_sefaria": ""
+ },
+ {
+  "commons_title": "File:גירוש הגר וישמעאל (יאן ויקטורס).jpg",
+  "painting_title": "The Expulsion of Hagar and Ishmael",
+  "painter": "Jan Victors",
+  "year": "1650",
+  "period": "Baroque",
+  "style": "Dutch Golden Age",
+  "country": "Dutch Republic",
+  "painter_background": "protestant",
+  "background_basis": "Amsterdam, strict Calvinist",
+  "museum": "Israel Museum, Jerusalem",
+  "verses": "Genesis 21:14",
+  "moment": "Abraham sends Hagar and Ishmael away, Sarah watches",
+  "in_alper": true,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "this is the 1650 Victors of the Alper list",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": "File:Attributed to Willem Drost - Dismissal of Hagar Genesis 219-21, I, 195.jpg",
+  "painting_title": "Abraham dismisses Hagar",
+  "painter": "Willem Drost",
+  "year": "c. 1656",
+  "period": "Baroque",
+  "style": "Dutch Golden Age",
+  "country": "Dutch Republic",
+  "painter_background": "protestant",
+  "background_basis": "by place: Amsterdam, Rembrandt pupil",
+  "museum": "unknown",
+  "verses": "Genesis 21:14",
+  "moment": "Abraham sends Hagar and Ishmael away",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "obscure",
+  "notes": "drawing, attributed",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": "File:Tissot Hagar and the Angel in the Desert.jpg",
+  "painting_title": "Hagar and the Angel in the Desert",
+  "painter": "James Tissot",
+  "year": "c. 1896-1902",
+  "period": "19th century",
+  "style": "19th century illustration",
+  "country": "France",
+  "painter_background": "catholic",
+  "background_basis": "French painter, returned to Catholicism in 1885, Bible illustrations",
+  "museum": "The Jewish Museum, New York",
+  "verses": "Genesis 16:7-12",
+  "moment": "the angel finds the pregnant Hagar at the well",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "Genesis 16, the first flight of Hagar; small image",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Sarah presents Hagar to Abraham",
+  "painter": "Rembrandt van Rijn",
+  "year": "1643-44",
+  "period": "Baroque",
+  "style": "Dutch Golden Age, drawing",
+  "country": "Dutch Republic",
+  "painter_background": "protestant",
+  "background_basis": "Amsterdam, Reformed Dutch Republic",
+  "museum": "unknown",
+  "verses": "Genesis 16:3",
+  "moment": "Sarah gives Hagar to Abraham",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "drawing; not found on Commons",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Sarah complaining of Hagar to Abraham",
+  "painter": "Rembrandt van Rijn",
+  "year": "c. 1640",
+  "period": "Baroque",
+  "style": "Dutch Golden Age, drawing",
+  "country": "Dutch Republic",
+  "painter_background": "protestant",
+  "background_basis": "Amsterdam, Reformed Dutch Republic",
+  "museum": "unknown",
+  "verses": "Genesis 16:5",
+  "moment": "Sarah complains, Hagar is pregnant",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "drawing; not found on Commons",
   "found_by": "manual"
  },
  {
@@ -411,7 +528,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C128; Q5655307"
+  "notes": "type: painting; iconclass 71C128; Q5655307",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Guercino Abramo ripudia Agar.jpg",
@@ -429,7 +547,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; iconclass 71C128; Q9138435"
+  "notes": "type: painting; iconclass 71C128; Q9138435",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bottani, Giuseppe - Agar et l'ange - c. 1776.JPG",
@@ -447,7 +566,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C128411; Q18573843"
+  "notes": "type: painting; iconclass 71C128411; Q18573843",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Agar et Ismael par Jean-Charles Cazin.jpg",
@@ -465,7 +585,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C12841; Q17490661"
+  "notes": "type: painting; iconclass 71C12841; Q17490661",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Herri met de Bles - Landscape with the Banishment of Hagar - WGA02265.jpg",
@@ -477,13 +598,14 @@
   "country": "Southern Netherlands",
   "painter_background": "catholic",
   "background_basis": "tagged (medium confidence): by place: Netherlandish landscape painter in Catholic Antwerp",
-  "museum": "Instituut Collectie Nederland|Jacques Goudstikker collection|Hermann Göring Collection|Munich Central Collecting Point|Bonnefanten Museum|Dienst Verspreide Rijkscollecties|Stichting Nederlands Kunstbezit|Rijksdienst Beeldende Kunst|Collection Goudstikker heirs|Kunsthandel P. de Boer",
+  "museum": "Munich Central Collecting Point|Instituut Collectie Nederland|Jacques Goudstikker collection|Hermann Göring Collection|Bonnefanten Museum|Dienst Verspreide Rijkscollecties|Stichting Nederlands Kunstbezit|Rijksdienst Beeldende Kunst|Collection Goudstikker heirs|Kunsthandel P. de Boer",
   "verses": "Genesis 21:9-21",
   "moment": "the banishment of Hagar and Ishmael (Genesis 21:9-21)",
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128; Q28073502"
+  "notes": "type: painting; iconclass 71C128; Q28073502",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Giovanni Battista Tiepolo 068.jpg",
@@ -501,7 +623,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C128411; Q5659648"
+  "notes": "type: painting; iconclass 71C128411; Q5659648",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Hagar and Ishmael MET DT283577.jpg",
@@ -509,7 +632,7 @@
   "painter": "Benjamin West",
   "year": "1789",
   "period": "18th century",
-  "style": "Romanticism|Neoclassicism",
+  "style": "Neoclassicism|Romanticism",
   "country": "United States",
   "painter_background": "protestant",
   "background_basis": "tagged (high confidence): American painter of Quaker birth, later Anglican; Royal Academy in London",
@@ -519,7 +642,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q19924011"
+  "notes": "type: painting; iconclass 71C128411; Q19924011",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Jean-François Millet (1814 - 1875) - Hagar en Ismaël - hwm0262 - The Mesdag Collection.jpg",
@@ -537,7 +661,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C12841; Q84962534"
+  "notes": "type: painting; iconclass 71C12841; Q84962534",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Paolo Caliari, gen. Veronese und Werkstatt, Kunsthistorisches Museum Wien, Gemäldegalerie - Der Engel erscheint Hagar in der Wüste - GG 3673 - Kunsthistorisches Museum.jpg",
@@ -545,7 +670,7 @@
   "painter": "Paolo Veronese",
   "year": "1585",
   "period": "Renaissance",
-  "style": "Venetian school|Veronese school|Mannerism|High Renaissance",
+  "style": "Venetian school|Mannerism|Veronese school|High Renaissance",
   "country": "Republic of Venice",
   "painter_background": "catholic",
   "background_basis": "Wikidata religion: Catholicism",
@@ -555,7 +680,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q27979465"
+  "notes": "type: painting; iconclass 71C128411; Q27979465",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Bacciarelli Hagar in the desert.jpg",
@@ -564,7 +690,7 @@
   "year": "1770",
   "period": "18th century",
   "style": "Baroque|Classicism",
-  "country": "Russian Empire|Polish–Lithuanian Commonwealth",
+  "country": "Polish–Lithuanian Commonwealth|Russian Empire",
   "painter_background": "catholic",
   "background_basis": "tagged (high confidence): Rome-born court painter in Catholic Warsaw",
   "museum": "National Museum in Warsaw",
@@ -573,7 +699,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: pastel artwork|drawing; iconclass 71C128411; Q28920208"
+  "notes": "type: pastel artwork|drawing; iconclass 71C128411; Q28920208",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Josef Danhauser - Abraham verstößt Hagar und Ismael - 2553 - Kunsthistorisches Museum.jpg",
@@ -591,7 +718,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1283; Q28008493"
+  "notes": "type: painting; iconclass 71C1283; Q28008493",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Anonymous - Verstoßung der Hagar (Im Mittelgrund rechts, der umhertollende Ismael, im Hintergrund links, der Engel erscheint Hagar in der Wüste) - GG 6820 - Kunsthistorisches Museum.jpg",
@@ -609,7 +737,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128; Q27982220"
+  "notes": "type: painting; iconclass 71C128; Q27982220",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Nicolaes Maes - Dismissal of Hagar and Ishmael.jpg",
@@ -627,7 +756,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C128; Q19904878"
+  "notes": "type: painting; iconclass 71C128; Q19904878",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Pièrre Joseph Verhaghen - Abraham verdrijft Hagar en Ismaël - 491 - Royal Museum of Fine Arts Antwerp.jpg",
@@ -645,7 +775,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1283; Q21614802"
+  "notes": "type: painting; iconclass 71C1283; Q21614802",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Hagar and Ishmael MET ap25.198.jpg",
@@ -663,7 +794,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C12841; Q20172607"
+  "notes": "type: painting; iconclass 71C12841; Q20172607",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Adriaen van der Werff 020.jpg",
@@ -681,7 +813,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C128; Q50325982"
+  "notes": "type: painting; iconclass 71C128; Q50325982",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Claude Lorrain - Die Verstoßung der Hagar (1668).jpg",
@@ -699,7 +832,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C1283; Q28795868"
+  "notes": "type: painting; iconclass 71C1283; Q28795868",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:The Dismissal of Hagar c1653-1654 Gabriel Metsu.jpg",
@@ -717,7 +851,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C128; Q21607747"
+  "notes": "type: painting; iconclass 71C128; Q21607747",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Eeckhout hagar.JPG",
@@ -735,7 +870,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C1283; Q9380050"
+  "notes": "type: painting; iconclass 71C1283; Q9380050",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Jan Steen - Dismissal of Hagar.jpg",
@@ -753,7 +889,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C1283; Q29424233"
+  "notes": "type: painting; iconclass 71C1283; Q29424233",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Karel Dujardin - Hagar and Ishmael in the Wilderness.jpg",
@@ -771,7 +908,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C128411; Q59771330"
+  "notes": "type: painting; iconclass 71C128411; Q59771330",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:L'Ange apparaissant à Agar dans le désert - Pier Francesco Mola - Musée du Louvre Peintures INV 393 ; MR 349.jpg",
@@ -789,7 +927,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C128411; Q18573612"
+  "notes": "type: painting; iconclass 71C128411; Q18573612",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Abraham Bloemaert - An angel appears and reveals a well of water to Hagar.jpg",
@@ -807,7 +946,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: drawing; iconclass 71C128411; Q56422415"
+  "notes": "type: drawing; iconclass 71C128411; Q56422415",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Arent de Gelder - Hannah Presenting Samuel to Eli, circa 1710.jpg",
@@ -825,7 +965,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128; Q123510001"
+  "notes": "type: painting; iconclass 71C128; Q123510001",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Abraham Dismissing Hagar and Ishmael MET DP143212.jpg",
@@ -843,7 +984,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1282; Q19912499"
+  "notes": "type: painting; iconclass 71C1282; Q19912499",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Neer, Eglon van der - Hagar und Ismael in der Wüste.jpg",
@@ -861,7 +1003,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q30057599"
+  "notes": "type: painting; iconclass 71C128411; Q30057599",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Federico Bencovich - Hagar and Ishmael in the Desert.jpg",
@@ -879,7 +1022,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1284; Q24201578"
+  "notes": "type: painting; iconclass 71C1284; Q24201578",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Francesco Cozza 001.jpg",
@@ -897,7 +1041,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q17335966"
+  "notes": "type: painting; iconclass 71C128411; Q17335966",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Frans Wouters - Landscape with Hagar and the Angel.jpg",
@@ -915,7 +1060,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q27981022"
+  "notes": "type: painting; iconclass 71C128411; Q27981022",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Hagar (Georg Engelhard Schröder) - Nationalmuseum - 38986.tif",
@@ -933,7 +1079,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q18581118"
+  "notes": "type: painting; iconclass 71C128411; Q18581118",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Gérard de Lairesse - Hagar in the Desert - WGA12392.jpg",
@@ -951,7 +1098,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q21733223"
+  "notes": "type: painting; iconclass 71C128411; Q21733223",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Agar et l'Ange - Giuseppe Bartolomeo - Q18573780.jpg",
@@ -969,7 +1117,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q18573780"
+  "notes": "type: painting; iconclass 71C128411; Q18573780",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Kneller, Godfrey — Abraham verstöß Hagar und Ismael — um 1640.JPG",
@@ -978,7 +1127,7 @@
   "year": "1670",
   "period": "Baroque",
   "style": "realism",
-  "country": "Germany|Kingdom of Great Britain",
+  "country": "Kingdom of Great Britain|Germany",
   "painter_background": "protestant",
   "background_basis": "tagged (medium confidence): born in Lubeck, Lutheran then Anglican in England; court portraitist",
   "museum": "Bavarian State Painting Collections",
@@ -987,7 +1136,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128; Q30006651"
+  "notes": "type: painting; iconclass 71C128; Q30006651",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Govert Flinck (1615 - 1660) - The repudiation of the Hagar - 815 - Gemäldegalerie.jpg",
@@ -1005,7 +1155,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128; Q107439027"
+  "notes": "type: painting; iconclass 71C128; Q107439027",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Hagar and the Angel in the Desert (SM 2089).png",
@@ -1023,7 +1174,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q64786817"
+  "notes": "type: painting; iconclass 71C128411; Q64786817",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Hagar en Ismaël in de woestijn Centraal Museum 2271.jpg",
@@ -1041,7 +1193,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1284; Q24066167"
+  "notes": "type: painting; iconclass 71C1284; Q24066167",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Mattia Preti - Ein Engel weist Hagar die Quelle - 469 - Bavarian State Painting Collections.jpg",
@@ -1059,7 +1212,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q29898654"
+  "notes": "type: painting; iconclass 71C128411; Q29898654",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Philips Augustijn Immenraet - The Repudiation of Hagar.jpg",
@@ -1077,7 +1231,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128; Q27982275"
+  "notes": "type: painting; iconclass 71C128; Q27982275",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Hagar and the Angel LACMA M.85.117.jpg",
@@ -1095,7 +1250,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C12841; Q20881762"
+  "notes": "type: painting; iconclass 71C12841; Q20881762",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Pieter van Bie - De verstoting van Hagar (Genesis 21, 14) - ГЭ-3420 - Hermitage Museum.jpg",
@@ -1113,7 +1269,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1282; Q61742940"
+  "notes": "type: painting; iconclass 71C1282; Q61742940",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Willem Bartsius - Abraham pleit tevergeefs voor Hagar bij Sara (Genesi 21-9-11) - 71.PA.70 - J. Paul Getty Museum.jpg",
@@ -1131,7 +1288,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1282; Q114903737"
+  "notes": "type: painting; iconclass 71C1282; Q114903737",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Willem van Mieris - Expulsion of Hagar - WGA15644.jpg",
@@ -1149,7 +1307,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1282; Q21730609"
+  "notes": "type: painting; iconclass 71C1282; Q21730609",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Hagar and Ishmael Saved by the Angel - Sebastiano Ricci.jpg",
@@ -1167,7 +1326,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q18529404"
+  "notes": "type: painting; iconclass 71C128411; Q18529404",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Mola, Pietro Francesco - Hagar and Ishmael - Google Art Project.jpg",
@@ -1185,7 +1345,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q23929012"
+  "notes": "type: painting; iconclass 71C128411; Q23929012",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Michel Dorigny - Hagar and the Angel - BF.1991.7 - Museum of Fine Arts.jpg",
@@ -1203,6 +1364,7 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C128411; Q28038957"
+  "notes": "type: painting; iconclass 71C128411; Q28038957",
+  "in_sefaria": ""
  }
 ]

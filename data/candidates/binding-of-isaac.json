@@ -15,6 +15,7 @@
   "in_alper": false,
   "fame": "known",
   "notes": "Mural on the Torah shrine wall. Image is 432 x 672 px, below 800 px. Commons description says current location Damascus. Another file, Dura Europos Synagogue Sacrifice of Isaac.jpg, is a 297 px detail.",
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
   "found_by": "manual"
  },
  {
@@ -33,6 +34,273 @@
   "in_alper": false,
   "fame": "known",
   "notes": "Wood engraving from Doré's Bible.",
+  "found_by": "manual",
+  "in_sefaria": ""
+ },
+ {
+  "commons_title": "File:Beit alfa02.jpg",
+  "painting_title": "Binding of Isaac, Beth Alpha synagogue mosaic",
+  "painter": "unknown",
+  "year": "6th century",
+  "period": "",
+  "style": "Byzantine period synagogue mosaic",
+  "country": "Land of Israel",
+  "painter_background": "jewish",
+  "background_basis": "synagogue floor, signed by Marianos and his son Hanina",
+  "museum": "Beth Alpha Synagogue",
+  "verses": "Genesis 22:3-13",
+  "moment": "the servants with the ass, the ram, the hand of God, Abraham with Isaac at the altar",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
+  "fame": "famous",
+  "notes": "mosaic, not a painting",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": "File:Sacrifice of Isaac-Caravaggio (Uffizi).jpg",
+  "painting_title": "The Sacrifice of Isaac",
+  "painter": "Caravaggio",
+  "year": "1601-02",
+  "period": "Baroque",
+  "style": "Italian Baroque",
+  "country": "Papal States",
+  "painter_background": "catholic",
+  "background_basis": "Rome, painted for Maffeo Barberini, later Pope Urban VIII",
+  "museum": "Uffizi Gallery",
+  "verses": "Genesis 22:10-12",
+  "moment": "the angel restrains Abraham's hand",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
+  "fame": "famous",
+  "notes": "year as on the Sefaria sheet; the Wikidata item has no creator label",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": "File:Rembrandt van Rijn, Abraham and Isaac, 1645, NGA 46905.jpg",
+  "painting_title": "Abraham and Isaac",
+  "painter": "Rembrandt van Rijn",
+  "year": "1645",
+  "period": "Baroque",
+  "style": "Dutch Golden Age",
+  "country": "Dutch Republic",
+  "painter_background": "protestant",
+  "background_basis": "Amsterdam, Reformed Dutch Republic",
+  "museum": "National Gallery of Art, Washington",
+  "verses": "Genesis 22:7-8",
+  "moment": "Abraham and Isaac talk on the way, Isaac carries the wood",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
+  "fame": "known",
+  "notes": "etching; the Sefaria sheet calls it Abraham's Sacrifice, 1645",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": "File:Rembrandt van Rijn, Abraham's Sacrifice, 1655, NGA 9957.jpg",
+  "painting_title": "Abraham's Sacrifice",
+  "painter": "Rembrandt van Rijn",
+  "year": "1655",
+  "period": "Baroque",
+  "style": "Dutch Golden Age",
+  "country": "Dutch Republic",
+  "painter_background": "protestant",
+  "background_basis": "Amsterdam, Reformed Dutch Republic",
+  "museum": "National Gallery of Art, Washington",
+  "verses": "Genesis 22:10-12",
+  "moment": "the angel holds Abraham from behind",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
+  "fame": "known",
+  "notes": "etching; the Sefaria sheet calls it Abraham and Isaac, 1655",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": "File:Ibrahim's sacrifice of Emsaeil is stopped by Jibril delivering a sheep instead cropped.jpg",
+  "painting_title": "Ibrahim's sacrifice, from a Qisas al-Anbiya manuscript",
+  "painter": "unknown",
+  "year": "1577",
+  "period": "Renaissance",
+  "style": "Persian miniature",
+  "country": "Safavid Iran",
+  "painter_background": "muslim",
+  "background_basis": "Persian Islamic manuscript of the Stories of the Prophets; the son is Ishmael in this tradition",
+  "museum": "unknown",
+  "verses": "Genesis 22:10-13",
+  "moment": "the angel brings the ram",
+  "in_alper": false,
+  "in_sefaria": "",
+  "fame": "obscure",
+  "notes": "NOT the Riza-i Abbasi miniature on the Sefaria sheet, a different manuscript of the same book; cropped",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Abraham's Sacrifice, Qisas al-Anbiya",
+  "painter": "Riza-i Abbasi",
+  "year": "16th century",
+  "period": "",
+  "style": "Persian miniature",
+  "country": "Safavid Iran",
+  "painter_background": "muslim",
+  "background_basis": "Persian Islamic manuscript",
+  "museum": "unknown",
+  "verses": "Genesis 22:10-13",
+  "moment": "the angel brings the ram",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
+  "fame": "known",
+  "notes": "not found on Commons",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Akedah, Venice Haggadah",
+  "painter": "unknown",
+  "year": "1609",
+  "period": "Baroque",
+  "style": "woodcut in a printed Haggadah",
+  "country": "Republic of Venice",
+  "painter_background": "jewish",
+  "background_basis": "Hebrew Haggadah printed in Venice",
+  "museum": "unknown",
+  "verses": "Genesis 22",
+  "moment": "unknown",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
+  "fame": "known",
+  "notes": "not found on Commons",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Akedat Yitzhak",
+  "painter": "Moshe Shah Mizrahi",
+  "year": "c. 1920",
+  "period": "Modern",
+  "style": "Jerusalem folk art",
+  "country": "Ottoman and Mandate Palestine",
+  "painter_background": "jewish",
+  "background_basis": "Jewish folk artist in Jerusalem, born in Tehran",
+  "museum": "unknown",
+  "verses": "Genesis 22",
+  "moment": "several scenes in registers",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
+  "fame": "known",
+  "notes": "not found on Commons; may be public domain",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Sarah",
+  "painter": "Mordecai Ardon",
+  "year": "1947",
+  "period": "Modern",
+  "style": "Modern",
+  "country": "Israel",
+  "painter_background": "jewish",
+  "background_basis": "Israeli painter",
+  "museum": "unknown",
+  "verses": "Genesis 22-23",
+  "moment": "Sarah mourns over Isaac",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
+  "fame": "known",
+  "notes": "in copyright, no image",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Akedat Yitzhak",
+  "painter": "Yitzhak Frenkel",
+  "year": "1960",
+  "period": "Modern",
+  "style": "Modern",
+  "country": "Israel",
+  "painter_background": "jewish",
+  "background_basis": "Israeli painter",
+  "museum": "unknown",
+  "verses": "Genesis 22",
+  "moment": "Isaac on the altar, Sarah under it",
+  "in_alper": true,
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
+  "fame": "known",
+  "notes": "in copyright, no image; also on the Alper list (under Sarah and Hagar)",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "The Binding of Isaac",
+  "painter": "Menashe Kadishman",
+  "year": "1982-85",
+  "period": "Modern",
+  "style": "Modern",
+  "country": "Israel",
+  "painter_background": "jewish",
+  "background_basis": "Israeli artist",
+  "museum": "unknown",
+  "verses": "Genesis 22",
+  "moment": "unknown",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498544",
+  "fame": "known",
+  "notes": "in copyright, no image",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Abraham's Dream",
+  "painter": "Shraga Weil",
+  "year": "1970",
+  "period": "Modern",
+  "style": "Modern, silkscreen",
+  "country": "Israel",
+  "painter_background": "jewish",
+  "background_basis": "Israeli artist",
+  "museum": "unknown",
+  "verses": "Genesis 22:1-2",
+  "moment": "the command",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "in copyright, no image",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "On the way to the Mountain",
+  "painter": "Avraham Ofek",
+  "year": "1980s",
+  "period": "Modern",
+  "style": "Modern",
+  "country": "Israel",
+  "painter_background": "jewish",
+  "background_basis": "Israeli painter",
+  "museum": "unknown",
+  "verses": "Genesis 22:6-8",
+  "moment": "Abraham and Isaac on the way",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "in copyright, no image",
+  "found_by": "manual"
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Binding of Isaac",
+  "painter": "Abel Pann",
+  "year": "1923",
+  "period": "Modern",
+  "style": "Modern",
+  "country": "Mandate Palestine",
+  "painter_background": "jewish",
+  "background_basis": "Bezalel painter in Jerusalem",
+  "museum": "unknown",
+  "verses": "Genesis 22",
+  "moment": "unknown",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/498022",
+  "fame": "known",
+  "notes": "in copyright, no image (the painter died in 1963)",
   "found_by": "manual"
  },
  {
@@ -51,7 +319,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; iconclass 71C13131; Q3944647"
+  "notes": "type: painting; iconclass 71C13131; Q3944647",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Rembrandt Harmensz. van Rijn 035.jpg",
@@ -69,7 +338,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "famous",
-  "notes": "type: painting; iconclass 71C131; Q10749451"
+  "notes": "type: painting; iconclass 71C131; Q10749451",
+  "in_sefaria": "https://www.sefaria.org/sheets/498544"
  },
  {
   "commons_title": "File:The Sacrifice of Isaac MET DT200612.jpg",
@@ -87,7 +357,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C131311; Q19905442"
+  "notes": "type: painting; iconclass 71C131311; Q19905442",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Santiago Rebull - The Sacrifice of Isaac - Google Art Project.jpg",
@@ -105,7 +376,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q28810740"
+  "notes": "type: painting; iconclass 71C131311; Q28810740",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Soultzmatt StSebastien68.jpg",
@@ -123,7 +395,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q29114340"
+  "notes": "type: painting; iconclass 71C131311; Q29114340",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Sacrifice of Isaac-Caravaggio (c. 1603).jpg",
@@ -141,25 +414,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C1313; Q3226847"
- },
- {
-  "commons_title": "File:Sacrifice of Isaac-Caravaggio (Uffizi).jpg",
-  "painting_title": "Sacrifice of Isaac",
-  "painter": "unknown",
-  "year": "1600",
-  "period": "Baroque",
-  "style": "Italian Baroque painting",
-  "country": "",
-  "painter_background": "unknown",
-  "background_basis": "",
-  "museum": "Uffizi Gallery",
-  "verses": "Genesis 22:1-19",
-  "moment": "the sacrifice of Isaac (Genesis 22)",
-  "in_alper": false,
-  "found_by": "wikidata",
-  "fame": "famous",
-  "notes": "type: painting; iconclass 71C131; Q2284829"
+  "notes": "type: painting; iconclass 71C1313; Q3226847",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Christian Wilhelm Ernst Dietrich - Sacrifice of Isaac - Eremitage.jpg",
@@ -177,7 +433,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1314; Q21728743"
+  "notes": "type: painting; iconclass 71C1314; Q21728743",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Lucas Cranach d.Ä. - Das Opfer Abrahams (Neue Residenz Bamberg).jpg",
@@ -195,7 +452,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C131311; Q23928263"
+  "notes": "type: painting; iconclass 71C131311; Q23928263",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Abraham s sacrifice of Isaac - Federico Bencovich.jpg",
@@ -213,7 +471,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C131311; Q22671007"
+  "notes": "type: painting; iconclass 71C131311; Q22671007",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Study for \"Abraham Offering up Isaac\" (John Singleton Copley).jpg",
@@ -231,7 +490,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q33156861"
+  "notes": "type: painting; iconclass 71C131311; Q33156861",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Stanza di eliodoro, volta 02 sacrificio di isacco.jpg",
@@ -249,7 +509,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C13131; Q3944652"
+  "notes": "type: painting; iconclass 71C13131; Q3944652",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Orrente-isaac.jpg",
@@ -267,7 +528,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C13131; Q11796540"
+  "notes": "type: painting; iconclass 71C13131; Q11796540",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Guebwiller NotreDame69.jpg",
@@ -285,7 +547,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; painter lived 1736-1824; iconclass 71C131311; Q29115247"
+  "notes": "type: painting; painter lived 1736-1824; iconclass 71C131311; Q29115247",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Braunschweiger Monogrammist 001.jpg",
@@ -303,7 +566,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C1311; Q29648866"
+  "notes": "type: painting; iconclass 71C1311; Q29648866",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Sacrificio de Isaac - Antonio del Castillo y Saavedra.jpg",
@@ -311,7 +575,7 @@
   "painter": "unknown",
   "year": "1650",
   "period": "Baroque",
-  "style": "Cordoba School of Painting|Baroque painting",
+  "style": "Baroque painting|Cordoba School of Painting",
   "country": "",
   "painter_background": "unknown",
   "background_basis": "",
@@ -321,7 +585,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C1312; Q25414934"
+  "notes": "type: painting; iconclass 71C1312; Q25414934",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:William Blake - Abraham and Isaac object 1 Butlin 382.jpg",
@@ -339,7 +604,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1314; Q23682909"
+  "notes": "type: painting; iconclass 71C1314; Q23682909",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Jan Brueghel, the Elder - Wooded Landscape with Abraham and Isaac - Google Art Project.jpg",
@@ -357,7 +623,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C1311; Q23947300"
+  "notes": "type: painting; iconclass 71C1311; Q23947300",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Lanzani, sacrificio di isacco.jpg",
@@ -375,7 +642,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C13131; Q3944651"
+  "notes": "type: painting; iconclass 71C13131; Q3944651",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Isacco.jpg",
@@ -393,7 +661,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q18572441"
+  "notes": "type: painting; iconclass 71C131311; Q18572441",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Anthony van Dyck - Abraham and Isaac - WGA07427.jpg",
@@ -411,7 +680,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C1311; Q88069191"
+  "notes": "type: painting; iconclass 71C1311; Q88069191",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Francesco da Ponte, gen. Francesco Bassano - Sommer (Opferung Isaaks) - GG 4302 - Kunsthistorisches Museum.jpg",
@@ -429,7 +699,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C13131; Q27978235"
+  "notes": "type: painting; iconclass 71C13131; Q27978235",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:El sacrificio de Isaac (Domenichino).jpg",
@@ -447,7 +718,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C131311; Q27700172"
+  "notes": "type: painting; iconclass 71C131311; Q27700172",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Salviati Abraham's sacrifice.jpg",
@@ -465,7 +737,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: drawing; iconclass 71C1313; Q31202658"
+  "notes": "type: drawing; iconclass 71C1313; Q31202658",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Abraham sacrifices the ram instead of Isaac, by Jan Lievens.jpg",
@@ -483,7 +756,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C1314; Q117226105"
+  "notes": "type: painting; iconclass 71C1314; Q117226105",
+  "in_sefaria": "https://www.sefaria.org/sheets/498022"
  },
  {
   "commons_title": "File:Landscape with the Offering of Isaac by Herri met de Bles (Flemish), c. 1540.jpg",
@@ -501,7 +775,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q46954747"
+  "notes": "type: painting; iconclass 71C131311; Q46954747",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Ajaccio Stomer sacrifice Isaac.JPG",
@@ -519,7 +794,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C131311; Q55168764"
+  "notes": "type: painting; iconclass 71C131311; Q55168764",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Sacrifice of Isaac (Veronese).jpg",
@@ -527,7 +803,7 @@
   "painter": "Paolo Veronese",
   "year": "1585",
   "period": "Renaissance",
-  "style": "Mannerism|Venetian school|High Renaissance|Veronese school",
+  "style": "Mannerism|High Renaissance|Venetian school|Veronese school",
   "country": "Republic of Venice",
   "painter_background": "catholic",
   "background_basis": "Wikidata religion: Catholicism",
@@ -537,7 +813,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q27698853"
+  "notes": "type: painting; iconclass 71C131311; Q27698853",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Peter Paul Rubens - Het offer van Abraham, Een engel weerhoudt Abraham om Isaak te offeren (Genesis 22-10-12) - 66-3 - Nelson-Atkins Museum of Art.jpg",
@@ -555,7 +832,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C131311; Q64577274"
+  "notes": "type: painting; iconclass 71C131311; Q64577274",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Anonymous - Abrahams offer - SA 2066 - Amsterdam Museum.jpg",
@@ -573,7 +851,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q17525711"
+  "notes": "type: painting; iconclass 71C131311; Q17525711",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Pieter Lastman - The Angel of the Lord Preventing Abraham from Sacrificing his Son Isaac - WGA12483.jpg",
@@ -591,7 +870,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "known",
-  "notes": "type: painting; iconclass 71C131311; Q29656174"
+  "notes": "type: painting; iconclass 71C131311; Q29656174",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Abraham Govaerts - Waldlandschaft mit Abrahamsopfer - 4818 - Bavarian State Painting Collections.jpg",
@@ -609,7 +889,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1313; Q30094377"
+  "notes": "type: painting; iconclass 71C1313; Q30094377",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Cornelis van Poelenburch - Landschap met Abraham en Isaac - 388 - Fitzwilliam Museum.jpg",
@@ -627,7 +908,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1311; Q50812802"
+  "notes": "type: painting; iconclass 71C1311; Q50812802",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:David Teniers, the younger - Abraham's Sacrifice of Isaac - 1936.123 - Art Institute of Chicago.jpg",
@@ -645,7 +927,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q20267520"
+  "notes": "type: painting; iconclass 71C131311; Q20267520",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Isaks offrande (Georg Engelhard Schröder) - Nationalmuseum - 38993.tif",
@@ -663,7 +946,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q18581160"
+  "notes": "type: painting; iconclass 71C131311; Q18581160",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Abraham s'apprêtant à sacrifier Isaac - Giovanni Antonio Burrini - Q18573501.jpg",
@@ -681,7 +965,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q18573501"
+  "notes": "type: painting; iconclass 71C131311; Q18573501",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Piazzetta - Das Opfer Abrahams, 1730-35, Gal.-Nr. 569.jpg",
@@ -699,7 +984,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q50326498"
+  "notes": "type: painting; iconclass 71C131311; Q50326498",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Cathédrale Saint-Étienne de Toulouse - Sacrifice d'Abraham - Hilaire Pader.jpg",
@@ -717,7 +1003,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q29264981"
+  "notes": "type: painting; iconclass 71C131311; Q29264981",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:LA HYRE Laurent de Le Sacrifice d'Abraham Huile sur toile.jpg",
@@ -735,7 +1022,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q43560908"
+  "notes": "type: painting; iconclass 71C131311; Q43560908",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Nicolaes Maes - The sacrifice of Abraham.jpeg",
@@ -747,13 +1035,14 @@
   "country": "Dutch Republic",
   "painter_background": "protestant",
   "background_basis": "Wikidata religion: Reformed Christianity",
-  "museum": "Agnes Etherington Art Centre|Bader collection",
+  "museum": "Bader collection|Agnes Etherington Art Centre",
   "verses": "Genesis 22:10",
   "moment": "Abraham picks up the knife to kill Isaac",
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C1313; Q60193040"
+  "notes": "type: painting; iconclass 71C1313; Q60193040",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:De Bray - Sacrifice of Isaac DSC6897.jpg",
@@ -771,7 +1060,8 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: painting; iconclass 71C131311; Q18573597"
+  "notes": "type: painting; iconclass 71C131311; Q18573597",
+  "in_sefaria": ""
  },
  {
   "commons_title": "File:Götz Abraham and Isaac.jpg",
@@ -789,6 +1079,7 @@
   "in_alper": false,
   "found_by": "wikidata",
   "fame": "obscure",
-  "notes": "type: drawing; iconclass 71C13111; Q28839202"
+  "notes": "type: drawing; iconclass 71C13111; Q28839202",
+  "in_sefaria": ""
  }
 ]

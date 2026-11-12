@@ -31,7 +31,8 @@
   "moment": "David watches Bathsheba bathing",
   "in_alper": true,
   "fame": "known",
-  "notes": "Alper list. The title given in the task ('Jan Massys David and Bathsheba.JPG') does not exist; the real file is 'Jan Massys - David and Bathsheba.JPG' (1024 px). Louvre inferred from a sibling Commons file (INV 1446), not from this page. Commons names the artist Jan Matsys."
+  "notes": "Alper list. The title given in the task ('Jan Massys David and Bathsheba.JPG') does not exist; the real file is 'Jan Massys - David and Bathsheba.JPG' (1024 px). Louvre inferred from a sibling Commons file (INV 1446), not from this page. Commons names the artist Jan Matsys.",
+  "in_sefaria": "https://www.sefaria.org/sheets/499012"
  },
  {
   "commons_title": "File:Bathsheba (c.1827), by Francesco Hayez.jpg",
@@ -219,5 +220,23 @@
   "in_alper": true,
   "fame": "famous",
   "notes": "In copyright. One entry for several Alper works."
+ },
+ {
+  "commons_title": null,
+  "painting_title": "David observes Bathsheba, Book of Hours",
+  "painter": "unknown",
+  "year": "c. 1500",
+  "period": "",
+  "style": "manuscript illumination",
+  "country": "France",
+  "painter_background": "catholic",
+  "background_basis": "Catholic prayer book",
+  "museum": "Morgan Library, New York",
+  "verses": "2 Samuel 11:2",
+  "moment": "David sees Bathsheba bathing",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/499012",
+  "fame": "known",
+  "notes": "the exact manuscript is not named on the sheet; not searched on Commons"
  }
 ]

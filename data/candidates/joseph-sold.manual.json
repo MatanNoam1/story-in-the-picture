@@ -15,5 +15,41 @@
   "in_alper": false,
   "fame": "obscure",
   "notes": "Fresco. Date and Berlin location are from general knowledge, not the Commons page. License on the Commons PHOTO is CC BY-SA 4.0 (photographer Dosseman), the fresco itself is public domain: check the project license rule."
+ },
+ {
+  "commons_title": "File:Ferenczy, Károly - Joseph Sold into Slavery by his Brothers (1900).jpg",
+  "painting_title": "Joseph Sold into Slavery by his Brothers",
+  "painter": "Károly Ferenczy",
+  "year": "1900",
+  "period": "",
+  "style": "Nagybanya school",
+  "country": "Hungary",
+  "painter_background": "unknown",
+  "background_basis": "Hungarian painter, confession not checked",
+  "museum": "unknown",
+  "verses": "Genesis 37:28",
+  "moment": "Joseph is sold",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/496683",
+  "fame": "known",
+  "notes": ""
+ },
+ {
+  "commons_title": null,
+  "painting_title": "Joseph and his brothers",
+  "painter": "Mir Ali",
+  "year": "16th century",
+  "period": "",
+  "style": "Persian miniature",
+  "country": "Persia",
+  "painter_background": "muslim",
+  "background_basis": "Persian Islamic manuscript",
+  "museum": "unknown",
+  "verses": "Genesis 37",
+  "moment": "the brothers with Jacob and Joseph",
+  "in_alper": false,
+  "in_sefaria": "https://www.sefaria.org/sheets/496683",
+  "fame": "known",
+  "notes": "not found on Commons"
  }
 ]

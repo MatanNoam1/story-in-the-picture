@@ -34,6 +34,7 @@ python src/collect/commons.py <story>     # check, download, write -> data/bench
 | painter_background, background_basis | Wikidata "religion" of the painter. If missing: `data/painters.json`, tagged from art-history knowledge, with a basis line and a confidence |
 | in_alper | true if the work is in the appendix of the Alper paper |
 | found_by | wikidata or manual |
+| in_sefaria | link to the Sefaria "Art as Midrash" sheet that discusses the work, else empty. Works of the automatic list are marked through `data/sefaria.json` |
 | license, commons_artist, commons_date, width, height, sha1 | Wikimedia Commons API |
 | flags | problems found by the script, see below |
 
@@ -47,6 +48,12 @@ python src/collect/commons.py <story>     # check, download, write -> data/bench
 - `same_file_as_...`, `title_not_found`.
 
 ## Open before the tags are used in an analysis
+
+- A work with `in_sefaria` has an expert reading on its sheet. That reading is the answer key for stage 2,
+  so the sheet text about a benchmark work must not go into the knowledge base.
+- Sefaria sheets checked so far: Binding of Isaac (498544), Joseph (496683), David (499012), Abraham's trials (498022).
+  Sculpture and textiles on the sheets were left out. Works that are in copyright or not on Commons are listed without an image.
+- `painter_background` has a sixth value, `muslim`, for the Persian manuscripts.
 
 - `painter_background` tags from `data/painters.json` were not checked by a person. Low confidence tags are marked in `background_basis`.
 - `fame` is a proxy. It measures how known the painting is on Wikipedia, not how often a model saw it.
