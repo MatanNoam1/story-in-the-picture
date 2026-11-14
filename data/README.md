@@ -51,10 +51,11 @@ python src/collect/commons.py <story>     # check, download, write -> data/bench
 
 - A work with `in_sefaria` has an expert reading on its sheet. That reading is the answer key for stage 2,
   so the sheet text about a benchmark work must not go into the knowledge base.
-- Sefaria sheets checked so far: Binding of Isaac (498544), Joseph (496683), David (499012), Abraham's trials (498022).
+- Sefaria sheets checked so far (first five stories only): Binding of Isaac (498544), Joseph (496683), David (499012), Abraham's trials (498022).
   Sculpture and textiles on the sheets were left out. Works that are in copyright or not on Commons are listed without an image.
-- `painter_background` has a sixth value, `muslim`, for the Persian manuscripts.
+- `painter_background` also has the values `muslim` and `orthodox`.
 
 - `painter_background` tags from `data/painters.json` were not checked by a person. Low confidence tags are marked in `background_basis`.
 - `fame` is a proxy. It measures how known the painting is on Wikipedia, not how often a model saw it.
 - Works with no Iconclass code on Wikidata are missed by the automatic list. Jewish painters and the 19th and 20th century are thin.
+- In the ten stories added on 14.11 the verses are those of the whole story, not of the moment shown.

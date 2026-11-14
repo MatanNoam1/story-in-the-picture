@@ -75,5 +75,116 @@
       "71D1252": "Genesis 37:28",
       "71D128": "Genesis 37:31-33"
     }
+  },
+  "adam-eve-fall": {
+    "name": "Adam and Eve: the temptation and the fall",
+    "iconclass": [
+      "71A42"
+    ],
+    "verses": {
+      "71A42": "Genesis 3:1-7"
+    },
+    "exclude": {
+      "Q9144767": "allegory of the Old and New Testament: the story is only a small detail",
+      "Q17275896": "paradise landscape: the figures are a tiny detail"
+    }
+  },
+  "cain-abel": {
+    "name": "Cain kills Abel",
+    "iconclass": [
+      "71A82"
+    ],
+    "verses": {
+      "71A82": "Genesis 4:8"
+    },
+    "exclude": {
+      "Q2480921": "Madonna of Canon van der Paele: the story is only a carved detail",
+      "Q19925173": "another scene, the story is not the subject",
+      "Q26926281": "Last Supper: the story is only a small detail"
+    }
+  },
+  "flood": {
+    "name": "The flood",
+    "iconclass": [
+      "71B33"
+    ],
+    "verses": {
+      "71B33": "Genesis 7:10-8:17"
+    }
+  },
+  "tower-of-babel": {
+    "name": "The tower of Babel",
+    "iconclass": [
+      "71B42"
+    ],
+    "verses": {
+      "71B42": "Genesis 11:1-9"
+    }
+  },
+  "jacobs-dream": {
+    "name": "Jacob's dream at Bethel",
+    "iconclass": [
+      "71C312"
+    ],
+    "verses": {
+      "71C312": "Genesis 28:10-22"
+    }
+  },
+  "finding-of-moses": {
+    "name": "The finding of Moses",
+    "iconclass": [
+      "71E112"
+    ],
+    "verses": {
+      "71E112": "Exodus 2:1-10"
+    },
+    "exclude": {
+      "Q3924389": "another episode: the trial of Moses by fire (a legend, not Exodus 2)",
+      "Q11784784": "another episode: Moses and Pharaoh's crown (a legend, not Exodus 2)",
+      "Q20796441": "another episode: Moses and Pharaoh's crown (a legend, not Exodus 2)"
+    }
+  },
+  "red-sea": {
+    "name": "The crossing of the Red Sea",
+    "iconclass": [
+      "71E122"
+    ],
+    "verses": {
+      "71E122": "Exodus 14"
+    }
+  },
+  "golden-calf": {
+    "name": "The golden calf",
+    "iconclass": [
+      "71E135"
+    ],
+    "verses": {
+      "71E135": "Exodus 32"
+    },
+    "exclude": {
+      "Q221323": "same painting as the Poussin, second Wikidata item with a wrong creator",
+      "Q130617596": "epitaph with the tablets of the law, not the story"
+    }
+  },
+  "samson-delilah": {
+    "name": "Samson and Delilah",
+    "iconclass": [
+      "71F37"
+    ],
+    "verses": {
+      "71F37": "Judges 16:4-21"
+    }
+  },
+  "judgement-of-solomon": {
+    "name": "The judgement of Solomon",
+    "iconclass": [
+      "71I32"
+    ],
+    "verses": {
+      "71I32": "1 Kings 3:16-28"
+    },
+    "exclude": {
+      "Q114756716": "group portrait of regents: the story is only a picture on the wall"
+    }
   }
 }

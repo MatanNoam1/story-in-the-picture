@@ -678,5 +678,760 @@
   "background": "protestant",
   "basis": "by place: Saxon Lutheran painter in Eisleben, Cranach circle",
   "confidence": "medium"
+ },
+ "Abel Grimmer": {
+  "background": "catholic",
+  "basis": "by place: Antwerp, Catholic Southern Netherlands",
+  "confidence": "medium"
+ },
+ "Adam Elsheimer": {
+  "background": "protestant",
+  "basis": "born Lutheran in Frankfurt, though worked in Catholic Rome from 1600",
+  "confidence": "medium"
+ },
+ "Adriaen de Grijef": {
+  "background": "catholic",
+  "basis": "by place: Brussels court circle, Catholic Southern Netherlands",
+  "confidence": "low"
+ },
+ "Andrea Mantegna": {
+  "background": "catholic",
+  "basis": "Mantua and Padua, Italian Catholic patrons and churches",
+  "confidence": "high"
+ },
+ "Andrea Schiavone": {
+  "background": "catholic",
+  "basis": "Venetian painter, Catholic Venice",
+  "confidence": "high"
+ },
+ "Anton Mozart": {
+  "background": "catholic",
+  "basis": "by place: Augsburg and Munich, Bavarian court and Catholic patrons",
+  "confidence": "low"
+ },
+ "Antonio Franchi": {
+  "background": "catholic",
+  "basis": "by place: Florence and Lucca, Catholic Tuscany",
+  "confidence": "medium"
+ },
+ "Antonio Marziale Carracci": {
+  "background": "catholic",
+  "basis": "Carracci family of Bologna and Rome, Catholic",
+  "confidence": "medium"
+ },
+ "Ary de Vois": {
+  "background": "protestant",
+  "basis": "by place: Leiden, Dutch Republic",
+  "confidence": "low"
+ },
+ "Bartholomeus Breenbergh": {
+  "background": "protestant",
+  "basis": "by place: Amsterdam, Dutch Republic; also Rome years",
+  "confidence": "low"
+ },
+ "Bartholomeus Spranger": {
+  "background": "catholic",
+  "basis": "Antwerp-born court painter for Catholic Habsburg patrons in Prague and Vienna",
+  "confidence": "high"
+ },
+ "Bartolomeo Manfredi": {
+  "background": "catholic",
+  "basis": "Caravaggist active in Rome, Catholic patrons",
+  "confidence": "high"
+ },
+ "Bernaert de Rijckere": {
+  "background": "catholic",
+  "basis": "by place: Antwerp, Catholic Southern Netherlands",
+  "confidence": "medium"
+ },
+ "Bronzino": {
+  "background": "catholic",
+  "basis": "Florentine court painter to the Medici, Catholic Tuscany",
+  "confidence": "high"
+ },
+ "Camille-Félix Bellanger": {
+  "background": "catholic",
+  "basis": "by place: French academic painter of the Third Republic, Catholic France",
+  "confidence": "low"
+ },
+ "Carl Bloch": {
+  "background": "protestant",
+  "basis": "Danish Lutheran milieu, Copenhagen painter",
+  "confidence": "high"
+ },
+ "Carlo Cignani": {
+  "background": "catholic",
+  "basis": "Bologna painter, Catholic Papal States",
+  "confidence": "high"
+ },
+ "Charles Gussin": {
+  "background": "unknown",
+  "basis": "painter not identified",
+  "confidence": "low"
+ },
+ "Charles de La Fosse": {
+  "background": "catholic",
+  "basis": "Paris court painter, Catholic France",
+  "confidence": "high"
+ },
+ "Christiaen van Couwenbergh": {
+  "background": "protestant",
+  "basis": "by place: Delft, Dutch Republic",
+  "confidence": "low"
+ },
+ "Christoffer Wilhelm Eckersberg": {
+  "background": "protestant",
+  "basis": "Danish Lutheran milieu, Copenhagen painter",
+  "confidence": "high"
+ },
+ "Claes Jacobsz van der Heck": {
+  "background": "protestant",
+  "basis": "by place: Alkmaar, Dutch Republic",
+  "confidence": "low"
+ },
+ "Cornelis de Wael": {
+  "background": "catholic",
+  "basis": "by place: Antwerp, Catholic Southern Netherlands",
+  "confidence": "medium"
+ },
+ "Cosimo Rosselli": {
+  "background": "catholic",
+  "basis": "Florentine painter, Sistine Chapel frescoes, Catholic",
+  "confidence": "high"
+ },
+ "Cristóbal de Villalpando": {
+  "background": "catholic",
+  "basis": "Mexico City painter in Catholic New Spain, church commissions",
+  "confidence": "high"
+ },
+ "Denis van Alsloot|Hendrick de Clerck": {
+  "background": "catholic",
+  "basis": "by place: Brussels, Catholic Southern Netherlands (first named of two, Denis van Alsloot)",
+  "confidence": "medium"
+ },
+ "Domenico Beccafumi": {
+  "background": "catholic",
+  "basis": "Sienese painter, Catholic altarpieces",
+  "confidence": "high"
+ },
+ "Edvard Munch": {
+  "background": "protestant",
+  "basis": "Norwegian Lutheran upbringing with a pietist father, though ambivalent about faith",
+  "confidence": "medium"
+ },
+ "Esteban March": {
+  "background": "catholic",
+  "basis": "Valencian painter, Catholic Spain",
+  "confidence": "high"
+ },
+ "Ferdinand Bol": {
+  "background": "protestant",
+  "basis": "by place: Amsterdam, Dutch Republic, Rembrandt pupil; Reformed milieu",
+  "confidence": "medium"
+ },
+ "Francis Danby": {
+  "background": "protestant",
+  "basis": "by place: Anglican England, Irish-born",
+  "confidence": "medium"
+ },
+ "Francisco Gutiérrez Cabello": {
+  "background": "catholic",
+  "basis": "by place: Spanish painter, Catholic Spain",
+  "confidence": "medium"
+ },
+ "Francisque Millet": {
+  "background": "catholic",
+  "basis": "by place: Antwerp-born, worked in Paris, Catholic France",
+  "confidence": "medium"
+ },
+ "Frans Floris (I)": {
+  "background": "catholic",
+  "basis": "Antwerp painter, Catholic Southern Netherlands",
+  "confidence": "high"
+ },
+ "Frans Francken I": {
+  "background": "catholic",
+  "basis": "Antwerp painter, Catholic Southern Netherlands",
+  "confidence": "high"
+ },
+ "Frans Francken the Younger": {
+  "background": "catholic",
+  "basis": "Antwerp painter, Catholic Southern Netherlands",
+  "confidence": "high"
+ },
+ "Franz Anton Maulbertsch": {
+  "background": "catholic",
+  "basis": "Austrian Baroque fresco painter for churches and monasteries",
+  "confidence": "high"
+ },
+ "François Lemoyne": {
+  "background": "catholic",
+  "basis": "Paris court painter, Catholic France",
+  "confidence": "high"
+ },
+ "François Perrier": {
+  "background": "catholic",
+  "basis": "French painter in Paris, Catholic France",
+  "confidence": "high"
+ },
+ "François de Nomé": {
+  "background": "catholic",
+  "basis": "by place: Metz-born, worked in Naples, Catholic",
+  "confidence": "medium"
+ },
+ "Frančišek Karel Remb": {
+  "background": "catholic",
+  "basis": "by place: Franz Karl Remp (Remb), Baroque painter of Catholic Carniola, church commissions",
+  "confidence": "medium"
+ },
+ "Frederick Goodall": {
+  "background": "protestant",
+  "basis": "Victorian English painter, Anglican milieu",
+  "confidence": "medium"
+ },
+ "Frederik van Valckenborch": {
+  "background": "protestant",
+  "basis": "Antwerp-born, Protestant Valckenborch family working in Nuremberg; by place and family",
+  "confidence": "medium"
+ },
+ "Gaspar de Crayer": {
+  "background": "catholic",
+  "basis": "Antwerp and Brussels painter, altarpieces for churches",
+  "confidence": "high"
+ },
+ "Gerard van Honthorst": {
+  "background": "protestant",
+  "basis": "Utrecht, Dutch Republic, by place; also worked in Rome for Catholic patrons; own confession not known to me",
+  "confidence": "low"
+ },
+ "Giambattista Crosato": {
+  "background": "catholic",
+  "basis": "Venetian painter, Catholic Venice",
+  "confidence": "high"
+ },
+ "Giorgio Vasari": {
+  "background": "catholic",
+  "basis": "Florentine painter and architect, Medici court, Catholic",
+  "confidence": "high"
+ },
+ "Giorgione": {
+  "background": "catholic",
+  "basis": "Venetian painter, Catholic Venice",
+  "confidence": "high"
+ },
+ "Giovan Battista Langetti": {
+  "background": "catholic",
+  "basis": "Genoese-born, worked in Catholic Venice",
+  "confidence": "high"
+ },
+ "Guilliam du Gardijn": {
+  "background": "protestant",
+  "basis": "by place: Dutch Republic",
+  "confidence": "low"
+ },
+ "Hans Ammon": {
+  "background": "unknown",
+  "basis": "painter not identified",
+  "confidence": "low"
+ },
+ "Hans Baldung Grien": {
+  "background": "catholic",
+  "basis": "Strasbourg and Freiburg, Catholic altarpieces, though sympathetic to the Reformation",
+  "confidence": "medium"
+ },
+ "Hans Bol": {
+  "background": "protestant",
+  "basis": "Mechelen-born, fled Antwerp as a Protestant refugee to Amsterdam",
+  "confidence": "medium"
+ },
+ "Hans Canon": {
+  "background": "catholic",
+  "basis": "by place: Vienna, Catholic Austria",
+  "confidence": "medium"
+ },
+ "Hans Jordaens": {
+  "background": "protestant",
+  "basis": "by place: Delft and Antwerp, Jordaens family; low confidence",
+  "confidence": "low"
+ },
+ "Hans Jordaens III": {
+  "background": "protestant",
+  "basis": "by place: Delft and Antwerp, Jordaens family; low confidence",
+  "confidence": "low"
+ },
+ "Hans Jordaens III|Jasper van der Lanen": {
+  "background": "protestant",
+  "basis": "by place: first named Hans Jordaens III (with Jasper van der Lanen); low confidence",
+  "confidence": "low"
+ },
+ "Hans Thoma": {
+  "background": "catholic",
+  "basis": "Baden Black Forest, raised Catholic; later nature-mystic outlook",
+  "confidence": "medium"
+ },
+ "Hendrick van Cleve III": {
+  "background": "catholic",
+  "basis": "by place: Antwerp-born, worked in Rome, Catholic",
+  "confidence": "medium"
+ },
+ "Hendrick van Cleve III group": {
+  "background": "catholic",
+  "basis": "by place: Antwerp circle of Van Cleve, Catholic",
+  "confidence": "low"
+ },
+ "Hermann tom Ring": {
+  "background": "catholic",
+  "basis": "Munster painter, Catholic Westphalia",
+  "confidence": "medium"
+ },
+ "Hieronymus Bosch": {
+  "background": "catholic",
+  "basis": "s-Hertogenbosch, member of the Catholic Brotherhood of Our Lady",
+  "confidence": "high"
+ },
+ "Isaac Master": {
+  "background": "catholic",
+  "basis": "Franciscan church setting in Assisi, Catholic Italy",
+  "confidence": "high"
+ },
+ "J. M. W. Turner": {
+  "background": "protestant",
+  "basis": "Church of England milieu, London; not known for devotion",
+  "confidence": "medium"
+ },
+ "Jacob Grimmer": {
+  "background": "catholic",
+  "basis": "by place: Antwerp, Catholic Southern Netherlands",
+  "confidence": "medium"
+ },
+ "Jacob More": {
+  "background": "protestant",
+  "basis": "by place: Scottish painter, Presbyterian Scotland, but worked in Rome",
+  "confidence": "low"
+ },
+ "Jacob de Wet II": {
+  "background": "protestant",
+  "basis": "by place: Haarlem, Dutch Republic",
+  "confidence": "low"
+ },
+ "Jacob van der Ulft": {
+  "background": "protestant",
+  "basis": "by place: Gorinchem, Dutch Republic",
+  "confidence": "low"
+ },
+ "Jacopo Vignali": {
+  "background": "catholic",
+  "basis": "Florentine painter, Catholic Tuscany",
+  "confidence": "high"
+ },
+ "Jacques Stella": {
+  "background": "catholic",
+  "basis": "French painter active in Rome and Paris, Catholic",
+  "confidence": "high"
+ },
+ "James Tissot": {
+  "background": "catholic",
+  "basis": "French Catholic, reconverted to Catholicism in 1885, devotional Bible series",
+  "confidence": "high"
+ },
+ "Jan Brueghel the Younger": {
+  "background": "catholic",
+  "basis": "Antwerp painter, Catholic Southern Netherlands",
+  "confidence": "high"
+ },
+ "Jan Gossaert": {
+  "background": "catholic",
+  "basis": "Netherlandish court painter, Catholic Habsburg patrons",
+  "confidence": "high"
+ },
+ "Jan Micker": {
+  "background": "protestant",
+  "basis": "by place: Amsterdam, Dutch Republic",
+  "confidence": "low"
+ },
+ "Jan Nagel": {
+  "background": "unknown",
+  "basis": "painter not identified",
+  "confidence": "low"
+ },
+ "Jan Sanders van Hemessen|Catarina van Hemessen": {
+  "background": "catholic",
+  "basis": "Antwerp painter (first named Jan Sanders van Hemessen), Catholic Southern Netherlands",
+  "confidence": "high"
+ },
+ "Jan Woutersz van Cuyck": {
+  "background": "catholic",
+  "basis": "by place: County of Holland, mid 16th century, pre-Reformation Catholic",
+  "confidence": "low"
+ },
+ "Jan de Baen": {
+  "background": "protestant",
+  "basis": "by place: Haarlem and The Hague, Dutch Republic",
+  "confidence": "low"
+ },
+ "Jan de Bray": {
+  "background": "protestant",
+  "basis": "by place: Haarlem, Dutch Republic; family had Catholic ties, confession not certain",
+  "confidence": "low"
+ },
+ "Jan van Orley": {
+  "background": "catholic",
+  "basis": "Brussels court painter, Catholic Southern Netherlands",
+  "confidence": "high"
+ },
+ "Jenő Benedek": {
+  "background": "unknown",
+  "basis": "painter not identified",
+  "confidence": "low"
+ },
+ "Joachim Wtewael": {
+  "background": "protestant",
+  "basis": "Utrecht, Dutch Republic, Reformed circle",
+  "confidence": "medium"
+ },
+ "Joachim von Sandrart the Elder": {
+  "background": "protestant",
+  "basis": "Frankfurt-born Lutheran, worked in Nuremberg",
+  "confidence": "medium"
+ },
+ "Johann Liss": {
+  "background": "protestant",
+  "basis": "Oldenburg-born, formed in Protestant north Germany, died Venice",
+  "confidence": "low"
+ },
+ "Johannes Wraghe (I)": {
+  "background": "unknown",
+  "basis": "painter not identified",
+  "confidence": "low"
+ },
+ "John Ames Mitchell": {
+  "background": "protestant",
+  "basis": "by place: American illustrator, Protestant United States",
+  "confidence": "low"
+ },
+ "John Everett Millais": {
+  "background": "protestant",
+  "basis": "Victorian English painter, Anglican milieu",
+  "confidence": "medium"
+ },
+ "John Martin": {
+  "background": "protestant",
+  "basis": "Northumbrian-born, Victorian England, Anglican milieu",
+  "confidence": "medium"
+ },
+ "Joos de Momper the Younger": {
+  "background": "catholic",
+  "basis": "by place: Antwerp, Catholic Southern Netherlands",
+  "confidence": "medium"
+ },
+ "Joos de Momper the Younger|Frans Francken the Younger": {
+  "background": "catholic",
+  "basis": "by place: first named Joos de Momper (with Frans Francken II), Antwerp",
+  "confidence": "medium"
+ },
+ "Joost van Geel": {
+  "background": "protestant",
+  "basis": "by place: Rotterdam, Dutch Republic",
+  "confidence": "low"
+ },
+ "Joseph-Désiré Court": {
+  "background": "catholic",
+  "basis": "French academic painter, Catholic France",
+  "confidence": "medium"
+ },
+ "José Echenagusia Errazquin": {
+  "background": "catholic",
+  "basis": "by place: Basque Spain, Catholic",
+  "confidence": "medium"
+ },
+ "Jozef Israëls": {
+  "background": "jewish",
+  "basis": "Born into a Jewish family in Groningen, Jewish subjects in his work",
+  "confidence": "high"
+ },
+ "Karel van Mander the Elder": {
+  "background": "protestant",
+  "basis": "documented Mennonite, Haarlem and Amsterdam, Dutch Republic",
+  "confidence": "high"
+ },
+ "Kerstiaen de Keuninck": {
+  "background": "catholic",
+  "basis": "by place: Courtrai and Antwerp, Catholic Southern Netherlands",
+  "confidence": "medium"
+ },
+ "Lawrence Alma-Tadema": {
+  "background": "protestant",
+  "basis": "Dutch-born, Victorian England, Protestant milieu; Roman and Jewish subjects",
+  "confidence": "medium"
+ },
+ "Leandro Bassano": {
+  "background": "catholic",
+  "basis": "Venetian painter, Catholic Venice",
+  "confidence": "high"
+ },
+ "Leonaert Bramer": {
+  "background": "catholic",
+  "basis": "Delft, Dutch Republic; reported as Catholic and worked in Rome",
+  "confidence": "medium"
+ },
+ "Limbourg brothers": {
+  "background": "catholic",
+  "basis": "Franco-Netherlandish court illuminators for Catholic patrons",
+  "confidence": "high"
+ },
+ "Lodewijk Toeput": {
+  "background": "catholic",
+  "basis": "by place: Mechelen-born, worked in Venice, Catholic",
+  "confidence": "medium"
+ },
+ "Louis de Caullery": {
+  "background": "catholic",
+  "basis": "by place: Antwerp, Catholic Southern Netherlands",
+  "confidence": "medium"
+ },
+ "Lovis Corinth": {
+  "background": "protestant",
+  "basis": "Prussian Protestant upbringing in Konigsberg",
+  "confidence": "medium"
+ },
+ "Luca Saltarello": {
+  "background": "catholic",
+  "basis": "by place: Genoa, Catholic Italy",
+  "confidence": "medium"
+ },
+ "Lucas van Leyden": {
+  "background": "catholic",
+  "basis": "Leiden before the Reformation, Catholic",
+  "confidence": "high"
+ },
+ "Lucas van Valckenborch": {
+  "background": "protestant",
+  "basis": "Antwerp-born Protestant family, fled to Linz and Frankfurt (Lutheran)",
+  "confidence": "medium"
+ },
+ "Léon Comerre": {
+  "background": "catholic",
+  "basis": "by place: French academic painter, Catholic France",
+  "confidence": "low"
+ },
+ "Maarten van Heemskerck": {
+  "background": "catholic",
+  "basis": "Haarlem, Catholic until the 1570s, Rome trip",
+  "confidence": "medium"
+ },
+ "Manuel de Samaniego": {
+  "background": "catholic",
+  "basis": "by place: Spanish Empire colonial painter, Catholic; identification uncertain",
+  "confidence": "low"
+ },
+ "Marcantonio Franceschini": {
+  "background": "catholic",
+  "basis": "Bologna painter, Catholic Papal States",
+  "confidence": "high"
+ },
+ "Marten van Valckenborch": {
+  "background": "protestant",
+  "basis": "Antwerp-born, later worked in Frankfurt (Protestant); by family and place",
+  "confidence": "low"
+ },
+ "Masolino da Panicale": {
+  "background": "catholic",
+  "basis": "Early Renaissance Florentine and Lombard painter, Catholic",
+  "confidence": "high"
+ },
+ "Master of the Gathering of the Manna": {
+  "background": "catholic",
+  "basis": "by place: Netherlandish anonymous master, Catholic mid 15th century",
+  "confidence": "medium"
+ },
+ "Master of the Morrison Triptych": {
+  "background": "catholic",
+  "basis": "by place: Southern Netherlands anonymous master, Catholic",
+  "confidence": "medium"
+ },
+ "Max Liebermann": {
+  "background": "jewish",
+  "basis": "Born into an assimilated Berlin Jewish family, identified as Jewish",
+  "confidence": "high"
+ },
+ "Moses van Uyttenbroeck": {
+  "background": "protestant",
+  "basis": "by place: The Hague, Dutch Republic",
+  "confidence": "low"
+ },
+ "Niccolò dell'Abbate": {
+  "background": "catholic",
+  "basis": "Modena-born, Fontainebleau court of Catholic France",
+  "confidence": "high"
+ },
+ "Nicolas Poussin": {
+  "background": "catholic",
+  "basis": "French painter in Catholic Rome, church and noble patrons",
+  "confidence": "high"
+ },
+ "Orazio de Ferrari": {
+  "background": "catholic",
+  "basis": "Genoese painter, Catholic Italy",
+  "confidence": "high"
+ },
+ "Palma Vecchio": {
+  "background": "catholic",
+  "basis": "Venetian painter, Catholic Venice",
+  "confidence": "high"
+ },
+ "Palma il Giovane": {
+  "background": "catholic",
+  "basis": "Venetian painter, Catholic Venice",
+  "confidence": "high"
+ },
+ "Paolo Uccello": {
+  "background": "catholic",
+  "basis": "Florentine painter, Catholic Tuscany",
+  "confidence": "high"
+ },
+ "Paolo de Matteis": {
+  "background": "catholic",
+  "basis": "Neapolitan painter, Catholic Italy",
+  "confidence": "high"
+ },
+ "Paulus Bor": {
+  "background": "catholic",
+  "basis": "Amersfoort, Catholic family, Utrecht Catholic circle",
+  "confidence": "medium"
+ },
+ "Peter Lely": {
+  "background": "protestant",
+  "basis": "by place: Dutch-born, worked in England; Anglican court milieu",
+  "confidence": "low"
+ },
+ "Petrus Christus": {
+  "background": "catholic",
+  "basis": "Bruges painter, Catholic Flanders",
+  "confidence": "high"
+ },
+ "Pieter Balten": {
+  "background": "catholic",
+  "basis": "by place: Antwerp, Catholic Southern Netherlands",
+  "confidence": "medium"
+ },
+ "Pieter Bruegel the Elder": {
+  "background": "catholic",
+  "basis": "by place: Brabant, Catholic, humanist outlook, religious views debated",
+  "confidence": "medium"
+ },
+ "Pieter Brueghel the Younger": {
+  "background": "catholic",
+  "basis": "Antwerp painter, Catholic Southern Netherlands",
+  "confidence": "high"
+ },
+ "Pieter Schoubroeck": {
+  "background": "protestant",
+  "basis": "by place: Flemish emigrant in Frankenthal, Calvinist Palatinate",
+  "confidence": "low"
+ },
+ "Pieter Thijs": {
+  "background": "catholic",
+  "basis": "Antwerp painter, Catholic Southern Netherlands",
+  "confidence": "high"
+ },
+ "Pieter van Bronckhorst": {
+  "background": "protestant",
+  "basis": "by place: Delft and The Hague, Dutch Republic",
+  "confidence": "low"
+ },
+ "Pieter van Mol": {
+  "background": "catholic",
+  "basis": "Antwerp-born, worked in Paris, Catholic",
+  "confidence": "high"
+ },
+ "Pieter van der Werff": {
+  "background": "protestant",
+  "basis": "by place: Rotterdam, Dutch Republic, Reformed milieu",
+  "confidence": "medium"
+ },
+ "Pietro Facchetti": {
+  "background": "catholic",
+  "basis": "Rome and Mantua area painter, Catholic Italy",
+  "confidence": "medium"
+ },
+ "Pietro Mera": {
+  "background": "catholic",
+  "basis": "by place: Flemish painter in Venice and Brescia, Catholic Italy",
+  "confidence": "medium"
+ },
+ "Roelant Savery": {
+  "background": "protestant",
+  "basis": "by place: Courtrai-born, Mennonite family reported, Utrecht; worked for Rudolf II in Prague",
+  "confidence": "low"
+ },
+ "Sebastiano del Piombo": {
+  "background": "catholic",
+  "basis": "Venetian painter in Rome, Catholic",
+  "confidence": "high"
+ },
+ "Simon de Vos": {
+  "background": "catholic",
+  "basis": "Antwerp painter, Catholic Southern Netherlands",
+  "confidence": "high"
+ },
+ "Solomon Joseph Solomon": {
+  "background": "jewish",
+  "basis": "British Jewish painter, Jewish community leader",
+  "confidence": "high"
+ },
+ "Thomas Blanchet": {
+  "background": "catholic",
+  "basis": "French painter in Paris and Lyon, Catholic France",
+  "confidence": "high"
+ },
+ "Thomas Cole": {
+  "background": "protestant",
+  "basis": "English-born American, Episcopalian milieu",
+  "confidence": "medium"
+ },
+ "Tobias Verhaecht": {
+  "background": "catholic",
+  "basis": "by place: Antwerp, Catholic Southern Netherlands",
+  "confidence": "medium"
+ },
+ "Tobias Verhaecht|Jan Brueghel the Elder": {
+  "background": "catholic",
+  "basis": "by place: first named Tobias Verhaecht (with Jan Brueghel the Elder), Antwerp",
+  "confidence": "medium"
+ },
+ "Wilhelm Marstrand": {
+  "background": "protestant",
+  "basis": "Danish Lutheran milieu, Copenhagen painter",
+  "confidence": "high"
+ },
+ "Willem de Poorter": {
+  "background": "protestant",
+  "basis": "by place: Haarlem, Dutch Republic",
+  "confidence": "low"
+ },
+ "Willem de Zwart": {
+  "background": "protestant",
+  "basis": "by place: The Hague, Dutch Republic",
+  "confidence": "low"
+ },
+ "William Strang": {
+  "background": "protestant",
+  "basis": "by place: Scottish Presbyterian milieu",
+  "confidence": "low"
+ },
+ "William-Adolphe Bouguereau": {
+  "background": "catholic",
+  "basis": "French Catholic academic painter, many religious works",
+  "confidence": "high"
+ },
+ "Émile Bernard": {
+  "background": "catholic",
+  "basis": "French painter, returned to Catholicism, devotional works",
+  "confidence": "medium"
+ },
+ "Étienne Allegrain": {
+  "background": "catholic",
+  "basis": "by place: Paris, Catholic France",
+  "confidence": "medium"
  }
 }
