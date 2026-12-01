@@ -416,5 +416,23 @@
   "fame": "obscure",
   "notes": "type: painting; iconclass 71I325; Q50325488",
   "in_sefaria": ""
+ },
+ {
+  "commons_title": "File:084.The Judgment of Solomon.jpg",
+  "painting_title": "The Judgment of Solomon",
+  "painter": "Gustave Doré",
+  "year": "1866",
+  "period": "19th century",
+  "style": "French Romantic engraving",
+  "country": "France",
+  "painter_background": "catholic",
+  "background_basis": "French artist in Catholic France; religion not checked",
+  "museum": "illustrated Bible (book), not a museum work",
+  "verses": "1 Kings 3:24-27",
+  "moment": "Solomon orders the child divided",
+  "in_alper": false,
+  "fame": "known",
+  "notes": "Doré Bible plate, Commons category Doré's English Bible. Added 02.12.2026 after Supervisor's note (artists who specialised in the Bible). Display place: printed Bible.",
+  "found_by": "manual"
  }
 ]

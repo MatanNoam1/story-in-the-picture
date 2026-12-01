@@ -226,5 +226,23 @@
   "fame": "obscure",
   "notes": "type: painting; iconclass 71E1353; Q64798556",
   "in_sefaria": ""
+ },
+ {
+  "commons_title": "File:041A.Moses Breaks the Tables of the Law.jpg",
+  "painting_title": "Moses Breaks the Tables of the Law",
+  "painter": "Gustave Doré",
+  "year": "1866",
+  "period": "19th century",
+  "style": "French Romantic engraving",
+  "country": "France",
+  "painter_background": "catholic",
+  "background_basis": "French artist in Catholic France; religion not checked",
+  "museum": "illustrated Bible (book), not a museum work",
+  "verses": "Exodus 32:19",
+  "moment": "Moses breaks the tablets",
+  "in_alper": false,
+  "fame": "known",
+  "notes": "Doré Bible plate, Commons category Doré's English Bible. Added 02.12.2026 after Supervisor's note (artists who specialised in the Bible). Display place: printed Bible.",
+  "found_by": "manual"
  }
 ]

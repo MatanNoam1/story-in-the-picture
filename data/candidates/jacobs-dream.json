@@ -283,5 +283,23 @@
   "fame": "obscure",
   "notes": "type: painting; iconclass 71C3121; Q115315052",
   "in_sefaria": ""
+ },
+ {
+  "commons_title": "File:021.Jacob's Dream.jpg",
+  "painting_title": "Jacob's Dream",
+  "painter": "Gustave Doré",
+  "year": "1866",
+  "period": "19th century",
+  "style": "French Romantic engraving",
+  "country": "France",
+  "painter_background": "catholic",
+  "background_basis": "French artist in Catholic France; religion not checked",
+  "museum": "illustrated Bible (book), not a museum work",
+  "verses": "Genesis 28:12",
+  "moment": "Jacob dreams of the ladder of angels",
+  "in_alper": false,
+  "fame": "known",
+  "notes": "Doré Bible plate, Commons category Doré's English Bible. Added 02.12.2026 after Supervisor's note (artists who specialised in the Bible). Display place: printed Bible.",
+  "found_by": "manual"
  }
 ]

@@ -4,7 +4,7 @@
   "painting_title": "Presentation of the bloody coat to Jacob",
   "painter": "Wilhelm von Schadow",
   "year": "c. 1816-1817",
-  "period": "Romanticism",
+  "period": "19th century",
   "style": "Nazarene",
   "country": "Germany/Italy",
   "painter_background": "catholic",
@@ -51,5 +51,22 @@
   "in_sefaria": "https://www.sefaria.org/sheets/496683",
   "fame": "known",
   "notes": "not found on Commons"
+ },
+ {
+  "commons_title": "File:026.Joseph Is Sold by His Brothers.jpg",
+  "painting_title": "Joseph Is Sold by His Brothers",
+  "painter": "Gustave Doré",
+  "year": "1866",
+  "period": "19th century",
+  "style": "French Romantic engraving",
+  "country": "France",
+  "painter_background": "catholic",
+  "background_basis": "French artist in Catholic France; religion not checked",
+  "museum": "illustrated Bible (book), not a museum work",
+  "verses": "Genesis 37:28",
+  "moment": "Joseph is sold to the merchants",
+  "in_alper": false,
+  "fame": "known",
+  "notes": "Doré Bible plate, Commons category Doré's English Bible. Added 02.12.2026 after Supervisor's note (artists who specialised in the Bible). Display place: printed Bible."
  }
 ]

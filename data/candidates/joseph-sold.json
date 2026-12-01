@@ -473,5 +473,23 @@
   "fame": "obscure",
   "notes": "type: painting; iconclass 71D1241; Q122792148",
   "in_sefaria": ""
+ },
+ {
+  "commons_title": "File:026.Joseph Is Sold by His Brothers.jpg",
+  "painting_title": "Joseph Is Sold by His Brothers",
+  "painter": "Gustave Doré",
+  "year": "1866",
+  "period": "19th century",
+  "style": "French Romantic engraving",
+  "country": "France",
+  "painter_background": "catholic",
+  "background_basis": "French artist in Catholic France; religion not checked",
+  "museum": "illustrated Bible (book), not a museum work",
+  "verses": "Genesis 37:28",
+  "moment": "Joseph is sold to the merchants",
+  "in_alper": false,
+  "fame": "known",
+  "notes": "Doré Bible plate, Commons category Doré's English Bible. Added 02.12.2026 after Supervisor's note (artists who specialised in the Bible). Display place: printed Bible.",
+  "found_by": "manual"
  }
 ]
