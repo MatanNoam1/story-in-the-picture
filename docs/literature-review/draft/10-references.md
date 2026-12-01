@@ -275,7 +275,7 @@ Wei, J., Wei, J., Tay, Y., Tran, D., Webson, A., Lu, Y., Chen, X., Liu, H., Huan
 
 Weitzmann, K. (1947). *Illustrations in roll and codex: A study of the origin and method of text illustration*. Princeton University Press.
 
-Wikimedia Commons. (n.d.). *Commons:When to use the PD-Art tag*. Retrieved November 14, 2026, from https://commons.wikimedia.org/wiki/Commons:When_to_use_the_PD-Art_tag
+Wikimedia Commons. (n.d.). *Category:Doré's English Bible*. Retrieved December 1, 2026, from https://commons.wikimedia.org/wiki/Category:Dor%C3%A9%27s_English_Bible
 
 Wilcoxon, F. (1945). Individual comparisons by ranking methods. *Biometrics Bulletin, 1*(6), 80-83. https://doi.org/10.2307/3001968
 
