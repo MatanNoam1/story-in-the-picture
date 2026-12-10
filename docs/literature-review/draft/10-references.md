@@ -35,7 +35,7 @@ Banar, N., Daelemans, W., & Kestemont, M. (2023). Transfer learning for the visu
 
 Bates, D., Maechler, M., Bolker, B., & Walker, S. (2015). Fitting linear mixed-effects models using lme4. *Journal of Statistical Software, 67*(1). https://doi.org/10.18637/jss.v067.i01
 
-Bavaresco, A., Bernardi, R., Bertolazzi, L., Elliott, D., Fernandez, R., Gatt, A., Ghaleb, E., Giulianelli, M., Hanna, M., Koller, A., Martins, A. F. T., Mondorf, P., Neplenbroek, V., Pezzelle, S., Plank, B., Schlangen, D., Suglia, A., Surikuchi, A. K., Takmaz, E., & Testoni, A. (2025). LLMs instead of human judges? A large scale empirical study across 20 NLP evaluation tasks. In *Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025, main)* (pp. 238-255). https://doi.org/10.18653/v1/2025.acl-short.20
+Bavaresco, A., Bernardi, R., Bertolazzi, L., Elliott, D., Fernandez, R., Gatt, A., Ghaleb, E., Giulianelli, M., Hanna, M., Koller, A., Martins, A. F. T., Mondorf, P., Neplenbroek, V., Pezzelle, S., Plank, B., Schlangen, D., Suglia, A., Surikuchi, A. K., Takmaz, E., & Testoni, A. (2025). LLMs instead of human judges? A large scale empirical study across 20 NLP evaluation tasks. In *Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)* (pp. 238-255). https://doi.org/10.18653/v1/2025.acl-short.20
 
 Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. *Journal of the Royal Statistical Society: Series B, 57*(1), 289-300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
 
@@ -259,7 +259,7 @@ Tan, W. R., Chan, C. S., Aguirre, H. E., & Tanaka, K. (2016). Ceci n'est pas une
 
 Tarver, H., Miles, C., & Zipperer, R. (2021). *Improving subjects in the digital collections with data* [White paper]. UNT Libraries. https://digital.library.unt.edu/ark:/67531/metadc1871085/m2/1/high_res_d/tarver-miles-zipperer_DIG-wp.pdf
 
-Thomas, D. B. (2026). Automating Iconclass: LLMs and RAG for large-scale classification of religious woodcuts. *Digital Culture & Education, 16*(3), 161-182. https://doi.org/10.48550/arXiv.2510.19986
+Thomas, D. B. (2026). Automating Iconclass: LLMs and RAG for large-scale classification of religious woodcuts. *Digital Culture & Education, 16*(3), 161-182. https://www.digitalcultureandeducation.com/volume-163-papers/sixth-article
 
 Thomas, D. B., & Hintersteiner, J. (2026). Transferring AI-based Iconclass classification across image traditions: A RAG pipeline for the Wenzelsbibel. *Histories, 6*(1), Article 17. https://doi.org/10.3390/histories6010017
 
