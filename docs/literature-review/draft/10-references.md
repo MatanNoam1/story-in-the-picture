@@ -1,7 +1,7 @@
 ## מקורות
 
 
-Achlioptas, P., Ovsjanikov, M., Haydarov, K., Elhoseiny, M., & Guibas, L. (2021). *ArtEmis: Affective language for visual art* (arXiv:2101.07396). arXiv. https://doi.org/10.48550/arXiv.2101.07396
+Achlioptas, P., Ovsjanikov, M., Haydarov, K., Elhoseiny, M., & Guibas, L. (2021). ArtEmis: Affective language for visual art. In *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2021)*. https://doi.org/10.48550/arXiv.2101.07396
 
 Alayrac, J.-B., Donahue, J., Luc, P., Miech, A., Barr, I., Hasson, Y., Lenc, K., Mensch, A., Millican, K., Reynolds, M., Ring, R., Rutherford, E., Cabi, S., Han, T., Gong, Z., Samangooei, S., Monteiro, M., Menick, J., Borgeaud, S., ... Simonyan, K. (2022). Flamingo: A visual language model for few-shot learning. In *Advances in Neural Information Processing Systems, 35* (NeurIPS 2022). https://arxiv.org/abs/2204.14198
 
@@ -31,7 +31,7 @@ Baldassini, F. B., Shukor, M., Cord, M., Soulier, L., & Piwowarski, B. (2024). W
 
 Banar, N., Daelemans, W., & Kestemont, M. (2021). Multi-modal label retrieval for the visual arts: The case of Iconclass. In *Proceedings of ICAART 2021* (Vol. 1, pp. 622-629). SCITEPRESS. https://doi.org/10.5220/0010390606220629
 
-Banar, N., Daelemans, W., & Kestemont, M. (2023). Transfer learning for the visual arts: The multi-modal retrieval of Iconclass codes. *Journal on Computing and Cultural Heritage*. https://doi.org/10.1145/3575865
+Banar, N., Daelemans, W., & Kestemont, M. (2023). Transfer learning for the visual arts: The multi-modal retrieval of Iconclass codes. *Journal on Computing and Cultural Heritage, 16*(2), 1-16. https://doi.org/10.1145/3575865
 
 Bates, D., Maechler, M., Bolker, B., & Walker, S. (2015). Fitting linear mixed-effects models using lme4. *Journal of Statistical Software, 67*(1). https://doi.org/10.18637/jss.v067.i01
 
@@ -39,21 +39,21 @@ Bavaresco, A., Bernardi, R., Bertolazzi, L., Elliott, D., Fernandez, R., Gatt, A
 
 Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. *Journal of the Royal Statistical Society: Series B, 57*(1), 289-300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
 
-Bin, Y., Shi, W., Ding, Y., Hu, Z., Wang, Z., Yang, Y., Ng, S.-K., & Shen, H. T. (2024). GalleryGPT: Analyzing paintings with large multimodal models. In *Proceedings of ACM Multimedia 2024*. https://doi.org/10.1145/3664647.3681656
+Bin, Y., Shi, W., Ding, Y., Hu, Z., Wang, Z., Yang, Y., Ng, S.-K., & Shen, H. T. (2024). GalleryGPT: Analyzing paintings with large multimodal models. In *Proceedings of the 32nd ACM International Conference on Multimedia* (pp. 7734-7743). https://doi.org/10.1145/3664647.3681656
 
 Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., Agarwal, S., Herbert-Voss, A., Krueger, G., Henighan, T., Child, R., Ramesh, A., Ziegler, D. M., Wu, J., Winter, C., ... Amodei, D. (2020). Language models are few-shot learners. In *Advances in Neural Information Processing Systems, 33*. https://arxiv.org/abs/2005.14165
 
-Carlini, N., Ippolito, D., Jagielski, M., Lee, K., Tramer, F., & Zhang, C. (2023). *Quantifying memorization across neural language models* (arXiv:2202.07646). arXiv. https://doi.org/10.48550/arXiv.2202.07646
+Carlini, N., Ippolito, D., Jagielski, M., Lee, K., Tramer, F., & Zhang, C. (2023). Quantifying memorization across neural language models. In *International Conference on Learning Representations (ICLR 2023)*. https://doi.org/10.48550/arXiv.2202.07646
 
 Center for Jewish Art, Hebrew University of Jerusalem. (n.d.). *The Bezalel Narkiss Index of Jewish Art and Material Culture* [Database]. Retrieved November 14, 2026, from https://cja.huji.ac.il
 
-Cetinic, E. (2021). *Iconographic image captioning for artworks* (arXiv:2102.03942). arXiv. https://doi.org/10.48550/arXiv.2102.03942
+Cetinic, E. (2021). Iconographic image captioning for artworks. In *Pattern Recognition. ICPR International Workshops and Challenges (FAPER), Lecture Notes in Computer Science*. https://doi.org/10.48550/arXiv.2102.03942
 
-Cetinic, E., & She, J. (2022). Understanding and creating art with AI: Review and outlook. *ACM Transactions on Multimedia Computing, Communications, and Applications, 18*(2). https://arxiv.org/abs/2102.09109
+Cetinic, E., & She, J. (2022). Understanding and creating art with AI: Review and outlook. *ACM Transactions on Multimedia Computing, Communications, and Applications, 18*(2), 1-22. https://doi.org/10.1145/3475799
 
 Chen, D., Chen, R., Zhang, S., Wang, Y., Liu, Y., Zhou, H., Zhang, Q., Wan, Y., Zhou, P., & Sun, L. (2024). MLLM-as-a-Judge: Assessing multimodal LLM-as-a-judge with vision-language benchmark. In *Proceedings of the 41st International Conference on Machine Learning (ICML 2024)*. https://doi.org/10.48550/arXiv.2402.04788
 
-Chen, L., Zaharia, M., & Zou, J. (2023). *How is ChatGPT's behavior changing over time?* (arXiv:2307.09009). arXiv. https://doi.org/10.48550/arXiv.2307.09009
+Chen, L., Zaharia, M., & Zou, J. (2024). How is ChatGPT's behavior changing over time? *Harvard Data Science Review*. https://doi.org/10.48550/arXiv.2307.09009
 
 Chen, S., Han, Z., He, B., Liu, J., Buckley, M., Qin, Y., Torr, P., Tresp, V., & Gu, J. (2025). Can multimodal large language models truly perform multimodal in-context learning? In *Proceedings of WACV 2025*. https://arxiv.org/abs/2311.18021
 
@@ -65,9 +65,9 @@ Cohen, J. (1960). A coefficient of agreement for nominal scales. *Educational an
 
 Creative Commons. (2020, February 27). *Smithsonian releases 2.8 million images and data into the public domain using CC0*. https://creativecommons.org/2020/02/27/smithsonian-releases-2-8-million-images-data-into-the-public-domain-using-cc0/
 
-Deitke, M., Clark, C., Lee, S., Tripathi, R., Yang, Y., Park, J. S., Salehi, M., Muennighoff, N., Lo, K., Soldaini, L., Lu, J., Anderson, T., Bransom, E., Ehsani, K., Ngo, H., Chen, Y., Patel, A., Yatskar, M., Callison-Burch, C., ... Kembhavi, A. (2024). *Molmo and PixMo: Open weights and open data for state-of-the-art vision-language models* (arXiv:2409.17146). arXiv. https://doi.org/10.48550/arXiv.2409.17146
+Deitke, M., Clark, C., Lee, S., Tripathi, R., Yang, Y., Park, J. S., Salehi, M., Muennighoff, N., Lo, K., Soldaini, L., Lu, J., Anderson, T., Bransom, E., Ehsani, K., Ngo, H., Chen, Y., Patel, A., Yatskar, M., Callison-Burch, C., ... Kembhavi, A. (2025). Molmo and PixMo: Open weights and open data for state-of-the-art vision-language models. In *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2025)*. https://doi.org/10.48550/arXiv.2409.17146
 
-Dettmers, T., Pagnoni, A., Holtzman, A., & Zettlemoyer, L. (2023). *QLoRA: Efficient finetuning of quantized LLMs* (arXiv:2305.14314). arXiv. https://doi.org/10.48550/arXiv.2305.14314
+Dettmers, T., Pagnoni, A., Holtzman, A., & Zettlemoyer, L. (2023). QLoRA: Efficient finetuning of quantized LLMs. In *Advances in Neural Information Processing Systems, 36 (NeurIPS 2023)*. https://doi.org/10.48550/arXiv.2305.14314
 
 Dror, R., Baumer, G., Shlomov, S., & Reichart, R. (2018). The hitchhiker's guide to testing statistical significance in natural language processing. In *Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 1383-1392). https://doi.org/10.18653/v1/P18-1128
 
@@ -75,19 +75,19 @@ Duman, J., & Milgrom, J. (2023). *Art as midrash* [Source-sheet collection]. Sef
 
 Efron, B. (1979). Bootstrap methods: Another look at the jackknife. *The Annals of Statistics, 7*(1), 1-26. https://doi.org/10.1214/aos/1176344552
 
-Exum, J. C., & Nutu, E. (Eds.). (2007). *Between the text and the canvas: The Bible and art in dialogue*. Sheffield Phoenix Press.
-
 Exum, J. C. (2012). *Plotted, shot, and painted: Cultural representations of biblical women* (2nd ed.). Sheffield Phoenix Press.
+
+Exum, J. C., & Nutu, E. (Eds.). (2007). *Between the text and the canvas: The Bible and art in dialogue*. Sheffield Phoenix Press.
 
 Fleiss, J. L. (1971). Measuring nominal scale agreement among many raters. *Psychological Bulletin, 76*(5), 378-382. https://doi.org/10.1037/h0031619
 
 Frantar, E., Ashkboos, S., Hoefler, T., & Alistarh, D. (2023). GPTQ: Accurate post-training quantization for generative pre-trained transformers. In *ICLR 2023*. https://arxiv.org/abs/2210.17323
 
-Garcia, N., & Vogiatzis, G. (2018). *How to read paintings: Semantic art understanding with multi-modal retrieval* (arXiv:1810.09617). arXiv. https://doi.org/10.48550/arXiv.1810.09617
+Garcia, N., Renoust, B., & Nakashima, Y. (2019). Context-aware embeddings for automatic art analysis. In *Proceedings of the 2019 International Conference on Multimedia Retrieval* (pp. 25-33). https://doi.org/10.1145/3323873.3325028
 
-Garcia, N., Renoust, B., & Nakashima, Y. (2019). Context-aware embeddings for automatic art analysis. In *Proceedings of ICMR 2019*. https://doi.org/10.1145/3323873.3325028
+Garcia, N., & Vogiatzis, G. (2018). How to read paintings: Semantic art understanding with multi-modal retrieval. In *Computer Vision - ECCV 2018 Workshops*. https://doi.org/10.48550/arXiv.1810.09617
 
-Garcia, N., Ye, C., Liu, Z., Hu, Q., Otani, M., Chu, C., Nakashima, Y., & Mitamura, T. (2020). *A dataset and baselines for visual question answering on art* (arXiv:2008.12520). arXiv. https://doi.org/10.48550/arXiv.2008.12520
+Garcia, N., Ye, C., Liu, Z., Hu, Q., Otani, M., Chu, C., Nakashima, Y., & Mitamura, T. (2020). A dataset and baselines for visual question answering on art. In *Computer Vision - ECCV 2020 Workshops*. https://doi.org/10.48550/arXiv.2008.12520
 
 Gemma Team. (2025). *Gemma 3 technical report* (arXiv:2503.19786). arXiv. https://doi.org/10.48550/arXiv.2503.19786
 
@@ -95,7 +95,7 @@ Golchin, S., & Surdeanu, M. (2024). Time travel in LLMs: Tracing data contaminat
 
 Gombrich, E. H. (1972). Aims and limits of iconology. In *Symbolic images: Studies in the art of the Renaissance*. Phaidon.
 
-Gonthier, N., Gousseau, Y., Ladjal, S., & Bonfait, O. (2019). Weakly supervised object detection in artworks. In *Computer Vision - ECCV 2018 Workshops (VISART)*. Springer. https://doi.org/10.1007/978-3-030-11012-3_53
+Gonthier, N., Gousseau, Y., Ladjal, S., & Bonfait, O. (2019). Weakly supervised object detection in artworks. In *Computer Vision - ECCV 2018 Workshops (VISART)* (pp. 692-709). Springer. https://doi.org/10.1007/978-3-030-11012-3_53
 
 Google. (2026, September 28). *Google Arts & Culture turns 15 - and gives its app a makeover*. https://blog.google/company-news/outreach-and-initiatives/arts-culture/new-arts-culture-app/
 
@@ -109,17 +109,15 @@ Hayashi, K., Sakai, Y., Kamigaito, H., Hayashi, K., & Watanabe, T. (2024). Towar
 
 Hayes, A. F., & Krippendorff, K. (2007). Answering the call for a standard reliability measure for coding data. *Communication Methods and Measures, 1*(1), 77-89. https://doi.org/10.1080/19312450709336664
 
-Henri van de Waal Foundation. (2020, February 21). *Iconclass AI test set*. https://iconclass.org/testset
-
 Henri van de Waal Foundation. (n.d.). *Iconclass*. Retrieved November 14, 2026, from https://iconclass.org/
+
+Henri van de Waal Foundation. (2020, February 21). *Iconclass AI test set*. https://iconclass.org/testset
 
 Hessel, J., Holtzman, A., Forbes, M., Le Bras, R., & Choi, Y. (2021). CLIPScore: A reference-free evaluation metric for image captioning. In *Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing* (pp. 7514-7528). https://doi.org/10.18653/v1/2021.emnlp-main.595
 
 Holm, S. (1979). A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics, 6*(2), 65-70. https://www.jstor.org/stable/4615733
 
-How machines see art. (2018, October 30). *The Harvard Crimson*. https://thecrimson.com/article/2018/10/30/how-machines-see-art
-
-Hu, E. J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., & Chen, W. (2021). *LoRA: Low-rank adaptation of large language models* (arXiv:2106.09685). arXiv. https://doi.org/10.48550/arXiv.2106.09685
+Hu, E. J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., & Chen, W. (2022). LoRA: Low-rank adaptation of large language models. In *International Conference on Learning Representations (ICLR 2022)*. https://doi.org/10.48550/arXiv.2106.09685
 
 Impett, L., & Offert, F. (2023). *There is a digital art history* (arXiv:2308.07464). arXiv. https://doi.org/10.48550/arXiv.2308.07464
 
@@ -147,7 +145,7 @@ Landis, J. R., & Koch, G. G. (1977). The measurement of observer agreement for c
 
 Lanham, T., Chen, A., Radhakrishnan, A., Steiner, B., Denison, C., Hernandez, D., Li, D., Durmus, E., Hubinger, E., Kernion, J., Lukošiūtė, K., Nguyen, K., Cheng, N., Joseph, N., Schiefer, N., Rausch, O., Larson, R., McCandlish, S., Kundu, S., ... Perez, E. (2023). *Measuring faithfulness in chain-of-thought reasoning* (arXiv:2307.13702). arXiv. https://doi.org/10.48550/arXiv.2307.13702
 
-Lee, S., Kim, S., Park, S. H., Kim, G., & Seo, M. (2024). *Prometheus-Vision: Vision-language model as a judge for fine-grained evaluation* (arXiv:2401.06591). arXiv. https://doi.org/10.48550/arXiv.2401.06591
+Lee, S., Kim, S., Park, S. H., Kim, G., & Seo, M. (2024). Prometheus-Vision: Vision-language model as a judge for fine-grained evaluation. In *Findings of the Association for Computational Linguistics: ACL 2024*. https://doi.org/10.48550/arXiv.2401.06591
 
 Lessing, G. E. (1984). *Laocoon: An essay on the limits of painting and poetry* (E. A. McCormick, Trans.). Johns Hopkins University Press. (Original work published 1766)
 
@@ -155,7 +153,7 @@ Levy, M., Jacoby, A., & Goldberg, Y. (2024). Same task, more tokens: The impact 
 
 Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Küttler, H., Lewis, M., Yih, W., Rocktäschel, T., Riedel, S., & Kiela, D. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. In *Advances in Neural Information Processing Systems, 33*. https://arxiv.org/abs/2005.11401
 
-Li, J., Li, D., Savarese, S., & Hoi, S. (2023). *BLIP-2: Bootstrapping language-image pre-training with frozen image encoders and large language models* (arXiv:2301.12597). arXiv. https://doi.org/10.48550/arXiv.2301.12597
+Li, J., Li, D., Savarese, S., & Hoi, S. (2023). BLIP-2: Bootstrapping language-image pre-training with frozen image encoders and large language models. In *Proceedings of the 40th International Conference on Machine Learning (ICML 2023)*. https://doi.org/10.48550/arXiv.2301.12597
 
 Li, Y., Du, Y., Zhou, K., Wang, J., Zhao, W. X., & Wen, J.-R. (2023). Evaluating object hallucination in large vision-language models. In *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP 2023)*. https://doi.org/10.48550/arXiv.2305.10355
 
@@ -169,7 +167,7 @@ Liu, H., Xue, W., Chen, Y., Chen, D., Zhao, X., Wang, K., Hou, L., Li, R., & Pen
 
 Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F., & Liang, P. (2024). Lost in the middle: How language models use long contexts. *Transactions of the Association for Computational Linguistics*. https://arxiv.org/abs/2307.03172
 
-Liu, Y., Iter, D., Xu, Y., Wang, S., Xu, R., & Zhu, C. (2023). *G-Eval: NLG evaluation using GPT-4 with better human alignment* (arXiv:2303.16634). arXiv. https://doi.org/10.48550/arXiv.2303.16634
+Liu, Y., Iter, D., Xu, Y., Wang, S., Xu, R., & Zhu, C. (2023). G-Eval: NLG evaluation using GPT-4 with better human alignment. In *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP 2023)*. https://doi.org/10.48550/arXiv.2303.16634
 
 Marino, K., Rastegari, M., Farhadi, A., & Mottaghi, R. (2019). OK-VQA: A visual question answering benchmark requiring external knowledge. In *Proceedings of CVPR 2019*. https://arxiv.org/abs/1906.00067
 
@@ -179,13 +177,13 @@ Mensink, T., Uijlings, J., Castrejon, L., Goel, A., Cadar, F., Zhou, H., Sha, F.
 
 Milani, F., & Fraternali, P. (2021). A dataset and a convolutional model for iconography classification in paintings. *Journal on Computing and Cultural Heritage, 14*(4), Article 46, 1-18. https://doi.org/10.1145/3458885
 
-Milgrom, J., & Duman, J. (2013, October 12). *The binding of Isaac in art: Piety and protest*. Schechter Institutes. https://www.schechter.edu/the-binding-of-isaac-in-art-piety-and-protest/
+Milgrom, J. (1988). *The binding of Isaac: The Akedah, a primary symbol in Jewish thought and art*. BIBAL Press.
 
 Milgrom, J. (1992). *Handmade midrash: Workshops in visual theology*. Jewish Publication Society.
 
-Milgrom, J. (1988). *The binding of Isaac: The Akedah, a primary symbol in Jewish thought and art*. BIBAL Press.
-
 Milgrom, J. (n.d.). *Qeri'at Yam Suf be-re'i ha-omanut* [The splitting of the Red Sea in the mirror of art]. Schechter Institute of Jewish Studies. https://schechter.ac.il/article/crossing-red-sea-art/
+
+Milgrom, J., & Duman, J. (2013, October 12). *The binding of Isaac in art: Piety and protest*. Schechter Institutes. https://www.schechter.edu/the-binding-of-isaac-in-art-piety-and-protest/
 
 Min, S., Krishna, K., Lyu, X., Lewis, M., Yih, W., Koh, P. W., Iyyer, M., Zettlemoyer, L., & Hajishirzi, H. (2023). FActScore: Fine-grained atomic evaluation of factual precision in long form text generation. In *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing*. https://doi.org/10.48550/arXiv.2305.14251
 
@@ -193,41 +191,41 @@ Min, S., Lyu, X., Holtzman, A., Artetxe, M., Lewis, M., Hajishirzi, H., & Zettle
 
 O'Kane, M. (2007). *Painting the text: The artist as biblical interpreter*. Sheffield Phoenix Press.
 
-Pado, S., & Thomas, K. (2025). *Artwork interpretation with vision language models: A case study on emotions and emotion symbols* (arXiv:2511.22929). arXiv. https://doi.org/10.48550/arXiv.2511.22929
+Pado, S., & Thomas, K. (2025). Artwork interpretation with vision language models: A case study on emotions and emotion symbols. In *Proceedings of IJCNLP-AACL 2025*. https://doi.org/10.48550/arXiv.2511.22929
 
 Palmer, A., Smith, N. A., & Spirling, A. (2024). Using proprietary language models in academic research requires explicit justification. *Nature Computational Science, 4*, 2-3. https://doi.org/10.1038/s43588-023-00585-1
 
-Panickssery, A., Bowman, S. R., & Feng, S. (2024). *LLM evaluators recognize and favor their own generations* (arXiv:2404.13076). arXiv. https://doi.org/10.48550/arXiv.2404.13076
-
-Panofsky, E. (1955). Iconography and iconology: An introduction to the study of Renaissance art. In *Meaning in the visual arts: Papers in and on art history*. Doubleday Anchor.
+Panickssery, A., Bowman, S. R., & Feng, S. (2024). LLM evaluators recognize and favor their own generations. In *Advances in Neural Information Processing Systems, 37 (NeurIPS 2024)*. https://doi.org/10.48550/arXiv.2404.13076
 
 Panofsky, E. (1939). *Studies in iconology: Humanistic themes in the art of the Renaissance*. Oxford University Press.
 
+Panofsky, E. (1955). Iconography and iconology: An introduction to the study of Renaissance art. In *Meaning in the visual arts: Papers in and on art history*. Doubleday Anchor.
+
 Papineni, K., Roukos, S., Ward, T., & Zhu, W.-J. (2002). BLEU: A method for automatic evaluation of machine translation. In *Proceedings of the 40th Annual Meeting of the Association for Computational Linguistics* (pp. 311-318). https://doi.org/10.3115/1073083.1073135
 
-Parashar, S., Lin, Z., Liu, T., Dong, X., Li, Y., Ramanan, D., Caverlee, J., & Kong, S. (2024). *The neglected tails in vision-language models* (arXiv:2401.12425). arXiv. https://doi.org/10.48550/arXiv.2401.12425
+Parashar, S., Lin, Z., Liu, T., Dong, X., Li, Y., Ramanan, D., Caverlee, J., & Kong, S. (2024). The neglected tails in vision-language models. In *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2024)*. https://doi.org/10.48550/arXiv.2401.12425
 
 Pew Research Center. (2010, September 28). *U.S. religious knowledge survey*. https://www.pewresearch.org/religion/2010/09/28/u-s-religious-knowledge-survey/
 
 Propp, V. (1968). *Morphology of the folktale* (2nd ed., L. A. Wagner, Ed.; L. Scott, Trans.). University of Texas Press.
 
-Radford, A., Kim, J. W., Hallacy, C., Ramesh, A., Goh, G., Agarwal, S., Sastry, G., Askell, A., Mishkin, P., Clark, J., Krueger, G., & Sutskever, I. (2021). *Learning transferable visual models from natural language supervision* (arXiv:2103.00020). arXiv. https://doi.org/10.48550/arXiv.2103.00020
+Radford, A., Kim, J. W., Hallacy, C., Ramesh, A., Goh, G., Agarwal, S., Sastry, G., Askell, A., Mishkin, P., Clark, J., Krueger, G., & Sutskever, I. (2021). Learning transferable visual models from natural language supervision. In *Proceedings of the 38th International Conference on Machine Learning (ICML 2021)*. https://doi.org/10.48550/arXiv.2103.00020
 
 Reagan, A. J., Mitchell, L., Kiley, D., Danforth, C. M., & Dodds, P. S. (2016). The emotional arcs of stories are dominated by six basic shapes. *EPJ Data Science, 5*, Article 31. https://doi.org/10.1140/epjds/s13688-016-0093-1
 
 Rohrbach, A., Hendricks, L. A., Burns, K., Darrell, T., & Saenko, K. (2018). Object hallucination in image captioning. In *Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP 2018)*. https://doi.org/10.48550/arXiv.1809.02156
 
-Sainz, O., Campos, J. A., Garcia-Ferrero, I., Etxaniz, J., Lopez de Lacalle, O., & Agirre, E. (2024). NLP evaluation in trouble: On the need to measure LLM data contamination for each benchmark. In *Findings of EMNLP 2024*. https://arxiv.org/abs/2310.18018
+Sainz, O., Campos, J. A., Garcia-Ferrero, I., Etxaniz, J., Lopez de Lacalle, O., & Agirre, E. (2023). NLP evaluation in trouble: On the need to measure LLM data contamination for each benchmark. In *Findings of the Association for Computational Linguistics: EMNLP 2023* (pp. 10776-10787). https://doi.org/10.18653/v1/2023.findings-emnlp.722
 
-Saleh, B., & Elgammal, A. (2015). *Large-scale classification of fine-art paintings: Learning the right metric on the right feature* (arXiv:1505.00855). arXiv. https://doi.org/10.48550/arXiv.1505.00855
+Saleh, B., & Elgammal, A. (2016). Large-scale classification of fine-art paintings: Learning the right metric on the right feature. *International Journal for Digital Art History*. https://doi.org/10.48550/arXiv.1505.00855
 
 Santini, C., Posthumus, E., Tan, M. A., Bruns, O., Tietz, T., & Sack, H. (2023). *Multimodal search on Iconclass using vision-language pre-trained models* (arXiv:2306.16529). arXiv. https://doi.org/10.48550/arXiv.2306.16529
 
-Schwenk, D., Khandelwal, A., Clark, C., Marino, K., & Mottaghi, R. (2022). *A-OKVQA: A benchmark for visual question answering using world knowledge* (arXiv:2206.01718). arXiv. https://doi.org/10.48550/arXiv.2206.01718
+Schwenk, D., Khandelwal, A., Clark, C., Marino, K., & Mottaghi, R. (2022). A-OKVQA: A benchmark for visual question answering using world knowledge. In *Computer Vision - ECCV 2022*. https://doi.org/10.48550/arXiv.2206.01718
 
 Sclar, M., Choi, Y., Tsvetkov, Y., & Suhr, A. (2024). Quantifying language models' sensitivity to spurious features in prompt design or: How I learned to start worrying about prompt formatting. In *International Conference on Learning Representations (ICLR 2024)*. https://arxiv.org/abs/2310.11324
 
-Shankar, S., Zamfirescu-Pereira, J. D., Hartmann, B., Parameswaran, A. G., & Arawjo, I. (2024). *Who validates the validators? Aligning LLM-assisted evaluation of LLM outputs with human preferences* (arXiv:2404.12272). arXiv. https://doi.org/10.48550/arXiv.2404.12272
+Shankar, S., Zamfirescu-Pereira, J. D., Hartmann, B., Parameswaran, A. G., & Arawjo, I. (2024). Who validates the validators? Aligning LLM-assisted evaluation of LLM outputs with human preferences. In *Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology (UIST 2024)*. https://doi.org/10.48550/arXiv.2404.12272
 
 Shi, F., Chen, X., Misra, K., Scales, N., Dohan, D., Chi, E., Schärli, N., & Zhou, D. (2023). Large language models can be easily distracted by irrelevant context. In *Proceedings of ICML 2023*. https://arxiv.org/abs/2302.00093
 
@@ -239,23 +237,23 @@ Spinaci, G., Klic, L., & Colavizza, G. (2025). Benchmarking multimodal large lan
 
 Spinaci, G., Klic, L., & Colavizza, G. (2026). *EduArt: An educational-level benchmark for evaluating art history knowledge in large language models* (arXiv:2607.02007). arXiv. https://doi.org/10.48550/arXiv.2607.02007
 
-Stefanini, M., Cornia, M., Baraldi, L., Corsini, M., & Cucchiara, R. (2019). Artpedia: A new visual-semantic dataset with visual and contextual sentences in the artistic domain. In *Image Analysis and Processing - ICIAP 2019*. Springer. https://doi.org/10.1007/978-3-030-30645-8_66
+Stefanini, M., Cornia, M., Baraldi, L., Corsini, M., & Cucchiara, R. (2019). Artpedia: A new visual-semantic dataset with visual and contextual sentences in the artistic domain. In *Image Analysis and Processing - ICIAP 2019* (pp. 729-740). Springer. https://doi.org/10.1007/978-3-030-30645-8_66
 
 Strafforello, O., Soydaner, D., Willems, M., Maerten, A.-S., & De Winter, S. (2024). *Have large vision-language models mastered art history?* (arXiv:2409.03521). arXiv. https://doi.org/10.48550/arXiv.2409.03521
 
-Strezoski, G., & Worring, M. (2017). *OmniArt: Multi-task deep learning for artistic data analysis* (arXiv:1708.00684). arXiv. https://doi.org/10.48550/arXiv.1708.00684
+Strezoski, G., & Worring, M. (2018). OmniArt: Multi-task deep learning for artistic data analysis. *ACM Transactions on Multimedia Computing, Communications, and Applications*. https://doi.org/10.48550/arXiv.1708.00684
 
 Szu-Tu, L.-Z., Wu, T.-L., Chang, C.-J., Syu, H., & Liu, Y.-L. (2025). *Beyond memorization: A multi-modal ordinal regression benchmark to expose popularity bias in vision-language models* (arXiv:2512.21337). arXiv. https://doi.org/10.48550/arXiv.2512.21337
 
 Tali Visual Midrash. (n.d.). *Visual midrash* [Website]. Retrieved November 14, 2026, from https://talivisualmidrash.org.il/
 
-Tam, Z. R., Wu, C.-K., Tsai, Y.-L., Lin, C.-Y., Lee, H.-y., & Chen, Y.-N. (2024). *Let me speak freely? A study on the impact of format restrictions on performance of large language models* (arXiv:2408.02442). arXiv. https://doi.org/10.48550/arXiv.2408.02442
+Tam, Z. R., Wu, C.-K., Tsai, Y.-L., Lin, C.-Y., Lee, H.-y., & Chen, Y.-N. (2024). Let me speak freely? A study on the impact of format restrictions on performance of large language models. In *Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track*. https://doi.org/10.48550/arXiv.2408.02442
 
 Tan, W. R., Chan, C. S., Aguirre, H. E., & Tanaka, K. (2016). Ceci n'est pas une pipe: A deep convolutional network for fine-art paintings classification. In *2016 IEEE International Conference on Image Processing (ICIP)*. https://ieeexplore.ieee.org/abstract/document/7533051
 
 Tarver, H., Miles, C., & Zipperer, R. (2021). *Improving subjects in the digital collections with data* [White paper]. UNT Libraries. https://digital.library.unt.edu/ark:/67531/metadc1871085/m2/1/high_res_d/tarver-miles-zipperer_DIG-wp.pdf
 
-Thomas, D. B. (2025). *Automating Iconclass: LLMs and RAG for large-scale classification of religious woodcuts* (arXiv:2510.19986). arXiv. https://doi.org/10.48550/arXiv.2510.19986
+Thomas, D. B. (2026). Automating Iconclass: LLMs and RAG for large-scale classification of religious woodcuts. *Digital Culture & Education, 16*(3), 161-182. https://doi.org/10.48550/arXiv.2510.19986
 
 Turpin, M., Michael, J., Perez, E., & Bowman, S. R. (2023). Language models don't always say what they think: Unfaithful explanations in chain-of-thought prompting. In *Advances in Neural Information Processing Systems, 36* (NeurIPS 2023). https://arxiv.org/abs/2305.04388
 
@@ -265,7 +263,7 @@ Vogler, C. (2007). *The writer's journey: Mythic structure for writers* (3rd ed.
 
 Wang, J., Wang, Y., Xu, G., Zhang, J., Gu, Y., Jia, H., Yan, M., Zhang, J., & Sang, J. (2023). *AMBER: An LLM-free multi-dimensional benchmark for MLLMs hallucination evaluation* (arXiv:2311.07397). arXiv. https://doi.org/10.48550/arXiv.2311.07397
 
-Wang, P., Li, L., Chen, L., Cai, Z., Zhu, D., Lin, B., Cao, Y., Liu, Q., Liu, T., & Sui, Z. (2023). *Large language models are not fair evaluators* (arXiv:2305.17926). arXiv. https://doi.org/10.48550/arXiv.2305.17926
+Wang, P., Li, L., Chen, L., Cai, Z., Zhu, D., Lin, B., Cao, Y., Liu, Q., Liu, T., & Sui, Z. (2024). Large language models are not fair evaluators. In *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL 2024)*. https://doi.org/10.48550/arXiv.2305.17926
 
 Web Gallery of Art. (n.d.). *Web Gallery of Art*. Retrieved November 14, 2026, from https://www.wga.hu/
 
@@ -278,6 +276,8 @@ Weitzmann, K. (1947). *Illustrations in roll and codex: A study of the origin an
 Wikimedia Commons. (n.d.). *Category:Doré's English Bible*. Retrieved December 1, 2026, from https://commons.wikimedia.org/wiki/Category:Dor%C3%A9%27s_English_Bible
 
 Wilcoxon, F. (1945). Individual comparisons by ranking methods. *Biometrics Bulletin, 1*(6), 80-83. https://doi.org/10.2307/3001968
+
+Yao, S. X. (2018, October 30). A probe into how machines see art. *The Harvard Crimson*. https://www.thecrimson.com/article/2018/10/30/how-machines-see-art/
 
 Yu, H., Wen, X., Zhang, F., & Yi, Q. (2026). *Cross-cultural expert-level art critique evaluation with vision-language models* (arXiv:2601.07984). arXiv. https://doi.org/10.48550/arXiv.2601.07984
 
@@ -295,4 +295,4 @@ Zheng, X., Weng, Z., Lyu, Y., Jiang, L., Xue, H., Ren, B., Paudel, D., Sebe, N.,
 
 Zhu, J., Wang, W., Chen, Z., Liu, Z., Ye, S., Gu, L., Tian, H., Duan, Y., Su, W., Shao, J., Gao, Z., Cui, E., Wang, X., Cao, Y., Liu, Y., Wei, X., Zhang, H., Wang, H., Xu, W., ... Wang, W. (2025). *InternVL3: Exploring advanced training and test-time recipes for open-source multimodal models* (arXiv:2504.10479). arXiv. https://doi.org/10.48550/arXiv.2504.10479
 
-Zong, Y., Bohdal, O., & Hospedales, T. (2024). VL-ICL Bench: The devil in the details of multimodal in-context learning. In *ICLR 2025*. https://arxiv.org/abs/2403.13164
+Zong, Y., Bohdal, O., & Hospedales, T. (2025). VL-ICL Bench: The devil in the details of multimodal in-context learning. In *International Conference on Learning Representations (ICLR 2025)*. https://arxiv.org/abs/2403.13164

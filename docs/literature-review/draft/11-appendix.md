@@ -5,7 +5,7 @@
 
 Data queries used in section 2 (all retrieved November 14, 2026):
 
-- Europeana Search API (total records and content/metadata tier facets; demo key): https://api.europeana.eu/record/v2/search.json?wskey=api2demo&query=*:*&rows=0&profile=facets&facet=contentTier&facet=metadataTier . Retrieved November 14, 2026. Returned totalResults 63,132,490; metadata tier C 3,754,353 (6.0%); metadata tier 0 8,916,320 (14.1%).
+- Europeana Search API (total records and content/metadata tier facets; demo key): https://api.europeana.eu/record/v2/search.json?wskey=api2demo&query=*:*&rows=0&profile=facets&facet=contentTier&facet=metadataTier . Retrieved November 14, 2026. Returned totalResults 63,132,490; metadata tier C 3,754,353 (5.9%); metadata tier 0 8,916,320 (14.1%).
 - Met Collection API v1.1 (public-domain objects with images): https://collectionapi.metmuseum.org/public/collection/v1.1/search?isPublicDomain=true&hasImages=true&q=* . Retrieved November 14, 2026. Returned total 371,448.
 - Wikidata SPARQL endpoint, https://query.wikidata.org/sparql , direct instances of painting (Q3305213), subclasses excluded. Retrieved November 14, 2026.
   - All paintings (1,086,520): `SELECT (COUNT(?p) AS ?n) WHERE { ?p wdt:P31 wd:Q3305213 }`
