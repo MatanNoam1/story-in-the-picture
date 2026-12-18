@@ -1,0 +1,67 @@
+{
+ "id": "joseph-sold-16",
+ "story": "joseph-sold",
+ "image_file": "joseph-sold-16-3ea6b245.jpg",
+ "metadata": {
+  "title": "Jacob's Sons Show Him Joseph's Blood-Stained Robe",
+  "painter": "Jan Pynas",
+  "year": "1618"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "an old man collapsing, held up by women",
+    "where": "right"
+   },
+   {
+    "item": "a young man holding out a pale robe toward him",
+    "where": "center"
+   },
+   {
+    "item": "a small child reaching toward the old man",
+    "where": "center right"
+   },
+   {
+    "item": "two young men, one turned away from the scene",
+    "where": "left"
+   },
+   {
+    "item": "a group of men watching",
+    "where": "center background"
+   },
+   {
+    "item": "people looking out of windows and a doorway",
+    "where": "upper right"
+   },
+   {
+    "item": "ruins and a domed building",
+    "where": "left background"
+   }
+  ],
+  "level2": {
+   "story": "Joseph sold by his brothers",
+   "story_id": "joseph-sold",
+   "moment": "the brothers show Jacob Joseph's robe",
+   "verses": "Genesis 37:31-35"
+  },
+  "level3": [
+   {
+    "choice": "Jacob's grief is the center.",
+    "visual_evidence": "the old man sinks into the arms of the women, his face lifted in pain",
+    "text_link": "Genesis 37:34-35: Jacob mourns and refuses to be comforted; the painter shows the women comforting him, as in 'all his daughters rose up to comfort him'."
+   },
+   {
+    "choice": "Guilt is shown by turning away.",
+    "visual_evidence": "a brother at the left turns his back on the scene",
+    "text_link": "The text does not describe the brothers' feelings (37:31-32); the painter gives one of them a gesture of avoidance."
+   },
+   {
+    "choice": "The scene is set among Roman-looking ruins.",
+    "visual_evidence": "a domed building and ruins in the landscape",
+    "text_link": "An anachronism: the painter's idea of antiquity replaces Canaan."
+   }
+  ],
+  "summary": "The brothers show Jacob the robe and he collapses. The painter centers Jacob's grief, surrounds him with comforting women as the text says, and lets one brother turn away."
+ }
+}

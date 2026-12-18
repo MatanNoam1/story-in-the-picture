@@ -1,0 +1,59 @@
+{
+ "id": "flood-04",
+ "story": "flood",
+ "image_file": "flood-04-9a51c088.jpg",
+ "metadata": {
+  "title": "The Return of the Dove to the Ark",
+  "painter": "John Everett Millais",
+  "year": "1851"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "two young women in long dresses, standing close together",
+    "where": "center, full height"
+   },
+   {
+    "item": "a white dove held against the chest of the woman on the left",
+    "where": "center"
+   },
+   {
+    "item": "the woman on the right kissing the dove, holding a green sprig",
+    "where": "center right"
+   },
+   {
+    "item": "straw on the floor and a dark interior",
+    "where": "bottom and background"
+   },
+   {
+    "item": "an arched top to the picture",
+    "where": "top"
+   }
+  ],
+  "level2": {
+   "story": "The flood",
+   "story_id": "flood",
+   "moment": "the dove returns with an olive leaf",
+   "verses": "Genesis 8:11"
+  },
+  "level3": [
+   {
+    "choice": "The dove is received by two young women, not by Noah.",
+    "visual_evidence": "only the two women are present, holding the dove between them",
+    "text_link": "In Genesis 8:9-11 Noah puts out his hand and takes the dove in; the painter gives the moment to unnamed women, perhaps the wives of Noah's sons (7:7)."
+   },
+   {
+    "choice": "The flood itself is not shown.",
+    "visual_evidence": "no water, no ark seen from outside; only straw and darkness inside",
+    "text_link": "The disaster of 7:17-23 is left out; the painting keeps only the sign that it is ending."
+   },
+   {
+    "choice": "The end of the flood is a moment of tenderness.",
+    "visual_evidence": "the kiss, the embrace, and the bowed heads",
+    "text_link": "The text reports the leaf as information for Noah (8:11); the painter makes it an emotional relief."
+   }
+  ],
+  "summary": "Two young women inside the ark receive the dove with the olive leaf. The painter removes Noah and the flood and shows the end of the disaster as a quiet, tender moment."
+ }
+}

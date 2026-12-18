@@ -1,0 +1,63 @@
+{
+ "id": "samson-delilah-02",
+ "story": "samson-delilah",
+ "image_file": "samson-delilah-02-c4d1321b.jpg",
+ "metadata": {
+  "title": "Samson and Delilah",
+  "painter": "Peter Paul Rubens",
+  "year": "1609"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a very muscular man asleep with his head in a woman's lap",
+    "where": "center"
+   },
+   {
+    "item": "a woman in a red dress, one breast bare, her hand on his back",
+    "where": "left center"
+   },
+   {
+    "item": "a man cutting the sleeper's hair with scissors",
+    "where": "center, above"
+   },
+   {
+    "item": "an old woman holding a candle",
+    "where": "upper left"
+   },
+   {
+    "item": "a statue of a woman with a child in a niche",
+    "where": "top left"
+   },
+   {
+    "item": "soldiers waiting at a door, lit by a torch",
+    "where": "right"
+   }
+  ],
+  "level2": {
+   "story": "Samson and Delilah",
+   "story_id": "samson-delilah",
+   "moment": "Samson's hair is cut while he sleeps",
+   "verses": "Judges 16:19"
+  },
+  "level3": [
+   {
+    "choice": "An old woman lights the scene.",
+    "visual_evidence": "the old woman holds a candle over the couple",
+    "text_link": "There is no such figure in Judges 16; the painter adds her, which presents Delilah's house as a place of paid love."
+   },
+   {
+    "choice": "Love and desire are named as the cause.",
+    "visual_evidence": "the statue of a goddess with a child above the couple",
+    "text_link": "Judges 16:4 says Samson loved Delilah; the statue comments on the scene as a defeat by love."
+   },
+   {
+    "choice": "The trap is shown waiting at the door.",
+    "visual_evidence": "the soldiers stand ready in the next room",
+    "text_link": "16:9 and 16:12: men lie in wait in the chamber; the painter shows them so the viewer knows what follows."
+   }
+  ],
+  "summary": "Samson sleeps in Delilah's lap while a man cuts his hair and soldiers wait at the door. The painter adds an old woman with a candle and a statue of love, framing the scene as a defeat by desire."
+ }
+}

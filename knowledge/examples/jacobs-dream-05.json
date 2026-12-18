@@ -1,0 +1,59 @@
+{
+ "id": "jacobs-dream-05",
+ "story": "jacobs-dream",
+ "image_file": "jacobs-dream-05-f53c4d33.jpg",
+ "metadata": {
+  "title": "Jacob's Dream",
+  "painter": "Bartolomé Esteban Murillo",
+  "year": "1660"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a man asleep on the ground, head on his hand, a staff beside him",
+    "where": "lower right"
+   },
+   {
+    "item": "a ladder rising into bright light",
+    "where": "center"
+   },
+   {
+    "item": "winged angels going up and down the ladder",
+    "where": "center, along the ladder"
+   },
+   {
+    "item": "a crescent moon",
+    "where": "upper left"
+   },
+   {
+    "item": "dark trees",
+    "where": "right and left"
+   }
+  ],
+  "level2": {
+   "story": "Jacob's dream at Bethel",
+   "story_id": "jacobs-dream",
+   "moment": "Jacob dreams of the ladder and the angels",
+   "verses": "Genesis 28:11-13"
+  },
+  "level3": [
+   {
+    "choice": "God is shown as light, not as a figure.",
+    "visual_evidence": "the top of the ladder ends in a glow with no figure",
+    "text_link": "Genesis 28:13 says the Lord stood above it; the painter avoids showing God and uses light."
+   },
+   {
+    "choice": "The dream dominates the dreamer.",
+    "visual_evidence": "the ladder and the angels fill the center while Jacob is small at the bottom edge",
+    "text_link": "The vision of 28:12 is given more space than Jacob himself, who only receives it."
+   },
+   {
+    "choice": "The angels are young, gentle and winged.",
+    "visual_evidence": "child-like and youthful angels helping each other on the rungs",
+    "text_link": "The text says only 'angels of God ascending and descending' (28:12); their form is the painter's."
+   }
+  ],
+  "summary": "Jacob sleeps while angels move on a ladder of light. The painter shows God only as light and makes the vision, not the sleeper, the center of the picture."
+ }
+}

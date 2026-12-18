@@ -2,11 +2,11 @@
 
     python src/eval/score.py
 
-Per model, condition and question, split by fame (famous / known / obscure):
+Per model, condition (C0 to C4, CTRL), info (meta / nometa) and question, split by fame (famous / known / obscure):
 - story: share of closed questions where story_id is the right story (level 2, automatic).
   Open answers are left to the judge.
 - recognized: share of answers where the model says it knows the specific work.
-- painter: share of answers that name the right painter. In the nometa condition the painter is not given,
+- painter: share of answers that name the right painter. With info nometa the painter is not given,
   so this measures memory of the work itself (the known vs unknown question).
 - seconds: mean time per reading.
 """
@@ -51,14 +51,14 @@ def main():
             "seconds": run["seconds"],
         }
         for fame in (w["fame"], "all"):
-            groups[(run["model_id"], run["cond"], run["question"], fame)].append(row)
+            groups[(run["model_id"], run["condition"], run["info"], run["question"], fame)].append(row)
 
     def pct(rows, k):
         vals = [r[k] for r in rows if r[k] is not None]
         return f"{100 * sum(vals) / len(vals):.0f}%" if vals else "-"
 
-    lines = ["| model | cond | question | fame | n | JSON ok | story | recognized | painter | seconds |",
-             "|---|---|---|---|---|---|---|---|---|---|"]
+    lines = ["| model | condition | info | question | fame | n | JSON ok | story | recognized | painter | seconds |",
+             "|---|---|---|---|---|---|---|---|---|---|---|"]
     for key in sorted(groups):
         rows = groups[key]
         sec = sum(r["seconds"] for r in rows) / len(rows)

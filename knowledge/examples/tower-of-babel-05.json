@@ -1,0 +1,59 @@
+{
+ "id": "tower-of-babel-05",
+ "story": "tower-of-babel",
+ "image_file": "tower-of-babel-05-a41ed0cb.jpg",
+ "metadata": {
+  "title": "The Tower of Babel",
+  "painter": "Joos de Momper the Younger",
+  "year": "1595"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a huge round tower built into a rock, its top lost in clouds",
+    "where": "center"
+   },
+   {
+    "item": "a church and a classical palace on the lower levels of the tower",
+    "where": "center"
+   },
+   {
+    "item": "a harbor with ships",
+    "where": "right background"
+   },
+   {
+    "item": "small figures, carts and animals carrying materials",
+    "where": "foreground and roads"
+   },
+   {
+    "item": "a group of figures with a horse",
+    "where": "bottom center"
+   }
+  ],
+  "level2": {
+   "story": "The tower of Babel",
+   "story_id": "tower-of-babel",
+   "moment": "the building of the tower",
+   "verses": "Genesis 11:3-4"
+  },
+  "level3": [
+   {
+    "choice": "The moment of building, not of punishment.",
+    "visual_evidence": "busy roads and workers; no sign of God, confusion or scattering",
+    "text_link": "The painter chooses 11:3-4, the ambition, and leaves out 11:5-9."
+   },
+   {
+    "choice": "The tower reaches the sky.",
+    "visual_evidence": "its top disappears into the clouds",
+    "text_link": "11:4: 'a tower, whose top may reach unto heaven'."
+   },
+   {
+    "choice": "Babel is a European city of the painter's time.",
+    "visual_evidence": "a church, a classical palace and a busy port",
+    "text_link": "An anachronism that applies the story of human pride to the painter's own world of trade and building."
+   }
+  ],
+  "summary": "The tower rises into the clouds above a busy port. The painter shows the ambition of building rather than its punishment, and sets Babel in a contemporary European city."
+ }
+}

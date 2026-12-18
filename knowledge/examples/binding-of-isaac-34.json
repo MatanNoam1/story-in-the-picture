@@ -1,0 +1,63 @@
+{
+ "id": "binding-of-isaac-34",
+ "story": "binding-of-isaac",
+ "image_file": "binding-of-isaac-34-cef4e224.jpg",
+ "metadata": {
+  "title": "The Sacrifice of Abraham",
+  "painter": "Domenichino",
+  "year": "1627"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "Abraham, old and bearded, in a red cloak, his right arm raised behind him with a knife",
+    "where": "center"
+   },
+   {
+    "item": "an angel flying in and holding Abraham's raised arm",
+    "where": "upper left"
+   },
+   {
+    "item": "Isaac, a youth, kneeling on a pile of wood on a stone altar, hands bound behind his back, looking up",
+    "where": "right"
+   },
+   {
+    "item": "a ram",
+    "where": "left edge"
+   },
+   {
+    "item": "a vessel with burning coals and a cloth on the ground",
+    "where": "lower left"
+   },
+   {
+    "item": "mountains",
+    "where": "right background"
+   }
+  ],
+  "level2": {
+   "story": "The binding of Isaac",
+   "story_id": "binding-of-isaac",
+   "moment": "the angel stops Abraham's hand",
+   "verses": "Genesis 22:10-12"
+  },
+  "level3": [
+   {
+    "choice": "The angel stops Abraham by force, not only by a voice.",
+    "visual_evidence": "the angel's hand grips Abraham's wrist above the knife",
+    "text_link": "In Genesis 22:11 the angel calls from heaven; the painter makes the rescue physical and immediate."
+   },
+   {
+    "choice": "Isaac is a willing, calm youth.",
+    "visual_evidence": "he kneels upright on the wood, bound but not struggling, his face turned up",
+    "text_link": "The text is silent on Isaac's age and on whether he resisted (Genesis 22:9); the painter shows him old enough to resist and choosing not to."
+   },
+   {
+    "choice": "The ram is already there before Abraham sees it.",
+    "visual_evidence": "the ram stands at the left while Abraham still looks up at the angel",
+    "text_link": "In 22:13 Abraham lifts his eyes and only then sees the ram; the painter puts the substitute in the scene from the start."
+   }
+  ],
+  "summary": "The angel seizes Abraham's arm at the last moment. The painter turns the voice from heaven into a hand, shows Isaac as a calm, consenting youth, and places the ram in view before it is found."
+ }
+}

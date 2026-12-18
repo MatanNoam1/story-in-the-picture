@@ -1,0 +1,63 @@
+{
+ "id": "finding-of-moses-06",
+ "story": "finding-of-moses",
+ "image_file": "finding-of-moses-06-d255818a.jpg",
+ "metadata": {
+  "title": "Moses saved from the waters",
+  "painter": "Charles de La Fosse",
+  "year": "1701"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a richly dressed woman standing under a parasol, leaning on a companion",
+    "where": "center"
+   },
+   {
+    "item": "a companion pointing to the right",
+    "where": "center right"
+   },
+   {
+    "item": "a dark-skinned attendant holding the parasol",
+    "where": "behind the central woman"
+   },
+   {
+    "item": "a young woman lying on the bank, lifting a baby out of a basket at the water",
+    "where": "lower center"
+   },
+   {
+    "item": "other women watching",
+    "where": "left and right"
+   },
+   {
+    "item": "an obelisk and buildings in a landscape",
+    "where": "left background"
+   }
+  ],
+  "level2": {
+   "story": "The finding of Moses",
+   "story_id": "finding-of-moses",
+   "moment": "the baby is taken out of the basket before Pharaoh's daughter",
+   "verses": "Exodus 2:5-6"
+  },
+  "level3": [
+   {
+    "choice": "The rescue becomes a graceful court outing.",
+    "visual_evidence": "silk dresses, pearls, a parasol and relaxed, smiling faces",
+    "text_link": "Exodus 2:1-6 is set against Pharaoh's order to drown the boys (1:22); the painter leaves out the danger and paints a pleasant scene."
+   },
+   {
+    "choice": "Moses' mother and sister are not marked.",
+    "visual_evidence": "no figure is set apart as a mother or a watching sister; all the women belong to the princess's company",
+    "text_link": "In 2:4 and 2:7-8 the sister watches and brings the mother as a nurse; the painter gives the scene to the Egyptian women only."
+   },
+   {
+    "choice": "Egypt is shown by an obelisk, the people by the painter's own time.",
+    "visual_evidence": "an obelisk in the distance, and dress of the painter's period",
+    "text_link": "A single sign of place is enough; the rest is an anachronism that brings the story into the painter's world."
+   }
+  ],
+  "summary": "Pharaoh's daughter watches as the baby is lifted from the basket. The painter turns the scene into an elegant outing, leaves out the threat of the decree, and gives the rescue to the Egyptian women."
+ }
+}

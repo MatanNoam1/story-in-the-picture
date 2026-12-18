@@ -1,0 +1,51 @@
+{
+ "id": "sarah-hagar-31",
+ "story": "sarah-hagar",
+ "image_file": "sarah-hagar-31-e0458d47.jpg",
+ "metadata": {
+  "title": "Hagar and Ishmael in the Desert",
+  "painter": "Giovanni Battista Tiepolo",
+  "year": "1732"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a winged angel pointing away to the left",
+    "where": "upper left"
+   },
+   {
+    "item": "a woman looking up at the angel, one hand open",
+    "where": "center right"
+   },
+   {
+    "item": "a boy lying on his back, eyes closed, mouth open, pale",
+    "where": "foreground, across the picture"
+   }
+  ],
+  "level2": {
+   "story": "Sarah and Hagar: the expulsion of Hagar and Ishmael",
+   "story_id": "sarah-hagar",
+   "moment": "the angel appears to Hagar in the wilderness",
+   "verses": "Genesis 21:17-19"
+  },
+  "level3": [
+   {
+    "choice": "Mother and son are together, touching.",
+    "visual_evidence": "the boy lies against Hagar, her arm around him",
+    "text_link": "In Genesis 21:15-16 Hagar puts the child under a bush and sits a bowshot away so as not to see him die; the painter closes that distance."
+   },
+   {
+    "choice": "Ishmael is shown at the edge of death.",
+    "visual_evidence": "pale skin, closed eyes, open mouth, a limp body",
+    "text_link": "The painter makes the danger of 21:15-16 visible at the moment of rescue."
+   },
+   {
+    "choice": "The angel points to the way out, not to Hagar.",
+    "visual_evidence": "the angel's finger points out of the picture to the left",
+    "text_link": "21:19: God opened her eyes and she saw a well; the well is not shown, only pointed to."
+   }
+  ],
+  "summary": "The angel appears to Hagar as Ishmael lies near death. The painter keeps mother and son together, against the distance in the text, and lets the angel point to the unseen well."
+ }
+}

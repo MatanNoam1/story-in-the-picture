@@ -1,0 +1,63 @@
+{
+ "id": "adam-eve-fall-12",
+ "story": "adam-eve-fall",
+ "image_file": "adam-eve-fall-12-1fa54eaa.jpg",
+ "metadata": {
+  "title": "The Fall of Man",
+  "painter": "Titian",
+  "year": "1550"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "Eve, nude, standing, reaching up to take a fruit",
+    "where": "right half, full height"
+   },
+   {
+    "item": "a winged child with a serpent's tail, handing down the fruit",
+    "where": "upper center, in the tree"
+   },
+   {
+    "item": "Adam, nude, seated on a rock, looking up at Eve, his hand touching her body",
+    "where": "left foreground"
+   },
+   {
+    "item": "the tree trunk",
+    "where": "center, between Adam and Eve"
+   },
+   {
+    "item": "fig leaves covering both figures",
+    "where": "at their hips"
+   },
+   {
+    "item": "a small fox",
+    "where": "lower right, near Eve's feet"
+   }
+  ],
+  "level2": {
+   "story": "Adam and Eve: the temptation and the fall",
+   "story_id": "adam-eve-fall",
+   "moment": "Eve takes the fruit from the serpent",
+   "verses": "Genesis 3:6"
+  },
+  "level3": [
+   {
+    "choice": "The serpent is shown as a child with a reptile tail, not as an animal.",
+    "visual_evidence": "a child's upper body with a long serpent tail coiled around the branch, handing the fruit to Eve",
+    "text_link": "Genesis 3:1 only says the serpent spoke; the painter decides what a speaking tempter looks like and gives it an innocent, appealing face."
+   },
+   {
+    "choice": "Adam is shown hesitating or holding Eve back.",
+    "visual_evidence": "Adam's hand on Eve's side and his upward look while he stays seated",
+    "text_link": "Genesis 3:6 says only that Adam was with her and ate; the text gives him no hesitation. The painter adds one, and leaves the act of taking to Eve alone."
+   },
+   {
+    "choice": "Shame is shown before the sin.",
+    "visual_evidence": "fig leaves already cover both figures while the fruit is still in the tree",
+    "text_link": "In Genesis 3:7 the fig leaves come only after they eat; the painter moves them earlier."
+   }
+  ],
+  "summary": "The painting shows the moment Eve takes the fruit. The painter makes the tempter a child, gives Adam a hesitation the text does not give him, and places the fig leaves before the sin."
+ }
+}

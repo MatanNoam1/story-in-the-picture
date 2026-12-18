@@ -1,0 +1,63 @@
+{
+ "id": "bathsheba-17",
+ "story": "bathsheba",
+ "image_file": "bathsheba-17-d3ff13b4.jpg",
+ "metadata": {
+  "title": "Bathsheba at Her Toilet",
+  "painter": "Peter Paul Rubens",
+  "year": "1635"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a woman, partly undressed, seated by a fountain, turning her head",
+    "where": "center and right"
+   },
+   {
+    "item": "a maid arranging the woman's hair",
+    "where": "upper right, behind her"
+   },
+   {
+    "item": "a young Black page holding out a letter",
+    "where": "left, middle ground"
+   },
+   {
+    "item": "a small dog barking up at the page",
+    "where": "lower left"
+   },
+   {
+    "item": "classical architecture with arches and a balustrade",
+    "where": "upper left background"
+   },
+   {
+    "item": "a red curtain",
+    "where": "top edge"
+   }
+  ],
+  "level2": {
+   "story": "David and Bathsheba",
+   "story_id": "bathsheba",
+   "moment": "Bathsheba receives a message from David",
+   "verses": "2 Samuel 11:2-4"
+  },
+  "level3": [
+   {
+    "choice": "David's summons becomes a letter delivered by a page.",
+    "visual_evidence": "the page holds out a folded paper toward the woman",
+    "text_link": "2 Samuel 11:4 says David sent messengers and took her; there is no letter to Bathsheba in the text (the letter in the story is to Joab, 11:14). The painter turns the summons into an invitation she can read and answer."
+   },
+   {
+    "choice": "David is absent; only his world is present.",
+    "visual_evidence": "the palace architecture rises behind the page, and no king is shown",
+    "text_link": "In 11:2 David sees her from the roof; the painter leaves him out and lets the architecture stand for him."
+   },
+   {
+    "choice": "Bathsheba's response is left open.",
+    "visual_evidence": "she turns toward the page with a calm, attentive face, neither afraid nor pleased",
+    "text_link": "The text does not say what Bathsheba felt or whether she could refuse; the painter keeps that question open in her face."
+   }
+  ],
+  "summary": "Bathsheba at her toilet receives a letter. The painter replaces the messengers of the text with a written message and keeps David out of the picture, so the moment rests on her uncertain reaction."
+ }
+}

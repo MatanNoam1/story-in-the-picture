@@ -1,0 +1,55 @@
+{
+ "id": "david-goliath-08",
+ "story": "david-goliath",
+ "image_file": "david-goliath-08-d1602c88.jpg",
+ "metadata": {
+  "title": "David and Goliath",
+  "painter": "Caravaggio",
+  "year": "1600"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a young man in a light shirt kneeling over a body, tying a cord",
+    "where": "center and upper half"
+   },
+   {
+    "item": "a severed bearded head with open eyes and a wound on the forehead",
+    "where": "lower right"
+   },
+   {
+    "item": "the giant's body and hand",
+    "where": "lower left and bottom"
+   },
+   {
+    "item": "a dark, empty background",
+    "where": "whole picture"
+   }
+  ],
+  "level2": {
+   "story": "David and Goliath",
+   "story_id": "david-goliath",
+   "moment": "David with Goliath's head after the beheading",
+   "verses": "1 Samuel 17:49-54"
+  },
+  "level3": [
+   {
+    "choice": "The victory is shown as quiet work, not triumph.",
+    "visual_evidence": "David bends down, his face in shadow, busy tying the head by the hair",
+    "text_link": "1 Samuel 17:51-54 tells of the beheading and the flight of the Philistines; the painter chooses a silent, private task after the event."
+   },
+   {
+    "choice": "The armies are removed.",
+    "visual_evidence": "a dark background with no soldiers, camp or valley",
+    "text_link": "The text sets the fight between two watching armies (17:3); the painter isolates the two figures."
+   },
+   {
+    "choice": "The stone wound is the sign of how Goliath fell.",
+    "visual_evidence": "a small wound on the forehead of the head, lit by the light",
+    "text_link": "17:49: the stone sank into his forehead."
+   }
+  ],
+  "summary": "David ties up Goliath's head in darkness. The painter removes the battlefield and the armies, and shows the victory as a silent, almost intimate act."
+ }
+}

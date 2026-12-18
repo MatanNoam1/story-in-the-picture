@@ -1,0 +1,59 @@
+{
+ "id": "cain-abel-09",
+ "story": "cain-abel",
+ "image_file": "cain-abel-09-bfd77a6e.jpg",
+ "metadata": {
+  "title": "The Body of Abel Found by Adam and Eve",
+  "painter": "William Blake",
+  "year": "1826"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a nude man running away, clutching his head with both hands, face in terror",
+    "where": "left"
+   },
+   {
+    "item": "a woman bending over a dead young man lying on the ground",
+    "where": "right, middle ground"
+   },
+   {
+    "item": "an older bearded man behind her, arms spread in shock",
+    "where": "right"
+   },
+   {
+    "item": "an open grave and a spade",
+    "where": "foreground"
+   },
+   {
+    "item": "a red sun in a fiery, swirling sky over dark mountains",
+    "where": "center and top"
+   }
+  ],
+  "level2": {
+   "story": "Cain kills Abel",
+   "story_id": "cain-abel",
+   "moment": "Adam and Eve find the body of Abel; Cain flees",
+   "verses": "Genesis 4:8-14"
+  },
+  "level3": [
+   {
+    "choice": "The parents are brought into the scene.",
+    "visual_evidence": "Eve bends over Abel's body and Adam spreads his arms behind her",
+    "text_link": "Genesis 4 never says that Adam and Eve found Abel; the painter adds their grief, so the first death is shown as the parents' loss."
+   },
+   {
+    "choice": "Cain is shown in horror at himself.",
+    "visual_evidence": "he clutches his head with both hands as he runs",
+    "text_link": "This reads Cain's words in Genesis 4:13, that his punishment is more than he can bear, into his body."
+   },
+   {
+    "choice": "The open grave suggests an attempt to hide the killing.",
+    "visual_evidence": "a freshly dug grave with a spade lying beside it",
+    "text_link": "The text has no burial; the grave answers God's question 'where is Abel thy brother' (4:9) with a hiding place."
+   }
+  ],
+  "summary": "The parents find Abel's body while Cain flees in horror. The painter adds Adam and Eve and an open grave, neither of which is in the text, and turns the murder into a family tragedy under a burning sky."
+ }
+}

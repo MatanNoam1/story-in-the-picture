@@ -1,0 +1,67 @@
+{
+ "id": "golden-calf-01",
+ "story": "golden-calf",
+ "image_file": "golden-calf-01-d6381f84.jpg",
+ "metadata": {
+  "title": "Descent from Mount Sinai",
+  "painter": "Cosimo Rosselli",
+  "year": "1481"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "Moses kneeling on the mountain before God in a cloud of angels",
+    "where": "top center"
+   },
+   {
+    "item": "a young man waiting lower on the mountain",
+    "where": "upper center"
+   },
+   {
+    "item": "Moses raising the tablets to throw them down",
+    "where": "center foreground"
+   },
+   {
+    "item": "a golden calf on a column above an altar, with people kneeling",
+    "where": "center, middle ground"
+   },
+   {
+    "item": "Moses holding the tablets before a kneeling crowd",
+    "where": "left"
+   },
+   {
+    "item": "people being killed",
+    "where": "right background"
+   },
+   {
+    "item": "people in dress of the painter's time",
+    "where": "right foreground"
+   }
+  ],
+  "level2": {
+   "story": "The golden calf",
+   "story_id": "golden-calf",
+   "moment": "several moments: the law on Sinai, the worship of the calf, the breaking of the tablets, the punishment",
+   "verses": "Exodus 32"
+  },
+  "level3": [
+   {
+    "choice": "Many moments in one picture (continuous narrative).",
+    "visual_evidence": "Moses appears several times: on the mountain, breaking the tablets, and holding the tablets on the left",
+    "text_link": "The painting joins the giving of the law (31:18), the calf (32:1-6), the breaking (32:19) and the killing (32:27-28) into one sequence of sin and law."
+   },
+   {
+    "choice": "The law is central, the calf is small.",
+    "visual_evidence": "Moses with the tablets is large in the foreground; the calf is small in the middle distance",
+    "text_link": "The painter ranks the giving of the law above the sin."
+   },
+   {
+    "choice": "The viewers' own people stand in the scene.",
+    "visual_evidence": "figures in the dress of the painter's time at the right",
+    "text_link": "The anachronism places the painter's contemporaries as witnesses of the sin and the law."
+   }
+  ],
+  "summary": "The story of the golden calf told in several scenes at once. The painter makes Moses and the tablets the center and places contemporary people in the crowd."
+ }
+}

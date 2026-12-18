@@ -1,0 +1,63 @@
+{
+ "id": "red-sea-01",
+ "story": "red-sea",
+ "image_file": "red-sea-01-6a041ba6.jpg",
+ "metadata": {
+  "title": "The Crossing of the Red Sea",
+  "painter": "Cosimo Rosselli, Domenico Ghirlandaio, Biagio d'Antonio",
+  "year": "1480"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a crowd standing calmly on the shore, among them an old bearded man in a gold robe",
+    "where": "left"
+   },
+   {
+    "item": "a seated woman in blue holding an open book or an instrument",
+    "where": "left foreground"
+   },
+   {
+    "item": "soldiers in armor and horses drowning in the water",
+    "where": "right"
+   },
+   {
+    "item": "a single column standing in the water",
+    "where": "center"
+   },
+   {
+    "item": "a dark storm cloud with lightning",
+    "where": "top center"
+   },
+   {
+    "item": "a city with domes",
+    "where": "right background"
+   }
+  ],
+  "level2": {
+   "story": "The crossing of the Red Sea",
+   "story_id": "red-sea",
+   "moment": "the Israelites safe on the shore as the water returns over the Egyptians",
+   "verses": "Exodus 14:26-31"
+  },
+  "level3": [
+   {
+    "choice": "The picture is split into the saved and the drowned.",
+    "visual_evidence": "a calm crowd on dry land at the left and chaos in the water at the right",
+    "text_link": "Exodus 14:29-30: Israel walked on dry land and saw the Egyptians dead on the shore."
+   },
+   {
+    "choice": "The enemy wears armor of the painter's time.",
+    "visual_evidence": "plate armor, lances and banners of the painter's period",
+    "text_link": "An anachronism that makes Pharaoh's army look like a contemporary army."
+   },
+   {
+    "choice": "Divine action is shown through the sky and possibly a pillar.",
+    "visual_evidence": "the storm cloud with lightning above, and the column in the water",
+    "text_link": "14:24 speaks of the pillar of fire and cloud; reading the column as that pillar is possible but uncertain."
+   }
+  ],
+  "summary": "Israel stands safe on the shore while the Egyptians drown. The painter divides the picture between the saved and the drowned and dresses the enemy in contemporary armor."
+ }
+}

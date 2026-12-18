@@ -1,0 +1,63 @@
+{
+ "id": "judgement-of-solomon-02",
+ "story": "judgement-of-solomon",
+ "image_file": "judgement-of-solomon-02-87e53496.jpg",
+ "metadata": {
+  "title": "The Judgment of Solomon",
+  "painter": "Nicolas Poussin",
+  "year": "1649"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a young king on a throne, both arms stretched out, pointing left and right",
+    "where": "center, raised"
+   },
+   {
+    "item": "a soldier raising a sword and holding a living baby upside down",
+    "where": "left"
+   },
+   {
+    "item": "a woman kneeling, arms stretched out toward the soldier and the king",
+    "where": "left foreground"
+   },
+   {
+    "item": "a woman holding a limp, pale baby, pointing angrily at the other woman",
+    "where": "right foreground"
+   },
+   {
+    "item": "onlookers raising their hands in alarm",
+    "where": "right"
+   },
+   {
+    "item": "symmetrical architecture with two dark columns",
+    "where": "background"
+   }
+  ],
+  "level2": {
+   "story": "The judgement of Solomon",
+   "story_id": "judgement-of-solomon",
+   "moment": "the true mother pleads after the order to divide the child",
+   "verses": "1 Kings 3:24-26"
+  },
+  "level3": [
+   {
+    "choice": "The king's gesture divides the picture like his verdict.",
+    "visual_evidence": "Solomon at the exact center, arms pointing to the two sides; the architecture mirrors itself",
+    "text_link": "'Divide the living child in two' (3:25): the symmetry is the judgement made visible."
+   },
+   {
+    "choice": "The false mother holds the dead child.",
+    "visual_evidence": "the woman on the right clutches a pale, lifeless baby while accusing the other",
+    "text_link": "In 3:19-21 the dead child was laid with the other mother; the painter keeps it in the arms of the woman it belongs to, as visible evidence."
+   },
+   {
+    "choice": "Sympathy goes to the pleading woman.",
+    "visual_evidence": "the kneeling woman in light colors reaches out with open arms; the other points with a hard face",
+    "text_link": "3:26: her heart yearned for her son; the contrast of gestures tells the viewer who the mother is before Solomon says it (3:27)."
+   }
+  ],
+  "summary": "Solomon orders the child divided and the two women react. The painter builds the picture as a symmetrical judgement and makes the true mother clear through her pleading gesture."
+ }
+}
