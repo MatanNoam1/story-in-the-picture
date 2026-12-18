@@ -1,0 +1,67 @@
+{
+ "id": "judgement-of-solomon-07",
+ "story": "judgement-of-solomon",
+ "image_file": "judgement-of-solomon-07-15e453ab.jpg",
+ "metadata": {
+  "title": "The Judgement of Solomon",
+  "painter": "Frans Floris (I)",
+  "year": "1547"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a crowned man in armor and a red cloak on a throne, pointing toward the child with one hand and holding a sceptre",
+    "where": "center"
+   },
+   {
+    "item": "a muscular soldier holding a living baby upside down by one leg",
+    "where": "left center"
+   },
+   {
+    "item": "a kneeling woman in a lilac dress, reaching out toward the child, with a curved sword at her side",
+    "where": "left"
+   },
+   {
+    "item": "a dead baby lying on a pink cloth on the floor with a dog sniffing at it",
+    "where": "bottom center"
+   },
+   {
+    "item": "a standing woman in a long gown with her hand on her hip and her other hand open",
+    "where": "right"
+   },
+   {
+    "item": "a crowd of onlookers, older men and soldiers behind the throne",
+    "where": "background"
+   },
+   {
+    "item": "columns and buildings under an open sky",
+    "where": "top"
+   }
+  ],
+  "level2": {
+   "story": "The judgement of Solomon",
+   "story_id": "judgement-of-solomon",
+   "moment": "Solomon orders the living child to be divided and a soldier holds it up by the leg",
+   "verses": "1 Kings 3:25-26"
+  },
+  "level3": [
+   {
+    "choice": "The dead child is shown on the floor in front of everyone.",
+    "visual_evidence": "a pale baby on a cloth at the bottom of the picture, with a dog at its hand",
+    "text_link": "1 Kings 3:19-20 says the dead child was laid aside; the painter makes it a visible proof, with the dog adding a note of death."
+   },
+   {
+    "choice": "The two women are opposed by posture, not words.",
+    "visual_evidence": "one kneels and reaches toward the child, the other stands with hand on hip and an open palm",
+    "text_link": "1 Kings 3:26-27 contrasts the real mother's pity with the other's 'divide it'; the painter turns the contrast into bodies."
+   },
+   {
+    "choice": "The king gives the order as a Roman style ruler in a packed court.",
+    "visual_evidence": "Solomon in breastplate and laurel pointing, with a ring of watching faces and guards",
+    "text_link": "1 Kings 3:24 has the king call for a sword; the painter adds a court audience and soldiers to the verdict."
+   }
+  ],
+  "summary": "Solomon points from his throne while a soldier dangles the living child and a dead one lies below. The painter shows the verdict as a crowded court scene built on the opposite poses of the two women."
+ }
+}

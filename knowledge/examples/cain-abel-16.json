@@ -1,0 +1,59 @@
+{
+ "id": "cain-abel-16",
+ "story": "cain-abel",
+ "image_file": "cain-abel-16-340cd880.jpg",
+ "metadata": {
+  "title": "Adam and Eve Lamenting over the Body of Abel",
+  "painter": "Paolo de Matteis",
+  "year": "1676"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a large naked bearded man with a leaf girdle, one hand to his face and the other arm held out open",
+    "where": "left, full height"
+   },
+   {
+    "item": "a seated woman with long hair, hands clasped and head bowed",
+    "where": "right"
+   },
+   {
+    "item": "a dead young man lying on his back, pale, head at the bottom edge",
+    "where": "center bottom"
+   },
+   {
+    "item": "an animal jawbone with teeth lying on the ground",
+    "where": "bottom left"
+   },
+   {
+    "item": "dark trees and foliage, with a patch of sky",
+    "where": "background"
+   }
+  ],
+  "level2": {
+   "story": "Cain kills Abel",
+   "story_id": "cain-abel",
+   "moment": "Adam and Eve find Abel's dead body after the murder",
+   "verses": "Genesis 4:8"
+  },
+  "level3": [
+   {
+    "choice": "Cain is absent; the parents are the subject.",
+    "visual_evidence": "only two living figures stand over the body, with no killer anywhere in the scene",
+    "text_link": "Genesis 4:8 tells only of the killing in the field; the parents' discovery is not in the text and is added by the painter."
+   },
+   {
+    "choice": "A jawbone stands in for the weapon.",
+    "visual_evidence": "a jawbone with teeth lies at the lower left edge, apart from the figures",
+    "text_link": "The verse names no weapon; the bone is a traditional detail that points to the crime without showing it."
+   },
+   {
+    "choice": "Grief is shown in two different bodily forms.",
+    "visual_evidence": "Adam turns away with a hand at his face and an open arm; Eve sits curled in with clasped hands, eyes down",
+    "text_link": "Genesis 4 has no reaction of the parents; the painter splits their reaction into shock and quiet sorrow."
+   }
+  ],
+  "summary": "Adam and Eve stand and sit over the pale body of Abel, with a jawbone lying nearby and Cain nowhere in view. The painter moves from the crime itself to its first mourners."
+ }
+}

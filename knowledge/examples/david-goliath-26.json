@@ -1,0 +1,63 @@
+{
+ "id": "david-goliath-26",
+ "story": "david-goliath",
+ "image_file": "david-goliath-26-80020f65.jpg",
+ "metadata": {
+  "title": "David and Goliath",
+  "painter": "Guillaume Courtois",
+  "year": "1650"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a young man in a pink tunic and a flying yellow cloak, swinging a curved sword with both hands, one foot on his enemy's back",
+    "where": "upper left"
+   },
+   {
+    "item": "a large armored man lying face down, pushing himself up on one hand",
+    "where": "center"
+   },
+   {
+    "item": "a spear lying across the ground and a fallen helmet",
+    "where": "lower left"
+   },
+   {
+    "item": "a cord or rope on the ground near the helmet",
+    "where": "left"
+   },
+   {
+    "item": "fighting horsemen and tents",
+    "where": "right background"
+   },
+   {
+    "item": "hills and a lake under clouds",
+    "where": "far background"
+   }
+  ],
+  "level2": {
+   "story": "David and Goliath",
+   "story_id": "david-goliath",
+   "moment": "David stands on the fallen Goliath and swings the sword to cut off his head",
+   "verses": "1 Samuel 17:51"
+  },
+  "level3": [
+   {
+    "choice": "Goliath is still moving when the blow comes.",
+    "visual_evidence": "his arm is braced on the ground and his head lifted, while David's sword is raised above him",
+    "text_link": "1 Samuel 17:51 says David stood over him and killed him; the painter shows the instant before the killing, not the finished head."
+   },
+   {
+    "choice": "The battle behind is already breaking up.",
+    "visual_evidence": "small cavalry clashes in the background on both sides of the central pair",
+    "text_link": "1 Samuel 17:51 says the Philistines fled when they saw their champion dead; the painter shows the army scene in the same picture as the duel."
+   },
+   {
+    "choice": "David is light, young and graceful against a heavy body.",
+    "visual_evidence": "the boy's pink tunic and flying cloak against the dark armored mass of Goliath",
+    "text_link": "The text stresses David's youth (17:33, 42); the painter lets the contrast of size and weight show it."
+   }
+  ],
+  "summary": "David plants a foot on the crawling Goliath and lifts a curved sword over him while armies fight behind. The painter chooses the moment just before the head is cut off."
+ }
+}

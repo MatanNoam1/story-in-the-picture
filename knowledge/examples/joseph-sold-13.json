@@ -1,0 +1,67 @@
+{
+ "id": "joseph-sold-13",
+ "story": "joseph-sold",
+ "image_file": "joseph-sold-13-2d7cc846.jpg",
+ "metadata": {
+  "title": "Joseph sold by his brothers",
+  "painter": "Giovanni Maria Bottala",
+  "year": "1639"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a young man with curly blond hair, nearly naked, wrapped in grey cloth, head bowed with a hand at his head",
+    "where": "left center"
+   },
+   {
+    "item": "a young man in a green tunic pointing toward Joseph with one arm",
+    "where": "center"
+   },
+   {
+    "item": "an old bearded man in a white turban gesturing and holding a bundle of cloth",
+    "where": "center right"
+   },
+   {
+    "item": "a man seen from behind in a white robe with a strap across his shoulder",
+    "where": "right foreground"
+   },
+   {
+    "item": "a crowd of men, some bare chested, one with a shepherd's crook",
+    "where": "left"
+   },
+   {
+    "item": "two camel heads",
+    "where": "upper right"
+   },
+   {
+    "item": "an orange cloth held in front of the group",
+    "where": "center left"
+   }
+  ],
+  "level2": {
+   "story": "Joseph sold by his brothers",
+   "story_id": "joseph-sold",
+   "moment": "the brothers hand Joseph over to the merchants",
+   "verses": "Genesis 37:28"
+  },
+  "level3": [
+   {
+    "choice": "Joseph is stripped and bows his head in shame.",
+    "visual_evidence": "he is almost naked, wrapped in a cloth, with his face hidden by his hand",
+    "text_link": "Genesis 37:23 says they stripped him of his coat; the painter shows the humiliation at the sale itself."
+   },
+   {
+    "choice": "The sale is a crowded group scene with many brothers.",
+    "visual_evidence": "about ten men packed on the left and center, all turned toward the exchange",
+    "text_link": "Genesis 37:28 mentions the brothers and the traders; the painter makes the brothers a pack with a clear spokesman, the one pointing."
+   },
+   {
+    "choice": "The buyers are shown as turbaned merchants with camels.",
+    "visual_evidence": "a turbaned old man with a beard and camel heads rising behind him",
+    "text_link": "Genesis 37:25 describes a caravan of Ishmaelites with camels; the picture keeps that camel detail."
+   }
+  ],
+  "summary": "A crowd of brothers hands the stripped, bowed Joseph over to turbaned merchants with camels behind them. The painter makes the sale a public group scene with Joseph's shame at its center."
+ }
+}

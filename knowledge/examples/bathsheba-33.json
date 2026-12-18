@@ -1,0 +1,59 @@
+{
+ "id": "bathsheba-33",
+ "story": "bathsheba",
+ "image_file": "bathsheba-33-4e5c6968.jpg",
+ "metadata": {
+  "title": "Bathsheba",
+  "painter": "Pietro Liberi",
+  "year": ""
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a nude woman reclining with her head tilted back and eyes half closed, pearls in her hair",
+    "where": "center left, large"
+   },
+   {
+    "item": "a second woman behind her with an arm around her, holding up a chain or necklace",
+    "where": "center top"
+   },
+   {
+    "item": "a small man in an orange robe leaning on a balcony railing",
+    "where": "top right"
+   },
+   {
+    "item": "a classical building with balcony and a stone urn on a pedestal",
+    "where": "right"
+   },
+   {
+    "item": "a hand mirror lying on the ground and a blue and white cloth",
+    "where": "bottom"
+   }
+  ],
+  "level2": {
+   "story": "David and Bathsheba",
+   "story_id": "bathsheba",
+   "moment": "Bathsheba, adorned by her maid, is seen from the palace balcony",
+   "verses": "2 Samuel 11:2"
+  },
+  "level3": [
+   {
+    "choice": "David is shown very small and far away.",
+    "visual_evidence": "a tiny figure on the balcony at the top right edge, while Bathsheba fills the center",
+    "text_link": "2 Samuel 11:2 says he saw her from the roof; the painter makes the watcher a minor detail and the woman the subject."
+   },
+   {
+    "choice": "A maid is added and Bathsheba is dressed with jewels after the bath.",
+    "visual_evidence": "the second woman holds a chain toward Bathsheba, who wears an armband and pearls; a mirror lies by her hand",
+    "text_link": "The verse only says she was bathing; the toilette and the servants are the painter's addition."
+   },
+   {
+    "choice": "Bathsheba looks languid and unaware, not alarmed.",
+    "visual_evidence": "head thrown back, eyes half shut, body relaxed, while the maid, not she, glances toward the balcony",
+    "text_link": "The text does not say whether she knew she was seen; the picture lets her be unaware and puts the awareness on the maid."
+   }
+  ],
+  "summary": "A reclining Bathsheba is adorned by her maid while a tiny David watches from the balcony. The painter makes her the center and reduces the king to a distant observer."
+ }
+}

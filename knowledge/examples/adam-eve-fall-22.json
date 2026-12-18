@@ -1,0 +1,59 @@
+{
+ "id": "adam-eve-fall-22",
+ "story": "adam-eve-fall",
+ "image_file": "adam-eve-fall-22-6f5a7a8c.jpg",
+ "metadata": {
+  "title": "Temptation of Adam and Eve",
+  "painter": "Masolino da Panicale",
+  "year": "1425"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a naked bearded man with one hand on his chest and the other hand open and hanging",
+    "where": "left, full height"
+   },
+   {
+    "item": "a naked woman holding a small fruit between her fingers near her shoulder",
+    "where": "right, full height"
+   },
+   {
+    "item": "a serpent coiled around the tree trunk, with a human face and blond curls at its head",
+    "where": "right and top center"
+   },
+   {
+    "item": "a tree with leaves and hanging fruit",
+    "where": "top left and top right"
+   },
+   {
+    "item": "a plain dark blue background",
+    "where": "behind both figures"
+   }
+  ],
+  "level2": {
+   "story": "Adam and Eve: the temptation and the fall",
+   "story_id": "adam-eve-fall",
+   "moment": "Eve holds the fruit up to her shoulder and Adam stands beside her, just before the fall is complete",
+   "verses": "Genesis 3:6"
+  },
+  "level3": [
+   {
+    "choice": "The serpent has a human head.",
+    "visual_evidence": "the tip of the serpent's body ends in a woman-like face with curly hair, looking down between the two figures",
+    "text_link": "Genesis 3:1 only calls the serpent the most cunning animal; the face makes the tempter personal and hints at who is speaking to Eve."
+   },
+   {
+    "choice": "Only the two humans and the serpent are present, with no conversation shown.",
+    "visual_evidence": "two standing figures and a coiled serpent against a dark empty ground, nobody speaking or reaching",
+    "text_link": "Genesis 3:6 tells of Eve taking and giving the fruit; the painter freezes the quiet moment before the act is finished."
+   },
+   {
+    "choice": "Adam is a hesitant, passive partner and the pair are not yet ashamed.",
+    "visual_evidence": "Adam's hand pressed to his chest, his gaze toward Eve; neither figure covers themselves or hides",
+    "text_link": "Genesis 3:6 says she gave it to her husband; 3:7 has them realise they are naked only afterwards, so the picture stays before that realisation."
+   }
+  ],
+  "summary": "Eve holds the fruit beside a watchful Adam while a human faced serpent looks down from the tree. The painter keeps the scene still and bare, before any shame or punishment."
+ }
+}

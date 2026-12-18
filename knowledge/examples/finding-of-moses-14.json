@@ -1,0 +1,67 @@
+{
+ "id": "finding-of-moses-14",
+ "story": "finding-of-moses",
+ "image_file": "finding-of-moses-14-df2dcc31.jpg",
+ "metadata": {
+  "title": "The Finding of Moses",
+  "painter": "Bartholomeus Breenbergh",
+  "year": "1622"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a woman in a red bodice and blue skirt pointing toward a basket, with a scarf raised in her hand",
+    "where": "left"
+   },
+   {
+    "item": "a small nude figure bending to lift a basket with a baby wrapped in red",
+    "where": "left center"
+   },
+   {
+    "item": "two or three attendant women behind them",
+    "where": "left center"
+   },
+   {
+    "item": "a barefoot woman in a yellow dress with a distaff, arms open toward the others",
+    "where": "center"
+   },
+   {
+    "item": "two women standing together by the water",
+    "where": "right"
+   },
+   {
+    "item": "a wicker basket and a heap of red and white cloth on the ground",
+    "where": "bottom left"
+   },
+   {
+    "item": "high rocky cliffs with a small round temple and ruins above a river",
+    "where": "right and background"
+   }
+  ],
+  "level2": {
+   "story": "The finding of Moses",
+   "story_id": "finding-of-moses",
+   "moment": "the basket is brought to the river bank and the women find the child",
+   "verses": "Exodus 2:5-6"
+  },
+  "level3": [
+   {
+    "choice": "The people are small and the landscape is large.",
+    "visual_evidence": "tiny figures at the lower left against a huge cliff, river and sky",
+    "text_link": "Exodus 2:5 only places the scene at the river; the painter makes the setting the main subject and the event a small one inside it."
+   },
+   {
+    "choice": "The princess's bathing is signalled by clothes left on the ground and a nude attendant.",
+    "visual_evidence": "red cloth and white garments on the bank and the bare figure bending to the basket",
+    "text_link": "Exodus 2:5 says she came down to bathe; the picture shows the bathing party rather than the rescue only."
+   },
+   {
+    "choice": "A second woman with a spindle approaches, joining a later moment.",
+    "visual_evidence": "the barefoot woman in simple clothes with open arms facing the court women",
+    "text_link": "Exodus 2:7-8 has the child's sister offering a nurse; the painter folds that step into the discovery."
+   }
+  ],
+  "summary": "A group of court women and attendants discover the baby in a basket on a river bank dwarfed by a rocky landscape. A woman with a spindle already steps toward them, joining the later offer of a nurse to the discovery."
+ }
+}

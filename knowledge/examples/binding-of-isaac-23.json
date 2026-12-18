@@ -1,0 +1,59 @@
+{
+ "id": "binding-of-isaac-23",
+ "story": "binding-of-isaac",
+ "image_file": "binding-of-isaac-23-e6b2d1eb.jpg",
+ "metadata": {
+  "title": "The Sacrifice of Isaac",
+  "painter": "Christian Wilhelm Ernst Dietrich",
+  "year": "1750"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "an old bearded man in a dark robe with one arm raised toward the sky and the other arm around a boy",
+    "where": "center left"
+   },
+   {
+    "item": "a boy in a pale robe kneeling with his hands pressed together",
+    "where": "center"
+   },
+   {
+    "item": "a burning animal with flames and sparks on a stone altar with logs",
+    "where": "right"
+   },
+   {
+    "item": "a flask hanging from the old man's belt",
+    "where": "center left"
+   },
+   {
+    "item": "a dark brown and olive empty sky with smoke",
+    "where": "top and background"
+   }
+  ],
+  "level2": {
+   "story": "The binding of Isaac",
+   "story_id": "binding-of-isaac",
+   "moment": "after the sacrifice is stopped, the ram burns on the altar while Abraham looks up",
+   "verses": "Genesis 22:13"
+  },
+  "level3": [
+   {
+    "choice": "No angel and no knife are shown.",
+    "visual_evidence": "Abraham gazes and points upward at empty smoky sky, with no figure there and no blade in his hands",
+    "text_link": "Genesis 22:11-12 has an angel calling from heaven; the painter leaves the messenger out and lets Abraham's gesture carry it."
+   },
+   {
+    "choice": "Isaac is a small child, free and praying, not bound.",
+    "visual_evidence": "the boy kneels with joined hands beside the fire and is held by his father's arm",
+    "text_link": "Genesis 22:9 says Isaac was bound on the wood; here the binding is gone and father and son are reconciled."
+   },
+   {
+    "choice": "The substitute ram is already burning.",
+    "visual_evidence": "a burning animal body lies on logs on the altar, lit by the flames",
+    "text_link": "Genesis 22:13 says Abraham offered the ram instead of his son; the painter shows that offering as the result."
+   }
+  ],
+  "summary": "Abraham holds the kneeling Isaac and looks up while the ram burns on the altar. The painter drops the angel and the knife and shows only relief and prayer."
+ }
+}

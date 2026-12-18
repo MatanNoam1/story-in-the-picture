@@ -1,0 +1,63 @@
+{
+ "id": "sarah-hagar-51",
+ "story": "sarah-hagar",
+ "image_file": "sarah-hagar-51-563319a4.jpg",
+ "metadata": {
+  "title": "Hagar",
+  "painter": "Georg Engelhard Schröder",
+  "year": "1733"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a woman in a red hood and cloak sitting on the ground, looking up with one hand open",
+    "where": "left"
+   },
+   {
+    "item": "a winged figure in blue flying down, pointing with one hand",
+    "where": "center top"
+   },
+   {
+    "item": "a golden water jug",
+    "where": "lower left"
+   },
+   {
+    "item": "a baby lying under a rock, looking at the viewer",
+    "where": "right"
+   },
+   {
+    "item": "a trickle of water or stream at the rocks",
+    "where": "right background"
+   },
+   {
+    "item": "a dark rocky wilderness",
+    "where": "background"
+   }
+  ],
+  "level2": {
+   "story": "Sarah and Hagar: the expulsion of Hagar and Ishmael",
+   "story_id": "sarah-hagar",
+   "moment": "the angel calls to Hagar from heaven and shows her the water",
+   "verses": "Genesis 21:17-19"
+  },
+  "level3": [
+   {
+    "choice": "The angel comes from the sky and points.",
+    "visual_evidence": "a winged figure in blue flying above Hagar with one arm toward the ground and the other raised",
+    "text_link": "Genesis 21:17 says the angel of God called to Hagar from heaven; the painter shows the figure and gesture."
+   },
+   {
+    "choice": "Ishmael is a baby far from his mother.",
+    "visual_evidence": "an infant lying on a cloth at the far right, separated from Hagar by empty ground",
+    "text_link": "Genesis 21:15-16 says she put the child under a bush and sat a bowshot away; the distance is kept, but he is drawn younger than the text suggests."
+   },
+   {
+    "choice": "The jug shows the water need and the well is only hinted.",
+    "visual_evidence": "a large empty looking golden jug at Hagar's side and a thin water stream near the right rocks",
+    "text_link": "Genesis 21:14 gives her a skin of water; 21:19 has God open her eyes to a well; the painter shows the jug and a spring, not an actual well."
+   }
+  ],
+  "summary": "Hagar sits looking up at an angel who points down, while her baby lies under a rock at the right. The painter keeps the distance between mother and child and hints at the water with a jug and a spring."
+ }
+}

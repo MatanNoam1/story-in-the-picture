@@ -1,0 +1,67 @@
+{
+ "id": "golden-calf-05",
+ "story": "golden-calf",
+ "image_file": "golden-calf-05-9a9b79f2.jpg",
+ "metadata": {
+  "title": "Moses receives the Ten Commandments",
+  "painter": "Domenico Beccafumi",
+  "year": "1537"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a large bearded man in an orange robe holding a stone tablet with writing above his head with one arm",
+    "where": "upper left, large"
+   },
+   {
+    "item": "a woman in pink with a blue headscarf looking up in fear, with a small child clinging to her",
+    "where": "right foreground"
+   },
+   {
+    "item": "a group of men and a woman looking up, some with hands clasped",
+    "where": "right"
+   },
+   {
+    "item": "a small calf standing on a stone base",
+    "where": "center"
+   },
+   {
+    "item": "broken stone fragments and flat stone pieces that may be parts of a tablet, on a rock",
+    "where": "center bottom"
+   },
+   {
+    "item": "a naked man lying on the ground with an outstretched hand",
+    "where": "lower left"
+   },
+   {
+    "item": "a stormy sky with lightning over a cliff",
+    "where": "top"
+   }
+  ],
+  "level2": {
+   "story": "The golden calf",
+   "story_id": "golden-calf",
+   "moment": "Moses sees the people and the calf and lifts the tablet to break it",
+   "verses": "Exodus 32:19"
+  },
+  "level3": [
+   {
+    "choice": "The calf is small and far, while Moses and the frightened people are large.",
+    "visual_evidence": "the calf sits at the center on a small base, but the faces and bodies near the viewer fill the picture",
+    "text_link": "Exodus 32:4-6 describes the calf and the feast; the painter shows the reaction to it and not the worship itself."
+   },
+   {
+    "choice": "The people look afraid, not celebrating.",
+    "visual_evidence": "raised eyes, clasped hands, a mother shielding a child, a man lying back with an open hand",
+    "text_link": "Exodus 32:6 says they sat to eat and drink and rose to play; the painter shows the moment Moses arrives instead."
+   },
+   {
+    "choice": "The broken tablets are included at the foot of the rock.",
+    "visual_evidence": "flat stone fragments lie on the rock below Moses while he holds a written tablet overhead",
+    "text_link": "Exodus 32:19 says he threw the tablets down and broke them; the scene catches the act as it is happening."
+   }
+  ],
+  "summary": "A towering Moses lifts a tablet over frightened Israelites while the small golden calf stands on a stone behind them. The painter focuses on the people's fear and the breaking of the law, not on the worship."
+ }
+}

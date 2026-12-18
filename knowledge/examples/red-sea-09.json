@@ -1,0 +1,67 @@
+{
+ "id": "red-sea-09",
+ "story": "red-sea",
+ "image_file": "red-sea-09-c1b6b867.jpg",
+ "metadata": {
+  "title": "Crossing of the Red Sea",
+  "painter": "Hans Jordaens III",
+  "year": "1601"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a man in a red cloak with a rod in his raised hand and the other arm held out toward the sea",
+    "where": "center"
+   },
+   {
+    "item": "a crowd of Israelites with women, cattle and children on the shore",
+    "where": "left center"
+   },
+   {
+    "item": "a crowned man on a gold chariot thrown back with a sceptre raised and mouth open",
+    "where": "right"
+   },
+   {
+    "item": "white horses rearing in the foam, drowning soldiers and a woman's head in the water",
+    "where": "right center"
+   },
+   {
+    "item": "an old man in a red cloak holding a golden vessel, and a stone tablet and chest beside him",
+    "where": "lower left"
+   },
+   {
+    "item": "a dark storm with a bolt of lightning",
+    "where": "upper right"
+   },
+   {
+    "item": "green hills across the water",
+    "where": "background"
+   }
+  ],
+  "level2": {
+   "story": "The crossing of the Red Sea",
+   "story_id": "red-sea",
+   "moment": "Moses signals the waters to return and Pharaoh's army is drowned",
+   "verses": "Exodus 14:26-28"
+  },
+  "level3": [
+   {
+    "choice": "Pharaoh is the center of the disaster on the right.",
+    "visual_evidence": "a crowned man falling backward from a chariot with open mouth and raised scepter",
+    "text_link": "Exodus 14:28 says all the army and the chariots were covered; the painter picks out the ruler as one visible victim."
+   },
+   {
+    "choice": "The Israelites are safe, with their herds and sacred objects.",
+    "visual_evidence": "cattle and families behind Moses, an old man holding a golden vessel and a tablet on the left",
+    "text_link": "Exodus 14:29-30 says they walked on dry ground and were saved; the vessel and tablet are not in this story and link it to later events."
+   },
+   {
+    "choice": "A storm is added to the water.",
+    "visual_evidence": "lightning and black clouds over the army on the right, a calm sky over Moses",
+    "text_link": "Exodus 14:24 says the Lord threw the Egyptian camp into panic; the painter makes that the weather."
+   }
+  ],
+  "summary": "Moses lifts his rod on the safe shore while Pharaoh falls from his chariot into the returning sea. The painter contrasts a calm side of rescue with a stormy side of drowning."
+ }
+}

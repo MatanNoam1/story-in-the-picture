@@ -38,7 +38,10 @@ RUNS = os.path.join(ROOT, "results", "runs")
 
 # shortcut: model ids are the defaults at the time of writing, override with --model-id when a provider renames them
 MODELS = {
-    "vllm":   {"url": os.environ.get("VLLM_URL", "http://localhost:8000/v1"), "id": "Qwen/Qwen3-VL-8B-Instruct", "key": "VLLM_API_KEY"},
+    # the url of vllm and judge is read at call time, so a value in .env is used ("$NAME|default")
+    "vllm":   {"url": "$VLLM_URL|http://localhost:8000/v1", "id": "Qwen/Qwen3-VL-8B-Instruct", "key": "VLLM_API_KEY"},
+    # M4: the judge is an open model of another family on the cluster; shortcut: default id until the pilot picks it
+    "judge":  {"url": "$JUDGE_URL|http://localhost:8001/v1", "id": "OpenGVLab/InternVL3-14B", "key": "VLLM_API_KEY"},
     "local":  {"url": "http://localhost:11434/v1", "id": "gemma4:e4b", "key": None},
     "claude": {"url": "https://api.anthropic.com/v1", "id": "claude-sonnet-5-5", "key": "ANTHROPIC_API_KEY"},
     "gemini": {"url": "https://generativelanguage.googleapis.com/v1beta/openai", "id": "gemini-2.5-flash", "key": "GEMINI_API_KEY"},
@@ -68,19 +71,23 @@ def image_data_url(path, max_side=1024):
     return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
 
 
-def call(model, model_id, system, parts, timeout=600):
+def call(model, model_id, system, parts, timeout=600, max_tokens=3000):
     m = MODELS[model]
+    url = m["url"]
+    if url.startswith("$"):
+        name, default = url[1:].split("|", 1)
+        url = os.environ.get(name, default)
     headers = {"Content-Type": "application/json"}
     key = os.environ.get(m["key"]) if m["key"] else None
-    if m["key"] and not key and model != "vllm":
+    if m["key"] and not key and model not in ("vllm", "judge"):
         raise SystemExit(f"missing {m['key']} (environment or .env)")
     if key:
         headers["Authorization"] = f"Bearer {key}"
     content = [{"type": "image_url", "image_url": {"url": image_data_url(v)}} if kind == "image" else {"type": "text", "text": v}
                for kind, v in parts]
-    body = {"model": model_id, "temperature": 0, "seed": 0, "max_tokens": 3000,
+    body = {"model": model_id, "temperature": 0, "seed": 0, "max_tokens": max_tokens,
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": content}]}
-    req = urllib.request.Request(m["url"].rstrip("/") + "/chat/completions", json.dumps(body).encode(), headers)
+    req = urllib.request.Request(url.rstrip("/") + "/chat/completions", json.dumps(body).encode(), headers)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)["choices"][0]["message"]["content"]
 

@@ -1,0 +1,59 @@
+{
+ "id": "samson-delilah-18",
+ "story": "samson-delilah",
+ "image_file": "samson-delilah-18-1996524d.jpg",
+ "metadata": {
+  "title": "Samson and Delilah",
+  "painter": "Gerard van Honthorst",
+  "year": "1616"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a young woman in a feathered turban and red bodice, bending over and cutting a lock of hair",
+    "where": "right"
+   },
+   {
+    "item": "a man lying asleep with bare back, head resting on his arm",
+    "where": "bottom center"
+   },
+   {
+    "item": "an old woman in a turban with a finger to her lips, holding a candle",
+    "where": "left"
+   },
+   {
+    "item": "a single candle with a flame",
+    "where": "center"
+   },
+   {
+    "item": "a dark, empty room background",
+    "where": "background"
+   }
+  ],
+  "level2": {
+   "story": "Samson and Delilah",
+   "story_id": "samson-delilah",
+   "moment": "Delilah cuts Samson's hair while he sleeps",
+   "verses": "Judges 16:19"
+  },
+  "level3": [
+   {
+    "choice": "Delilah does the cutting herself.",
+    "visual_evidence": "her hand holds a lock and her other hand cuts it, close to Samson's head",
+    "text_link": "Judges 16:19 says she had a man shave the seven locks; the painter drops the barber and gives her the act."
+   },
+   {
+    "choice": "An old woman is added as a lookout and accomplice.",
+    "visual_evidence": "an old woman with a finger to her chin and lips, glancing aside, holding the candle",
+    "text_link": "The text names no one besides Delilah and the Philistines; the old woman adds a conspiratorial note."
+   },
+   {
+    "choice": "Candlelight makes the scene intimate and secret.",
+    "visual_evidence": "the only light is the candle, lighting the women's faces and Samson's back, everything else black",
+    "text_link": "Judges 16:19 says she made him sleep on her knees; the dark room keeps the act hidden and quiet."
+   }
+  ],
+  "summary": "Delilah bends with scissors over the sleeping Samson while an old woman with a candle stands lookout. The painter makes the betrayal a quiet night scene of two women and one body."
+ }
+}

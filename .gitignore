@@ -11,3 +11,6 @@ __pycache__/
 
 # notebooks checkpoints
 .ipynb_checkpoints/
+
+# cluster job logs
+logs/

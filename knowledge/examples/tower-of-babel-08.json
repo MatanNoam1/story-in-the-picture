@@ -1,0 +1,67 @@
+{
+ "id": "tower-of-babel-08",
+ "story": "tower-of-babel",
+ "image_file": "tower-of-babel-08-99d0edb2.jpg",
+ "metadata": {
+  "title": "The Tower of Babel",
+  "painter": "Anton Mozart",
+  "year": ""
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a vast tiered tower rising into clouds, with arches and ramps",
+    "where": "center"
+   },
+   {
+    "item": "a long bridge or ramp with carts crossing to the tower",
+    "where": "left of the tower"
+   },
+   {
+    "item": "many workers with carts, oxen and horses on a wide pale ground",
+    "where": "center and foreground"
+   },
+   {
+    "item": "masons cutting and carrying big stone blocks",
+    "where": "bottom right and bottom"
+   },
+   {
+    "item": "a mounted ruler under a red parasol with soldiers at a stone gate",
+    "where": "right"
+   },
+   {
+    "item": "a hut with a smoking chimney",
+    "where": "left"
+   },
+   {
+    "item": "a harbor with ships and a city beyond",
+    "where": "background"
+   }
+  ],
+  "level2": {
+   "story": "The tower of Babel",
+   "story_id": "tower-of-babel",
+   "moment": "the tower is being built, with a ruler overseeing the work",
+   "verses": "Genesis 11:3-4"
+  },
+  "level3": [
+   {
+    "choice": "No God and no confusion of speech.",
+    "visual_evidence": "the whole picture shows only building, with no heavenly figure and no workers parting in anger",
+    "text_link": "Genesis 11:5-9 has God come down and scatter the speakers; the painter stays with the building before the intervention."
+   },
+   {
+    "choice": "A ruler supervises, as tradition says, not the text.",
+    "visual_evidence": "a rider under a parasol with soldiers at the right edge, watching the work",
+    "text_link": "Genesis 11 names no leader of the project; the ruler is the painter's addition."
+   },
+   {
+    "choice": "The work is shown as everyday labor on a giant scale.",
+    "visual_evidence": "hundreds of small workers, carts and animals around a huge tower, cut stone in front",
+    "text_link": "Genesis 11:3 says bricks and bitumen; the painter's blocks of cut stone and endless carts show the effort and scale instead."
+   }
+  ],
+  "summary": "A giant tower rises over a crowded site of carts, masons and animals while a mounted ruler watches from the right. The painter shows the project at its height, before the confusion of languages."
+ }
+}

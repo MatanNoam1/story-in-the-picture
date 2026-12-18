@@ -4,7 +4,7 @@
 
 Levels 1 and 2 of the key come from the corpus: story, moment (the Iconclass text of the work) and verses.
 The expert reading (level 3) exists only for works on a Sefaria "Art as Midrash" sheet. The script copies the
-sheet link into `expert_source` and leaves `expert_reading` empty: it is filled by hand from the sheet.
+sheet link into `expert_source`; `expert_reading` is a paraphrase of the sheet written by hand (a draft until checked).
 Running the script again keeps any expert reading already written.
 """
 import csv
@@ -42,7 +42,7 @@ def main():
         total += len(rows)
         expert += sum(bool(r["in_sefaria"]) for r in rows)
         print(f"{os.path.basename(path)[:-4]:22} {len(rows):3} works, {sum(bool(r['in_sefaria']) for r in rows)} with an expert source")
-    print(f"total {total} test works, {expert} with an expert source (expert_reading to fill by hand)")
+    print(f"total {total} test works, {expert} with an expert source ")
 
 
 if __name__ == "__main__":

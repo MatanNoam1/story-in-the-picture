@@ -1,0 +1,59 @@
+{
+ "id": "jacobs-dream-07",
+ "story": "jacobs-dream",
+ "image_file": "jacobs-dream-07-ae602a96.jpg",
+ "metadata": {
+  "title": "Jacob's Dream",
+  "painter": "Arent de Gelder",
+  "year": "1710"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a man lying on the ground, head toward a rock, in a pale patch of light",
+    "where": "lower left"
+   },
+   {
+    "item": "a white winged angel flying downward with its wings spread",
+    "where": "center, upper half"
+   },
+   {
+    "item": "a bright golden glow with a faint tall figure inside it",
+    "where": "upper right"
+   },
+   {
+    "item": "a bare thin tree on the slope",
+    "where": "left"
+   },
+   {
+    "item": "a dark mountain and empty valley",
+    "where": "background"
+   }
+  ],
+  "level2": {
+   "story": "Jacob's dream at Bethel",
+   "story_id": "jacobs-dream",
+   "moment": "Jacob lies asleep on the ground while angels descend in a bright light",
+   "verses": "Genesis 28:12-13"
+  },
+  "level3": [
+   {
+    "choice": "There is no ladder.",
+    "visual_evidence": "a path of light and clouds from the upper right toward the sleeper, with no rungs or steps",
+    "text_link": "Genesis 28:12 describes a ladder set on the earth and reaching heaven; the painter replaces it with a ray of light."
+   },
+   {
+    "choice": "The dreamer is tiny and the dream fills the picture.",
+    "visual_evidence": "Jacob is at the bottom corner in a small lit patch, while the angel and glow take the whole upper area",
+    "text_link": "Genesis 28:10-11 frames the event as a lonely night in a bare place; the painter puts the weight on the vision."
+   },
+   {
+    "choice": "God is suggested by a glowing figure, not a face.",
+    "visual_evidence": "a faint upright figure in the brightest part of the clouds, at the top",
+    "text_link": "Genesis 28:13 says the Lord stood above it; the painter shows that presence only as light."
+   }
+  ],
+  "summary": "Jacob sleeps on a bare hill in a dark landscape while a winged angel and a glowing figure descend through light. The painter drops the ladder and lets light carry the vision."
+ }
+}

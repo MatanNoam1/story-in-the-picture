@@ -1,0 +1,63 @@
+{
+ "id": "flood-22",
+ "story": "flood",
+ "image_file": "flood-22-1c75d5f3.jpg",
+ "metadata": {
+  "title": "The Deluge",
+  "painter": "John Martin",
+  "year": "1834"
+ },
+ "status": "draft: written from the image, to be checked by the team",
+ "answer": {
+  "level1": [
+   {
+    "item": "a huge white and brown curling wave",
+    "where": "left"
+   },
+   {
+    "item": "a dark rocky mass with tiny clustered human figures on its sloping top",
+    "where": "center bottom"
+   },
+   {
+    "item": "a large cliff with boulders breaking away",
+    "where": "right"
+   },
+   {
+    "item": "a white jagged line of lightning",
+    "where": "right"
+   },
+   {
+    "item": "a red and orange glow in a cloudy sky",
+    "where": "top center"
+   },
+   {
+    "item": "a dark swirling storm of clouds and spray",
+    "where": "top and background"
+   }
+  ],
+  "level2": {
+   "story": "The flood",
+   "story_id": "flood",
+   "moment": "the water destroys the earth and the last people cling to a rock",
+   "verses": "Genesis 7:17-24"
+  },
+  "level3": [
+   {
+    "choice": "The ark is left out.",
+    "visual_evidence": "no boat appears anywhere; the only land is a bare rock covered with people",
+    "text_link": "Genesis 7:17-18 says the ark floated on the waters; the painter shows what is outside it instead."
+   },
+   {
+    "choice": "The scene shows the doomed, as a crowd of tiny people.",
+    "visual_evidence": "small figures huddled and falling on the ledge at the bottom center, dwarfed by waves and cliffs",
+    "text_link": "Genesis 7:21-23 tells of all flesh dying; the painter makes that number visible as a crowd on a shrinking summit."
+   },
+   {
+    "choice": "The disaster is cosmic, with fire and lightning as well as water.",
+    "visual_evidence": "red glow in the sky, lightning bolt and falling boulders beside the waves",
+    "text_link": "Genesis 7:11 speaks of the fountains of the deep and the windows of heaven; the painter extends this to an earth breaking apart."
+   }
+  ],
+  "summary": "A giant wave and a storm sweep over a rocky height where tiny people are gathered, with no ark in sight. The painter shows the flood as a vast natural catastrophe seen from the side of the victims."
+ }
+}

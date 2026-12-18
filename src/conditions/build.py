@@ -14,6 +14,7 @@ question. A condition only fills or empties the knowledge and example slots.
 Examples, "loso" (the main setting): only from other stories, so the model never sees an example of the story it is
 tested on. "same": only from the same story (still from the learning set).
 """
+import hashlib
 import json
 import math
 import os
@@ -66,8 +67,19 @@ def all_examples():
 
 
 def examples_for(work, mode="loso", n=3):
+    """n examples for this painting: from other stories (loso) or from its own story (same). The order is a hash of
+    painting and example ids, so each painting gets its own fixed set, and in loso no two examples share a story."""
     pool = [e for e in all_examples() if (e["story"] != work["story"]) == (mode == "loso")]
-    return pool[:n]
+    pool.sort(key=lambda e: hashlib.sha1((work["id"] + e["id"]).encode()).hexdigest())
+    picked, used = [], set()
+    for e in pool:
+        if mode == "loso" and e["story"] in used:
+            continue
+        picked.append(e)
+        used.add(e["story"])
+        if len(picked) == n:
+            break
+    return picked
 
 
 def example_text(e):
