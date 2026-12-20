@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "src", "run"))
@@ -58,7 +59,7 @@ def level3_pass(j):
     l2 = j.get("level2") or {}
     if not (l2.get("story_correct") and l2.get("moment_correct")):
         return False
-    return any(c.get("choice") == 2 and c.get("grounding") == 2 and (c.get("expert") or 0) >= 1 for c in j.get("level3") or [])
+    return any(isinstance(c, dict) and c.get("choice") == 2 and c.get("grounding") == 2 and (c.get("expert") or 0) >= 1 for c in j.get("level3") or [])
 
 
 def main():
@@ -67,6 +68,7 @@ def main():
     ap.add_argument("--model", default="judge", choices=list(MODELS))
     ap.add_argument("--model-id")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--workers", type=int, default=int(os.environ.get("WORKERS", 1)), help="parallel calls")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     model_id = a.model_id or MODELS[a.model]["id"]
@@ -83,7 +85,7 @@ def main():
             todo.append((run, out))
     todo = todo[: a.limit] if a.limit else todo
     print(f"{len(todo)} readings to {'build' if a.dry_run else 'judge'} with {model_id}")
-    for i, (run, out) in enumerate(todo, 1):
+    def one(i, run, out):
         parts = prompt(run, k[run["work_id"]])
         os.makedirs(os.path.dirname(out), exist_ok=True)
         rec = {"work_id": run["work_id"], "judge": model_id, "prompt": [[t, os.path.relpath(v, ROOT) if t == "image" else v] for t, v in parts]}
@@ -91,11 +93,15 @@ def main():
             try:
                 rec["answer"] = call(a.model, model_id, "You are a strict, careful grader.", parts, max_tokens=1500)
             except Exception as e:  # retried on the next run
-                print(f"[{i}/{len(todo)}] {run['work_id']} FAILED: {e}")
-                continue
+                print(f"[{i}/{len(todo)}] {run['work_id']} FAILED: {e}", flush=True)
+                return
             rec["parsed"] = parse(rec["answer"])
         json.dump(rec, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print(f"[{i}/{len(todo)}] {run['work_id']} " + ("built" if a.dry_run else ("ok" if rec["parsed"] else "NO JSON")))
+        print(f"[{i}/{len(todo)}] {run['work_id']} " + ("built" if a.dry_run else ("ok" if rec["parsed"] else "NO JSON")), flush=True)
+
+    with ThreadPoolExecutor(max(1, a.workers)) as pool:
+        for f in [pool.submit(one, i, run, out) for i, (run, out) in enumerate(todo, 1)]:
+            f.result()
 
 
 if __name__ == "__main__":

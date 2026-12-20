@@ -84,6 +84,11 @@ def holm(ps):
     return out
 
 
+def obj(x):
+    """A field the model was asked to write as an object; any other shape counts as empty (a failed item)."""
+    return x if isinstance(x, dict) else {}
+
+
 def main():
     works = corpus()
     groups = defaultdict(list)
@@ -93,8 +98,7 @@ def main():
         j = judged(os.path.relpath(path, os.path.join(ROOT, "results", "runs")))
         w = works[run["work_id"]]
         p = run["parsed"] or {}
-        rec = p.get("recognized_work") or {}
-        lvl2 = p.get("level2") or {}
+        rec, lvl2 = obj(p.get("recognized_work")), obj(p.get("level2"))
         row = {
             "parsed": bool(run["parsed"]),
             "story": (lvl2.get("story_id") == w["story"]) if run["question"] == "closed" else None,
@@ -105,7 +109,7 @@ def main():
             "L1": None, "L2": None, "L3": None, "claims": 0, "unsupported": 0,
         }
         if j:
-            l1, l2 = j.get("level1") or {}, j.get("level2") or {}
+            l1, l2 = obj(j.get("level1")), obj(j.get("level2"))
             row.update(L1=bool(l1.get("central_listed")) and not l1.get("invented_central"),
                        L2=bool(l2.get("story_correct") and l2.get("moment_correct")), L3=level3_pass(j),
                        claims=int(l1.get("claims") or 0), unsupported=int(l1.get("unsupported") or 0))

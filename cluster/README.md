@@ -1,16 +1,38 @@
-# Running on the university GPU cluster (SLURM)
+# Running the experiments (BGU SLURM cluster + two closed models)
 
-Nothing here has run yet: it waits for the cluster account. The partition, GPU and module names in the
-scripts are placeholders (marked `shortcut:`); fix them from the cluster guide before the first job.
+Everything here was tested end to end against a fake model server (reading, judge, scoring, parallel calls), but
+not yet on the cluster. The partition, GPU and module names are placeholders (marked `shortcut:`); fix them from
+the cluster guide before the first job. Register at slurm.bgu.ac.il (BGU WiFi or VPN). Cluster limits: models under
+about 30GB, personal storage about 400GB, a project folder on request from the cluster helpdesk.
 
-1. Copy the repo with its images (`data/raw/` is not in git, about 460MB) to the project storage, for example
-   `rsync -a story-in-the-picture/ user@cluster:/path/to/project/`.
-2. `bash cluster/setup.sh` once on a login node.
-3. Pilot: `CONDITIONS="C0 C4" INFOS=meta QUESTIONS=closed LIMIT=5 sbatch cluster/run.sbatch`, then read
-   `logs/run-<job>.out` and a few files in `results/runs/`.
-4. Main run: `sbatch cluster/run.sbatch` (all 6 conditions x meta/nometa x open/closed x 261 test works,
-   6264 readings). Resubmit the same command if a job ends on its time limit: finished readings are skipped.
-5. Judge: `sbatch cluster/judge.sbatch` after the readings.
-6. `python src/eval/score.py` writes `results/summary.md`; `python src/eval/labels.py sample` draws the manual check (E3).
+## Once, when the account is open
 
-Before step 4, freeze the prompts and the knowledge (K6, E2): commit and tag, for example `git tag frozen-v1`.
+1. `git clone` the repo on a login node (or copy it). The images are not in git.
+2. `bash cluster/setup.sh`: conda env with vLLM, the 356 images from Commons (about 25 minutes, then a byte check
+   against `data/images.sha256`), and both open models. Only this step needs internet.
+   If Commons is blocked from the cluster: copy `data/raw/` from a machine that has it, then
+   `python src/collect/fetch_images.py --check`.
+3. Fix `#SBATCH --partition` / `--gpus` in `run.sbatch` and `judge.sbatch`, and the module line in `env.sh`.
+
+## The run
+
+4. Pilot, 5 paintings: `CONDITIONS="C0 C4" INFOS=meta QUESTIONS=closed LIMIT=5 sbatch cluster/run.sbatch`.
+   Read `logs/run-<job>.out` (seconds per reading, `ok` vs `NO JSON`) and two files in `results/runs/`.
+   A new model is only `MODEL_ID=...`.
+5. Freeze prompts and knowledge (K6, E2): `git tag frozen-v1` and push the tag.
+6. Main run, the night before if the queue is long: `sbatch cluster/run.sbatch` (6 conditions x meta/nometa x
+   closed/open x 261 test works = 6264 readings, 16 in parallel). The order is a priority: C0 and C4 and the
+   closed question finish first. A job that hits its time limit is resubmitted with the same command.
+7. Closed models, from any machine with the images and keys in `.env` (see `.env.example`):
+   `bash cluster/run_api.sh gemini` and the same for the second model. Default is the small matrix (C0 and C4,
+   meta and nometa, closed: 1044 readings, roughly 5M input and 1M output tokens per model).
+8. Judge: `sbatch cluster/judge.sbatch` after the readings (open answers and the three levels).
+9. `python src/eval/score.py` writes `results/summary.md`: accuracy, F1, the three levels and hallucinations
+   per model, condition, with and without metadata, split by fame (famous / known / obscure), plus the paired test.
+   `python src/eval/labels.py sample` draws the 120 readings for the manual check (E3).
+
+## Memory test (known vs unknown)
+
+Every answer has `recognized_work` (does the model know this painting, which title and painter). With `nometa`
+the model sees only the image, so `recognized` and `painter` in the summary, split by `fame`, show whether it
+recognizes famous works more than obscure ones, and whether its reading is better when it does.

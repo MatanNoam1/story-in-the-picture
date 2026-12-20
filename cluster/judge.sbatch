@@ -18,6 +18,7 @@ source cluster/env.sh
 
 JUDGE_ID="${JUDGE_ID:-OpenGVLab/InternVL3-14B}"
 PORT="${PORT:-8001}"
+export WORKERS="${WORKERS:-16}"
 vllm serve "$JUDGE_ID" --port "$PORT" --max-model-len 16384 --limit-mm-per-prompt '{"image": 1}' --seed 0 \
   --trust-remote-code --gpu-memory-utilization 0.90 > "logs/vllm-judge-$SLURM_JOB_ID.log" 2>&1 &
 SERVER=$!

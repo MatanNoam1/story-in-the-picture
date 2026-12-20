@@ -18,9 +18,11 @@ mkdir -p logs
 source cluster/env.sh
 
 MODEL_ID="${MODEL_ID:-Qwen/Qwen3-VL-8B-Instruct}"   # M1: one locked version for every condition
-CONDITIONS="${CONDITIONS:-C0 C1 C2 C3 C4 CTRL}"
+# order = priority: if the day runs out, C0 and C4 (no knowledge / all of it) and the closed question are done first
+CONDITIONS="${CONDITIONS:-C0 C4 C1 C2 C3 CTRL}"
 INFOS="${INFOS:-meta nometa}"
-QUESTIONS="${QUESTIONS:-open closed}"
+QUESTIONS="${QUESTIONS:-closed open}"
+export WORKERS="${WORKERS:-16}"   # parallel requests; vLLM batches them on the GPU
 PORT="${PORT:-8000}"
 
 # M2: 16K context and several images per query (C3 and C4 send up to 4)
@@ -32,6 +34,7 @@ for i in $(seq 1 120); do curl -sf "http://localhost:$PORT/v1/models" > /dev/nul
 curl -sf "http://localhost:$PORT/v1/models" > /dev/null || { echo "vLLM did not start"; tail -50 "logs/vllm-$SLURM_JOB_ID.log"; exit 1; }
 
 export VLLM_URL="http://localhost:$PORT/v1"
+python src/collect/fetch_images.py --check   # stop now if an image is missing or differs
 python src/validate/leak.py
 for c in $CONDITIONS; do for i in $INFOS; do for q in $QUESTIONS; do
   python src/run/interpret.py batch --model vllm --model-id "$MODEL_ID" --condition "$c" --info "$i" --question "$q" ${STORY:+--story "$STORY"} ${LIMIT:+--limit "$LIMIT"}

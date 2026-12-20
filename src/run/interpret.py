@@ -26,6 +26,7 @@ import re
 import sys
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from PIL import Image
 
@@ -146,21 +147,27 @@ def batch(a, model_id):
         todo = [r for r in todo if not os.path.exists(os.path.join(out_dir, r["id"] + ".json"))]
     todo = todo[: a.limit] if a.limit else todo
     print(f"{len(todo)} to {'build' if a.dry_run else 'run'} -> {os.path.relpath(out_dir, ROOT)}")
-    for i, r in enumerate(todo, 1):
+
+    def one(i, r):
         try:
             run = read_one(r, a, model_id, learn_ids, a.dry_run)
         except AssertionError:
             raise  # a leak check failed: stop the batch
         except Exception as e:  # one failed call should not stop the batch; it is retried on the next run
-            print(f"[{i}/{len(todo)}] {r['id']} FAILED: {e}")
-            continue
+            print(f"[{i}/{len(todo)}] {r['id']} FAILED: {e}", flush=True)
+            return
         with open(os.path.join(out_dir, r["id"] + ".json"), "w", encoding="utf-8") as f:
             json.dump(run, f, ensure_ascii=False, indent=1)
         if a.dry_run:
             chars = sum(len(v) for k, v in run["prompt"] if k == "text")
-            print(f"[{i}/{len(todo)}] {r['id']} {chars} chars, {sum(k == 'image' for k, _ in run['prompt'])} images")
+            print(f"[{i}/{len(todo)}] {r['id']} {chars} chars, {sum(k == 'image' for k, _ in run['prompt'])} images", flush=True)
         else:
-            print(f"[{i}/{len(todo)}] {r['id']} {run['seconds']}s {'ok' if run['parsed'] else 'NO JSON'}")
+            print(f"[{i}/{len(todo)}] {r['id']} {run['seconds']}s {'ok' if run['parsed'] else 'NO JSON'}", flush=True)
+
+    # vLLM batches parallel requests on the GPU, so a few workers cut the run time by about that factor
+    with ThreadPoolExecutor(max(1, a.workers)) as pool:
+        for f in [pool.submit(one, i, r) for i, r in enumerate(todo, 1)]:
+            f.result()  # re-raises a leak check failure
 
 
 def main():
@@ -175,6 +182,7 @@ def main():
     b.add_argument("--set", default="test", choices=["test", "learn"])
     b.add_argument("--story")
     b.add_argument("--limit", type=int)
+    b.add_argument("--workers", type=int, default=int(os.environ.get("WORKERS", 1)), help="parallel calls")
     b.add_argument("--dry-run", action="store_true", help="build and save the prompts, call no model")
     for p in (one, b):
         p.add_argument("--model", default="vllm", choices=list(MODELS))
