@@ -19,7 +19,9 @@ about 30GB, personal storage about 400GB, a project folder on request from the c
 4. Pilot, 5 paintings: `CONDITIONS="C0 C4" INFOS=meta QUESTIONS=closed LIMIT=5 sbatch cluster/run.sbatch`.
    Read `logs/run-<job>.out` (seconds per reading, `ok` vs `NO JSON`) and two files in `results/runs/`.
    A new model is only `MODEL_ID=...`.
-5. Freeze prompts and knowledge (K6, E2): `git tag frozen-v1` and push the tag.
+5. Prompts and knowledge are frozen (K6, E2) at the tag `frozen-v1`. `run.sbatch` and `run_api.sh` stop if
+   `knowledge/`, `src/conditions/` or `src/run/` differ from it. A deliberate change after the pilot: commit, then
+   `git tag -f frozen-v1` (or `frozen-v2`) and push the tag, so every reading of the main run uses one version.
 6. Main run, the night before if the queue is long: `sbatch cluster/run.sbatch` (6 conditions x meta/nometa x
    closed/open x 261 test works = 6264 readings, 16 in parallel). The order is a priority: C0 and C4 and the
    closed question finish first. A job that hits its time limit is resubmitted with the same command.

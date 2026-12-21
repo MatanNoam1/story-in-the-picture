@@ -14,3 +14,6 @@ __pycache__/
 
 # cluster job logs
 logs/
+
+# dry-run prompts (python src/run/interpret.py batch --dry-run)
+results/prompt-check/

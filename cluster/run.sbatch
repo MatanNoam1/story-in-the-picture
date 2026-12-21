@@ -36,6 +36,10 @@ curl -sf "http://localhost:$PORT/v1/models" > /dev/null || { echo "vLLM did not 
 export VLLM_URL="http://localhost:$PORT/v1"
 python src/collect/fetch_images.py --check   # stop now if an image is missing or differs
 python src/validate/leak.py
+# the prompts, knowledge and prompt builder must match the frozen tag (K6, E2); a change needs a new tag
+if git rev-parse -q --verify frozen-v1 > /dev/null; then
+  git diff --quiet frozen-v1 -- knowledge src/conditions src/run || { echo "prompts changed since frozen-v1"; git diff --stat frozen-v1 -- knowledge src/conditions src/run; exit 1; }
+else echo "warning: no frozen-v1 tag here, prompts not checked"; fi
 for c in $CONDITIONS; do for i in $INFOS; do for q in $QUESTIONS; do
   python src/run/interpret.py batch --model vllm --model-id "$MODEL_ID" --condition "$c" --info "$i" --question "$q" ${STORY:+--story "$STORY"} ${LIMIT:+--limit "$LIMIT"}
 done; done; done
