@@ -20,8 +20,26 @@ Two stages. Stage 1: for every painting, the model tells the story behind it, an
 - `results/` raw outputs, tables, figures
 - `docs/` submitted documents and presentations
 
+- `cluster/` SLURM job scripts and setup for the university cluster
 
+The full design, requirements and metrics are in `docs/literature-review/literature-review.pdf` (Hebrew).
 
-## Status
+## Running it
 
-Semester A, chapter 1: research direction set with the supervisors on 4.11.2026, first presentation on 12.11, compute access being arranged, first demo in preparation.
+```
+python src/collect/fetch_images.py      # the 356 images are not in git; downloads and checks them
+python src/validate/leak.py             # no test painting appears in the knowledge base
+python src/run/interpret.py batch --condition C4 --dry-run     # build the prompts without a model
+```
+
+On the cluster: `cluster/README.md`. All pipeline steps: `src/README.md`. The corpus: `data/README.md`.
+
+## Status (24.12.2026)
+
+- Literature review and requirements document submitted (10.12).
+- Corpus: 15 stories, 356 paintings, split into 95 for learning and 261 for the test.
+- Knowledge base, 30 annotated examples and the prompts of all six conditions are written, and frozen at the tag `frozen-v1`.
+- Pipeline for reading, judging and scoring is written and checked without a real model.
+- Hackathon (24.12): first run of the open model (Qwen3-VL-8B) on the cluster, C0 (no knowledge) against C4 (all of it).
+  Results will be added to `results/`.
+- Next, until 7.1.2027: the other conditions, the judge model, and a manual check of 120 readings.
