@@ -9,7 +9,8 @@ about 30GB, personal storage about 400GB, a project folder on request from the c
 
 1. `git clone` the repo on a login node (or copy it). The images are not in git.
 2. `bash cluster/setup.sh`: conda env with vLLM, the 356 images from Commons (about 25 minutes, then a byte check
-   against `data/images.sha256`), and both open models. Only this step needs internet.
+   against `data/images.sha256`), and the tested model (`JUDGE=1` also downloads the judge
+   model, `OLD_CUDA=1` is for a GPU driver below CUDA 13). Only this step needs internet.
    If Commons is blocked from the cluster: copy `data/raw/` from a machine that has it, then
    `python src/collect/fetch_images.py --check`.
 3. Fix `#SBATCH --partition` / `--gpus` in `run.sbatch` and `judge.sbatch`, and the module line in `env.sh`.
